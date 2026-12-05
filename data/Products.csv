@@ -1,0 +1,101 @@
+﻿Product ID,Product Name,Brand,Category,Selling Price,Purchase Cost,Supplier ID,Description,Availability Status
+P001,Daily Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S01,Daily skincare formula for everyday use.,Active
+P002,Daily Cream,Nile Botanics,Moisturizers,28.75,11.5,S02,Daily skincare formula for everyday use.,Active
+P003,Daily SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S03,Daily skincare formula for everyday use.,Active
+P004,Daily Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S04,Daily skincare formula for everyday use.,Active
+P005,Daily Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S05,Daily skincare formula for everyday use.,Active
+P006,Daily Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S06,Daily skincare formula for everyday use.,Active
+P007,Daily AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S01,Daily skincare formula for everyday use.,Active
+P008,Daily Eye Balm,Pure Form,Eye Creams,29,12.18,S02,Daily skincare formula for everyday use.,Active
+P009,Daily Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S03,Daily skincare formula for everyday use.,Active
+P010,Daily Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S04,Daily skincare formula for everyday use.,Active
+P011,Calm Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S05,Calm skincare formula for everyday use.,Active
+P012,Calm Cream,Nile Botanics,Moisturizers,28.75,11.5,S06,Calm skincare formula for everyday use.,Active
+P013,Calm SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S01,Calm skincare formula for everyday use.,Active
+P014,Calm Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S02,Calm skincare formula for everyday use.,Active
+P015,Calm Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S03,Calm skincare formula for everyday use.,Active
+P016,Calm Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S04,Calm skincare formula for everyday use.,Active
+P017,Calm AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S05,Calm skincare formula for everyday use.,Active
+P018,Calm Eye Balm,Pure Form,Eye Creams,29,12.18,S06,Calm skincare formula for everyday use.,Active
+P019,Calm Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S01,Calm skincare formula for everyday use.,Active
+P020,Calm Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S02,Calm skincare formula for everyday use.,Active
+P021,Radiance Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S03,Radiance skincare formula for everyday use.,Active
+P022,Radiance Cream,Nile Botanics,Moisturizers,28.75,11.5,S04,Radiance skincare formula for everyday use.,Active
+P023,Radiance SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S05,Radiance skincare formula for everyday use.,Active
+P024,Radiance Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S06,Radiance skincare formula for everyday use.,Active
+P025,Radiance Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S01,Radiance skincare formula for everyday use.,Active
+P026,Radiance Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S02,Radiance skincare formula for everyday use.,Active
+P027,Radiance AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S03,Radiance skincare formula for everyday use.,Active
+P028,Radiance Eye Balm,Pure Form,Eye Creams,29,12.18,S04,Radiance skincare formula for everyday use.,Active
+P029,Radiance Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S05,Radiance skincare formula for everyday use.,Active
+P030,Radiance Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S06,Radiance skincare formula for everyday use.,Active
+P031,Barrier Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S01,Barrier skincare formula for everyday use.,Active
+P032,Barrier Cream,Nile Botanics,Moisturizers,28.75,11.5,S02,Barrier skincare formula for everyday use.,Active
+P033,Barrier SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S03,Barrier skincare formula for everyday use.,Active
+P034,Barrier Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S04,Barrier skincare formula for everyday use.,Active
+P035,Barrier Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S05,Barrier skincare formula for everyday use.,Active
+P036,Barrier Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S06,Barrier skincare formula for everyday use.,Active
+P037,Barrier AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S01,Barrier skincare formula for everyday use.,Active
+P038,Barrier Eye Balm,Pure Form,Eye Creams,29,12.18,S02,Barrier skincare formula for everyday use.,Active
+P039,Barrier Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S03,Barrier skincare formula for everyday use.,Active
+P040,Barrier Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S04,Barrier skincare formula for everyday use.,Active
+P041,Hydra Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S05,Hydra skincare formula for everyday use.,Active
+P042,Hydra Cream,Nile Botanics,Moisturizers,28.75,11.5,S06,Hydra skincare formula for everyday use.,Active
+P043,Hydra SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S01,Hydra skincare formula for everyday use.,Active
+P044,Hydra Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S02,Hydra skincare formula for everyday use.,Active
+P045,Hydra Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S03,Hydra skincare formula for everyday use.,Active
+P046,Hydra Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S04,Hydra skincare formula for everyday use.,Active
+P047,Hydra AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S05,Hydra skincare formula for everyday use.,Active
+P048,Hydra Eye Balm,Pure Form,Eye Creams,29,12.18,S06,Hydra skincare formula for everyday use.,Active
+P049,Hydra Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S01,Hydra skincare formula for everyday use.,Active
+P050,Hydra Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S02,Hydra skincare formula for everyday use.,Active
+P051,Clear Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S03,Clear skincare formula for everyday use.,Active
+P052,Clear Cream,Nile Botanics,Moisturizers,28.75,11.5,S04,Clear skincare formula for everyday use.,Active
+P053,Clear SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S05,Clear skincare formula for everyday use.,Active
+P054,Clear Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S06,Clear skincare formula for everyday use.,Active
+P055,Clear Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S01,Clear skincare formula for everyday use.,Active
+P056,Clear Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S02,Clear skincare formula for everyday use.,Active
+P057,Clear AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S03,Clear skincare formula for everyday use.,Active
+P058,Clear Eye Balm,Pure Form,Eye Creams,29,12.18,S04,Clear skincare formula for everyday use.,Active
+P059,Clear Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S05,Clear skincare formula for everyday use.,Active
+P060,Clear Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S06,Clear skincare formula for everyday use.,Active
+P061,Renew Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S01,Renew skincare formula for everyday use.,Active
+P062,Renew Cream,Nile Botanics,Moisturizers,28.75,11.5,S02,Renew skincare formula for everyday use.,Active
+P063,Renew SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S03,Renew skincare formula for everyday use.,Active
+P064,Renew Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S04,Renew skincare formula for everyday use.,Active
+P065,Renew Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S05,Renew skincare formula for everyday use.,Active
+P066,Renew Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S06,Renew skincare formula for everyday use.,Active
+P067,Renew AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S01,Renew skincare formula for everyday use.,Active
+P068,Renew Eye Balm,Pure Form,Eye Creams,29,12.18,S02,Renew skincare formula for everyday use.,Active
+P069,Renew Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S03,Renew skincare formula for everyday use.,Active
+P070,Renew Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S04,Renew skincare formula for everyday use.,Active
+P071,Silk Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S05,Silk skincare formula for everyday use.,Active
+P072,Silk Cream,Nile Botanics,Moisturizers,28.75,11.5,S06,Silk skincare formula for everyday use.,Active
+P073,Silk SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S01,Silk skincare formula for everyday use.,Active
+P074,Silk Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S02,Silk skincare formula for everyday use.,Active
+P075,Silk Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S03,Silk skincare formula for everyday use.,Active
+P076,Silk Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S04,Silk skincare formula for everyday use.,Active
+P077,Silk AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S05,Silk skincare formula for everyday use.,Active
+P078,Silk Eye Balm,Pure Form,Eye Creams,29,12.18,S06,Silk skincare formula for everyday use.,Active
+P079,Silk Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S01,Silk skincare formula for everyday use.,Active
+P080,Silk Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S02,Silk skincare formula for everyday use.,Active
+P081,Mineral Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S03,Mineral skincare formula for everyday use.,Active
+P082,Mineral Cream,Nile Botanics,Moisturizers,28.75,11.5,S04,Mineral skincare formula for everyday use.,Active
+P083,Mineral SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S05,Mineral skincare formula for everyday use.,Active
+P084,Mineral Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S06,Mineral skincare formula for everyday use.,Active
+P085,Mineral Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S01,Mineral skincare formula for everyday use.,Active
+P086,Mineral Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S02,Mineral skincare formula for everyday use.,Active
+P087,Mineral AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S03,Mineral skincare formula for everyday use.,Active
+P088,Mineral Eye Balm,Pure Form,Eye Creams,29,12.18,S04,Mineral skincare formula for everyday use.,Active
+P089,Mineral Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S05,Mineral skincare formula for everyday use.,Active
+P090,Mineral Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S06,Mineral skincare formula for everyday use.,Active
+P091,Night Gel Cleanser,Dew Theory,Facial Cleansers,12.8,4.61,S01,Night skincare formula for everyday use.,Active
+P092,Night Cream,Nile Botanics,Moisturizers,28.75,11.5,S02,Night skincare formula for everyday use.,Active
+P093,Night SPF 50 Fluid,Pure Form,Sunscreens,28,11.76,S03,Night skincare formula for everyday use.,Active
+P094,Night Vitamin C Serum,Sol & Skin,Serums,42.5,14.03,S04,Night skincare formula for everyday use.,Active
+P095,Night Balancing Toner,Lumiere Lab,Toners,20.9,7.94,S05,Night skincare formula for everyday use.,Active
+P096,Night Hydrogel Mask,Dew Theory,Face Masks,9.6,3.46,S06,Night skincare formula for everyday use.,Active
+P097,Night AHA Polish,Nile Botanics,Exfoliators,25.3,10.12,S01,Night skincare formula for everyday use.,Active
+P098,Night Eye Balm,Pure Form,Eye Creams,29,12.18,S02,Night skincare formula for everyday use.,Active
+P099,Night Lip Treatment,Sol & Skin,Lip Care,12.5,4.12,S03,Night skincare formula for everyday use.,Active
+P100,Night Spot Corrector,Lumiere Lab,Acne Care,19.8,7.52,S04,Night skincare formula for everyday use.,Active

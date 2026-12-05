@@ -1,0 +1,30 @@
+GLOW SKIN BUSINESS DASHBOARD
+HOW TO RUN
+
+REQUIREMENTS
+- Windows computer
+- Python 3 installed and available as py, python, or python3 in Command Prompt
+- Internet access on first run to install Flask and to load amCharts 5 from its CDN
+
+START THE APPLICATION
+1. Extract the project ZIP to a folder.
+2. Open the extracted GlowSkin folder.
+3. Double-click start.bat. The script installs Flask if needed and starts the local web server.
+4. Open a browser and visit http://127.0.0.1:5000.
+5. Keep the command window open while using the dashboard.
+6. To stop the server, return to the command window and press Ctrl+C.
+
+IF WINDOWS DOES NOT RECOGNIZE PYTHON
+Install Python 3 from https://www.python.org/downloads/ and enable the option to add Python to PATH. Close and reopen Command Prompt, then double-click start.bat again.
+
+REGENERATE THE DATA
+The ZIP already contains the CSV files and SQLite database. To rebuild them, open Command Prompt in the GlowSkin folder and run:
+
+    python generate_data.py
+
+The database is stored in database/glow_skin.db and source tables are stored in data/.
+
+NOTES
+- The dashboard uses synthetic coursework data.
+- The Flask server listens on this computer only (127.0.0.1).
+- amCharts 5 is loaded from its CDN, so chart display needs internet access.

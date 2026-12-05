@@ -1,0 +1,92 @@
+﻿Employee ID,Full Name,Job Title,Department,Branch ID,Manager ID,Salary,Hire Date,Employment Status
+E001,Amira Hassan,Branch Manager,Management,BR01,,6800,2018-03-13,Active
+E002,Omar Hassan,Sales Consultant,Sales,BR02,E001,3248.0,2018-05-23,Active
+E003,Lina Hassan,Sales Consultant,Sales,BR03,E001,2668.0,2018-08-02,Active
+E004,Youssef Hassan,Sales Consultant,Sales,BR04,E001,3625.0,2018-10-12,Active
+E005,Maya Hassan,Inventory Manager,Operations,BR05,E001,3042.0,2018-12-22,Active
+E006,Karim Hassan,Accountant,Finance,BR06,E001,4305.0,2019-03-03,Active
+E007,Nour Hassan,Sales Consultant,Sales,BR07,E001,2755.0,2019-05-13,Active
+E008,Adam Hassan,Marketing Associate,Management,BR01,E001,3600,2019-07-23,Active
+E009,Sara Hassan,Branch Manager,Management,BR02,E001,7616.0,2019-10-02,Active
+E010,Ziad Hassan,Sales Consultant,Sales,BR03,E001,2668.0,2019-12-12,Active
+E011,Jana Hassan,Sales Consultant,Sales,BR04,E001,3625.0,2020-02-21,Active
+E012,Tarek Hassan,Sales Consultant,Sales,BR05,E001,2262.0,2020-05-02,Active
+E013,Leila Hassan,Inventory Manager,Operations,BR06,E001,4095.0,2020-07-12,Active
+E014,Rami Hassan,Accountant,Finance,BR07,E001,3895.0,2020-09-21,Active
+E015,Farah Hassan,Sales Consultant,Sales,BR01,E001,2900,2020-12-01,Active
+E016,Hadi Hassan,Marketing Associate,Management,BR02,E001,4032.0,2021-02-10,Active
+E017,Mariam Hassan,Branch Manager,Management,BR03,E001,6256.0,2021-04-22,Active
+E018,Samir Hassan,Sales Consultant,Sales,BR04,E001,3625.0,2021-07-02,Active
+E019,Dina Hassan,Sales Consultant,Sales,BR05,E001,2262.0,2021-09-11,Active
+E020,Kareem Hassan,Sales Consultant,Sales,BR06,E001,3045.0,2021-11-21,Active
+E021,Amira Nasser,Inventory Manager,Operations,BR07,E001,3705.0,2022-01-31,Active
+E022,Omar Nasser,Accountant,Finance,BR01,E001,4100,2022-04-12,Active
+E023,Lina Nasser,Sales Consultant,Sales,BR02,E001,3248.0,2022-06-22,Active
+E024,Youssef Nasser,Marketing Associate,Management,BR03,E001,3312.0,2022-09-01,Active
+E025,Maya Nasser,Branch Manager,Management,BR04,E001,8500.0,2022-11-11,Active
+E026,Karim Nasser,Sales Consultant,Sales,BR05,E001,2262.0,2023-01-21,Active
+E027,Nour Nasser,Sales Consultant,Sales,BR06,E001,3045.0,2023-04-02,Active
+E028,Adam Nasser,Sales Consultant,Sales,BR07,E001,2755.0,2023-06-12,Active
+E029,Sara Nasser,Inventory Manager,Operations,BR01,E001,3900,2023-08-22,Active
+E030,Ziad Nasser,Accountant,Finance,BR02,E001,4592.0,2023-11-01,Active
+E031,Jana Nasser,Sales Consultant,Sales,BR03,E001,2668.0,2024-01-11,Active
+E032,Tarek Nasser,Marketing Associate,Management,BR04,E001,4500.0,2024-03-22,Active
+E033,Leila Nasser,Branch Manager,Management,BR05,E001,5304.0,2024-06-01,Active
+E034,Rami Nasser,Sales Consultant,Sales,BR06,E001,3045.0,2024-08-11,Active
+E035,Farah Nasser,Sales Consultant,Sales,BR07,E001,2755.0,2024-10-21,Active
+E036,Hadi Nasser,Sales Consultant,Sales,BR01,E001,2900,2024-12-31,Active
+E037,Mariam Nasser,Inventory Manager,Operations,BR02,E001,4368.0,2025-03-12,Active
+E038,Samir Nasser,Accountant,Finance,BR03,E001,3772.0,2025-05-22,Active
+E039,Dina Nasser,Sales Consultant,Sales,BR04,E001,3625.0,2025-08-01,Active
+E040,Kareem Nasser,Marketing Associate,Management,BR05,E001,2808.0,2025-10-11,Active
+E041,Amira Farouk,Branch Manager,Management,BR06,E001,7140.0,2025-12-21,Active
+E042,Omar Farouk,Sales Consultant,Sales,BR07,E001,2755.0,2026-03-02,Active
+E043,Lina Farouk,Sales Consultant,Sales,BR01,E001,2900,2026-05-12,Active
+E044,Youssef Farouk,Sales Consultant,Sales,BR02,E001,3248.0,2018-01-25,Active
+E045,Maya Farouk,Inventory Manager,Operations,BR03,E001,3588.0,2018-04-06,Active
+E046,Karim Farouk,Accountant,Finance,BR04,E001,5125.0,2018-06-16,Active
+E047,Nour Farouk,Sales Consultant,Sales,BR05,E001,2262.0,2018-08-26,Active
+E048,Adam Farouk,Marketing Associate,Management,BR06,E001,3780.0,2018-11-05,Active
+E049,Sara Farouk,Branch Manager,Management,BR07,E001,6460.0,2019-01-15,Active
+E050,Ziad Farouk,Sales Consultant,Sales,BR01,E001,2900,2019-03-27,Active
+E051,Jana Farouk,Sales Consultant,Sales,BR02,E001,3248.0,2019-06-06,Active
+E052,Tarek Farouk,Sales Consultant,Sales,BR03,E001,2668.0,2019-08-16,Active
+E053,Leila Farouk,Inventory Manager,Operations,BR04,E001,4875.0,2019-10-26,Active
+E054,Rami Farouk,Accountant,Finance,BR05,E001,3198.0,2020-01-05,Active
+E055,Farah Farouk,Sales Consultant,Sales,BR06,E001,3045.0,2020-03-16,Active
+E056,Hadi Farouk,Marketing Associate,Management,BR07,E001,3420.0,2020-05-26,Active
+E057,Mariam Farouk,Branch Manager,Management,BR01,E001,6800,2020-08-05,Active
+E058,Samir Farouk,Sales Consultant,Sales,BR02,E001,3248.0,2020-10-15,Active
+E059,Dina Farouk,Sales Consultant,Sales,BR03,E001,2668.0,2020-12-25,Active
+E060,Kareem Farouk,Sales Consultant,Sales,BR04,E001,3625.0,2021-03-06,Active
+E061,Amira Adel,Inventory Manager,Operations,BR05,E001,3042.0,2021-05-16,Active
+E062,Omar Adel,Accountant,Finance,BR06,E001,4305.0,2021-07-26,Active
+E063,Lina Adel,Sales Consultant,Sales,BR07,E001,2755.0,2021-10-05,Active
+E064,Youssef Adel,Marketing Associate,Management,BR01,E001,3600,2021-12-15,Active
+E065,Maya Adel,Branch Manager,Management,BR02,E001,7616.0,2022-02-24,Active
+E066,Karim Adel,Sales Consultant,Sales,BR03,E001,2668.0,2022-05-06,Active
+E067,Nour Adel,Sales Consultant,Sales,BR04,E001,3625.0,2022-07-16,Active
+E068,Adam Adel,Sales Consultant,Sales,BR05,E001,2262.0,2022-09-25,Active
+E069,Sara Adel,Inventory Manager,Operations,BR06,E001,4095.0,2022-12-05,Active
+E070,Ziad Adel,Accountant,Finance,BR07,E001,3895.0,2023-02-14,Active
+E071,Jana Adel,Sales Consultant,Sales,BR01,E001,2900,2023-04-26,Active
+E072,Tarek Adel,Marketing Associate,Management,BR02,E001,4032.0,2023-07-06,Active
+E073,Leila Adel,Branch Manager,Management,BR03,E001,6256.0,2023-09-15,Active
+E074,Rami Adel,Sales Consultant,Sales,BR04,E001,3625.0,2023-11-25,Active
+E075,Farah Adel,Sales Consultant,Sales,BR05,E001,2262.0,2024-02-04,Active
+E076,Hadi Adel,Sales Consultant,Sales,BR06,E001,3045.0,2024-04-15,Active
+E077,Mariam Adel,Inventory Manager,Operations,BR07,E001,3705.0,2024-06-25,Active
+E078,Samir Adel,Accountant,Finance,BR01,E001,4100,2024-09-04,Active
+E079,Dina Adel,Sales Consultant,Sales,BR02,E001,3248.0,2024-11-14,Active
+E080,Kareem Adel,Marketing Associate,Management,BR03,E001,3312.0,2025-01-24,Active
+E081,Amira Saleh,Branch Manager,Management,BR04,E001,8500.0,2025-04-05,Active
+E082,Omar Saleh,Sales Consultant,Sales,BR05,E001,2262.0,2025-06-15,Active
+E083,Lina Saleh,Sales Consultant,Sales,BR06,E001,3045.0,2025-08-25,Active
+E084,Youssef Saleh,Sales Consultant,Sales,BR07,E001,2755.0,2025-11-04,Active
+E085,Maya Saleh,Inventory Manager,Operations,BR01,E001,3900,2026-01-14,Active
+E086,Karim Saleh,Accountant,Finance,BR02,E001,4592.0,2026-03-26,Active
+E087,Nour Saleh,Sales Consultant,Sales,BR03,E001,2668.0,2026-06-05,Active
+E088,Adam Saleh,Marketing Associate,Management,BR04,E001,4500.0,2018-02-18,Active
+E089,Sara Saleh,Branch Manager,Management,BR05,E001,5304.0,2018-04-30,Active
+E090,Ziad Saleh,Sales Consultant,Sales,BR06,E001,3045.0,2018-07-10,Active
+E091,Jana Saleh,Sales Consultant,Sales,BR07,E001,2755.0,2018-09-19,Active

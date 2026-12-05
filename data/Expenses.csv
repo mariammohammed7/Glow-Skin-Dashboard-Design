@@ -1,0 +1,2353 @@
+﻿Expense ID,Branch ID,Expense Category,Expense Date,Amount,Description
+EX00001,BR01,Rent,2023-01-25,7114.49,Rent - Glow Skin Cairo
+EX00002,BR01,Salaries,2023-01-25,14219.25,Salaries - Glow Skin Cairo
+EX00003,BR01,Utilities,2023-01-25,1407.64,Utilities - Glow Skin Cairo
+EX00004,BR01,Marketing,2023-01-25,1978.21,Marketing - Glow Skin Cairo
+EX00005,BR01,Transportation,2023-01-25,865.15,Transportation - Glow Skin Cairo
+EX00006,BR01,Maintenance,2023-01-25,753.39,Maintenance - Glow Skin Cairo
+EX00007,BR01,Other Operating Expenses,2023-01-25,600.75,Other Operating Expenses - Glow Skin Cairo
+EX00008,BR01,Rent,2023-02-25,6820.56,Rent - Glow Skin Cairo
+EX00009,BR01,Salaries,2023-02-25,15026.28,Salaries - Glow Skin Cairo
+EX00010,BR01,Utilities,2023-02-25,1263.05,Utilities - Glow Skin Cairo
+EX00011,BR01,Marketing,2023-02-25,1831.51,Marketing - Glow Skin Cairo
+EX00012,BR01,Transportation,2023-02-25,866.28,Transportation - Glow Skin Cairo
+EX00013,BR01,Maintenance,2023-02-25,715.59,Maintenance - Glow Skin Cairo
+EX00014,BR01,Other Operating Expenses,2023-02-25,632.47,Other Operating Expenses - Glow Skin Cairo
+EX00015,BR01,Rent,2023-03-25,6974.95,Rent - Glow Skin Cairo
+EX00016,BR01,Salaries,2023-03-25,14531.29,Salaries - Glow Skin Cairo
+EX00017,BR01,Utilities,2023-03-25,1277.18,Utilities - Glow Skin Cairo
+EX00018,BR01,Marketing,2023-03-25,2027.51,Marketing - Glow Skin Cairo
+EX00019,BR01,Transportation,2023-03-25,914.76,Transportation - Glow Skin Cairo
+EX00020,BR01,Maintenance,2023-03-25,739.85,Maintenance - Glow Skin Cairo
+EX00021,BR01,Other Operating Expenses,2023-03-25,655.68,Other Operating Expenses - Glow Skin Cairo
+EX00022,BR01,Rent,2023-04-25,7039.56,Rent - Glow Skin Cairo
+EX00023,BR01,Salaries,2023-04-25,14426.91,Salaries - Glow Skin Cairo
+EX00024,BR01,Utilities,2023-04-25,1261.78,Utilities - Glow Skin Cairo
+EX00025,BR01,Marketing,2023-04-25,1894.59,Marketing - Glow Skin Cairo
+EX00026,BR01,Transportation,2023-04-25,892.12,Transportation - Glow Skin Cairo
+EX00027,BR01,Maintenance,2023-04-25,727.6,Maintenance - Glow Skin Cairo
+EX00028,BR01,Other Operating Expenses,2023-04-25,622.37,Other Operating Expenses - Glow Skin Cairo
+EX00029,BR01,Rent,2023-05-25,6595.33,Rent - Glow Skin Cairo
+EX00030,BR01,Salaries,2023-05-25,14380.9,Salaries - Glow Skin Cairo
+EX00031,BR01,Utilities,2023-05-25,1456.2,Utilities - Glow Skin Cairo
+EX00032,BR01,Marketing,2023-05-25,1866.39,Marketing - Glow Skin Cairo
+EX00033,BR01,Transportation,2023-05-25,870.27,Transportation - Glow Skin Cairo
+EX00034,BR01,Maintenance,2023-05-25,727.28,Maintenance - Glow Skin Cairo
+EX00035,BR01,Other Operating Expenses,2023-05-25,623.9,Other Operating Expenses - Glow Skin Cairo
+EX00036,BR01,Rent,2023-06-25,7154.17,Rent - Glow Skin Cairo
+EX00037,BR01,Salaries,2023-06-25,14623.51,Salaries - Glow Skin Cairo
+EX00038,BR01,Utilities,2023-06-25,1422.61,Utilities - Glow Skin Cairo
+EX00039,BR01,Marketing,2023-06-25,2030.04,Marketing - Glow Skin Cairo
+EX00040,BR01,Transportation,2023-06-25,851.77,Transportation - Glow Skin Cairo
+EX00041,BR01,Maintenance,2023-06-25,705.08,Maintenance - Glow Skin Cairo
+EX00042,BR01,Other Operating Expenses,2023-06-25,651.73,Other Operating Expenses - Glow Skin Cairo
+EX00043,BR01,Rent,2023-07-25,6994.2,Rent - Glow Skin Cairo
+EX00044,BR01,Salaries,2023-07-25,14438.9,Salaries - Glow Skin Cairo
+EX00045,BR01,Utilities,2023-07-25,1286.97,Utilities - Glow Skin Cairo
+EX00046,BR01,Marketing,2023-07-25,1928.38,Marketing - Glow Skin Cairo
+EX00047,BR01,Transportation,2023-07-25,902.93,Transportation - Glow Skin Cairo
+EX00048,BR01,Maintenance,2023-07-25,766.38,Maintenance - Glow Skin Cairo
+EX00049,BR01,Other Operating Expenses,2023-07-25,624.22,Other Operating Expenses - Glow Skin Cairo
+EX00050,BR01,Rent,2023-08-25,6725.11,Rent - Glow Skin Cairo
+EX00051,BR01,Salaries,2023-08-25,15597.24,Salaries - Glow Skin Cairo
+EX00052,BR01,Utilities,2023-08-25,1309.44,Utilities - Glow Skin Cairo
+EX00053,BR01,Marketing,2023-08-25,1842.09,Marketing - Glow Skin Cairo
+EX00054,BR01,Transportation,2023-08-25,884.57,Transportation - Glow Skin Cairo
+EX00055,BR01,Maintenance,2023-08-25,703.01,Maintenance - Glow Skin Cairo
+EX00056,BR01,Other Operating Expenses,2023-08-25,601.6,Other Operating Expenses - Glow Skin Cairo
+EX00057,BR01,Rent,2023-09-25,7073.13,Rent - Glow Skin Cairo
+EX00058,BR01,Salaries,2023-09-25,14789.39,Salaries - Glow Skin Cairo
+EX00059,BR01,Utilities,2023-09-25,1259.42,Utilities - Glow Skin Cairo
+EX00060,BR01,Marketing,2023-09-25,1949.29,Marketing - Glow Skin Cairo
+EX00061,BR01,Transportation,2023-09-25,941.02,Transportation - Glow Skin Cairo
+EX00062,BR01,Maintenance,2023-09-25,774.31,Maintenance - Glow Skin Cairo
+EX00063,BR01,Other Operating Expenses,2023-09-25,622.28,Other Operating Expenses - Glow Skin Cairo
+EX00064,BR01,Rent,2023-10-25,6809.36,Rent - Glow Skin Cairo
+EX00065,BR01,Salaries,2023-10-25,15338.91,Salaries - Glow Skin Cairo
+EX00066,BR01,Utilities,2023-10-25,1323.61,Utilities - Glow Skin Cairo
+EX00067,BR01,Marketing,2023-10-25,1954.52,Marketing - Glow Skin Cairo
+EX00068,BR01,Transportation,2023-10-25,908.46,Transportation - Glow Skin Cairo
+EX00069,BR01,Maintenance,2023-10-25,781.39,Maintenance - Glow Skin Cairo
+EX00070,BR01,Other Operating Expenses,2023-10-25,663.53,Other Operating Expenses - Glow Skin Cairo
+EX00071,BR01,Rent,2023-11-25,6567.24,Rent - Glow Skin Cairo
+EX00072,BR01,Salaries,2023-11-25,14114.47,Salaries - Glow Skin Cairo
+EX00073,BR01,Utilities,2023-11-25,1400.2,Utilities - Glow Skin Cairo
+EX00074,BR01,Marketing,2023-11-25,1860.26,Marketing - Glow Skin Cairo
+EX00075,BR01,Transportation,2023-11-25,941.27,Transportation - Glow Skin Cairo
+EX00076,BR01,Maintenance,2023-11-25,704.28,Maintenance - Glow Skin Cairo
+EX00077,BR01,Other Operating Expenses,2023-11-25,640.97,Other Operating Expenses - Glow Skin Cairo
+EX00078,BR01,Rent,2023-12-25,6655.86,Rent - Glow Skin Cairo
+EX00079,BR01,Salaries,2023-12-25,14858.93,Salaries - Glow Skin Cairo
+EX00080,BR01,Utilities,2023-12-25,1455.54,Utilities - Glow Skin Cairo
+EX00081,BR01,Marketing,2023-12-25,1765.03,Marketing - Glow Skin Cairo
+EX00082,BR01,Transportation,2023-12-25,896.25,Transportation - Glow Skin Cairo
+EX00083,BR01,Maintenance,2023-12-25,705.24,Maintenance - Glow Skin Cairo
+EX00084,BR01,Other Operating Expenses,2023-12-25,646.04,Other Operating Expenses - Glow Skin Cairo
+EX00085,BR01,Rent,2024-01-25,7271.12,Rent - Glow Skin Cairo
+EX00086,BR01,Salaries,2024-01-25,16178.26,Salaries - Glow Skin Cairo
+EX00087,BR01,Utilities,2024-01-25,1424.09,Utilities - Glow Skin Cairo
+EX00088,BR01,Marketing,2024-01-25,1941.65,Marketing - Glow Skin Cairo
+EX00089,BR01,Transportation,2024-01-25,914.17,Transportation - Glow Skin Cairo
+EX00090,BR01,Maintenance,2024-01-25,763.93,Maintenance - Glow Skin Cairo
+EX00091,BR01,Other Operating Expenses,2024-01-25,623.06,Other Operating Expenses - Glow Skin Cairo
+EX00092,BR01,Rent,2024-02-25,7743.86,Rent - Glow Skin Cairo
+EX00093,BR01,Salaries,2024-02-25,16009.91,Salaries - Glow Skin Cairo
+EX00094,BR01,Utilities,2024-02-25,1418.9,Utilities - Glow Skin Cairo
+EX00095,BR01,Marketing,2024-02-25,2005.11,Marketing - Glow Skin Cairo
+EX00096,BR01,Transportation,2024-02-25,924.71,Transportation - Glow Skin Cairo
+EX00097,BR01,Maintenance,2024-02-25,788.65,Maintenance - Glow Skin Cairo
+EX00098,BR01,Other Operating Expenses,2024-02-25,608.41,Other Operating Expenses - Glow Skin Cairo
+EX00099,BR01,Rent,2024-03-25,7310.33,Rent - Glow Skin Cairo
+EX00100,BR01,Salaries,2024-03-25,14910.51,Salaries - Glow Skin Cairo
+EX00101,BR01,Utilities,2024-03-25,1438.22,Utilities - Glow Skin Cairo
+EX00102,BR01,Marketing,2024-03-25,2034.35,Marketing - Glow Skin Cairo
+EX00103,BR01,Transportation,2024-03-25,945.5,Transportation - Glow Skin Cairo
+EX00104,BR01,Maintenance,2024-03-25,742.72,Maintenance - Glow Skin Cairo
+EX00105,BR01,Other Operating Expenses,2024-03-25,639.24,Other Operating Expenses - Glow Skin Cairo
+EX00106,BR01,Rent,2024-04-25,7759.34,Rent - Glow Skin Cairo
+EX00107,BR01,Salaries,2024-04-25,16592.87,Salaries - Glow Skin Cairo
+EX00108,BR01,Utilities,2024-04-25,1460.62,Utilities - Glow Skin Cairo
+EX00109,BR01,Marketing,2024-04-25,2074.93,Marketing - Glow Skin Cairo
+EX00110,BR01,Transportation,2024-04-25,891.46,Transportation - Glow Skin Cairo
+EX00111,BR01,Maintenance,2024-04-25,774.16,Maintenance - Glow Skin Cairo
+EX00112,BR01,Other Operating Expenses,2024-04-25,674.4,Other Operating Expenses - Glow Skin Cairo
+EX00113,BR01,Rent,2024-05-25,6752.06,Rent - Glow Skin Cairo
+EX00114,BR01,Salaries,2024-05-25,15403.71,Salaries - Glow Skin Cairo
+EX00115,BR01,Utilities,2024-05-25,1340.36,Utilities - Glow Skin Cairo
+EX00116,BR01,Marketing,2024-05-25,1843.87,Marketing - Glow Skin Cairo
+EX00117,BR01,Transportation,2024-05-25,1009.89,Transportation - Glow Skin Cairo
+EX00118,BR01,Maintenance,2024-05-25,749.7,Maintenance - Glow Skin Cairo
+EX00119,BR01,Other Operating Expenses,2024-05-25,612.83,Other Operating Expenses - Glow Skin Cairo
+EX00120,BR01,Rent,2024-06-25,7496.03,Rent - Glow Skin Cairo
+EX00121,BR01,Salaries,2024-06-25,15686.41,Salaries - Glow Skin Cairo
+EX00122,BR01,Utilities,2024-06-25,1378.49,Utilities - Glow Skin Cairo
+EX00123,BR01,Marketing,2024-06-25,1842.12,Marketing - Glow Skin Cairo
+EX00124,BR01,Transportation,2024-06-25,938.37,Transportation - Glow Skin Cairo
+EX00125,BR01,Maintenance,2024-06-25,731.81,Maintenance - Glow Skin Cairo
+EX00126,BR01,Other Operating Expenses,2024-06-25,628.45,Other Operating Expenses - Glow Skin Cairo
+EX00127,BR01,Rent,2024-07-25,7349.37,Rent - Glow Skin Cairo
+EX00128,BR01,Salaries,2024-07-25,14960.72,Salaries - Glow Skin Cairo
+EX00129,BR01,Utilities,2024-07-25,1441.35,Utilities - Glow Skin Cairo
+EX00130,BR01,Marketing,2024-07-25,2097.14,Marketing - Glow Skin Cairo
+EX00131,BR01,Transportation,2024-07-25,911.05,Transportation - Glow Skin Cairo
+EX00132,BR01,Maintenance,2024-07-25,808.29,Maintenance - Glow Skin Cairo
+EX00133,BR01,Other Operating Expenses,2024-07-25,678.11,Other Operating Expenses - Glow Skin Cairo
+EX00134,BR01,Rent,2024-08-25,7376.89,Rent - Glow Skin Cairo
+EX00135,BR01,Salaries,2024-08-25,15146.32,Salaries - Glow Skin Cairo
+EX00136,BR01,Utilities,2024-08-25,1440.43,Utilities - Glow Skin Cairo
+EX00137,BR01,Marketing,2024-08-25,1942.79,Marketing - Glow Skin Cairo
+EX00138,BR01,Transportation,2024-08-25,908.26,Transportation - Glow Skin Cairo
+EX00139,BR01,Maintenance,2024-08-25,776.08,Maintenance - Glow Skin Cairo
+EX00140,BR01,Other Operating Expenses,2024-08-25,658.09,Other Operating Expenses - Glow Skin Cairo
+EX00141,BR01,Rent,2024-09-25,6825.63,Rent - Glow Skin Cairo
+EX00142,BR01,Salaries,2024-09-25,14789.35,Salaries - Glow Skin Cairo
+EX00143,BR01,Utilities,2024-09-25,1462.84,Utilities - Glow Skin Cairo
+EX00144,BR01,Marketing,2024-09-25,1906.52,Marketing - Glow Skin Cairo
+EX00145,BR01,Transportation,2024-09-25,909.41,Transportation - Glow Skin Cairo
+EX00146,BR01,Maintenance,2024-09-25,725.57,Maintenance - Glow Skin Cairo
+EX00147,BR01,Other Operating Expenses,2024-09-25,671.28,Other Operating Expenses - Glow Skin Cairo
+EX00148,BR01,Rent,2024-10-25,7379.99,Rent - Glow Skin Cairo
+EX00149,BR01,Salaries,2024-10-25,16217.98,Salaries - Glow Skin Cairo
+EX00150,BR01,Utilities,2024-10-25,1378.31,Utilities - Glow Skin Cairo
+EX00151,BR01,Marketing,2024-10-25,2051.27,Marketing - Glow Skin Cairo
+EX00152,BR01,Transportation,2024-10-25,955.74,Transportation - Glow Skin Cairo
+EX00153,BR01,Maintenance,2024-10-25,745.71,Maintenance - Glow Skin Cairo
+EX00154,BR01,Other Operating Expenses,2024-10-25,672.28,Other Operating Expenses - Glow Skin Cairo
+EX00155,BR01,Rent,2024-11-25,7688.81,Rent - Glow Skin Cairo
+EX00156,BR01,Salaries,2024-11-25,15990.85,Salaries - Glow Skin Cairo
+EX00157,BR01,Utilities,2024-11-25,1408.54,Utilities - Glow Skin Cairo
+EX00158,BR01,Marketing,2024-11-25,1873.6,Marketing - Glow Skin Cairo
+EX00159,BR01,Transportation,2024-11-25,982.64,Transportation - Glow Skin Cairo
+EX00160,BR01,Maintenance,2024-11-25,827.67,Maintenance - Glow Skin Cairo
+EX00161,BR01,Other Operating Expenses,2024-11-25,603.59,Other Operating Expenses - Glow Skin Cairo
+EX00162,BR01,Rent,2024-12-25,7614.89,Rent - Glow Skin Cairo
+EX00163,BR01,Salaries,2024-12-25,14775.55,Salaries - Glow Skin Cairo
+EX00164,BR01,Utilities,2024-12-25,1343.41,Utilities - Glow Skin Cairo
+EX00165,BR01,Marketing,2024-12-25,2081.46,Marketing - Glow Skin Cairo
+EX00166,BR01,Transportation,2024-12-25,917.91,Transportation - Glow Skin Cairo
+EX00167,BR01,Maintenance,2024-12-25,816.94,Maintenance - Glow Skin Cairo
+EX00168,BR01,Other Operating Expenses,2024-12-25,599.84,Other Operating Expenses - Glow Skin Cairo
+EX00169,BR01,Rent,2025-01-25,7578.45,Rent - Glow Skin Cairo
+EX00170,BR01,Salaries,2025-01-25,16052.7,Salaries - Glow Skin Cairo
+EX00171,BR01,Utilities,2025-01-25,1504.68,Utilities - Glow Skin Cairo
+EX00172,BR01,Marketing,2025-01-25,1994.23,Marketing - Glow Skin Cairo
+EX00173,BR01,Transportation,2025-01-25,979.09,Transportation - Glow Skin Cairo
+EX00174,BR01,Maintenance,2025-01-25,755.27,Maintenance - Glow Skin Cairo
+EX00175,BR01,Other Operating Expenses,2025-01-25,673.51,Other Operating Expenses - Glow Skin Cairo
+EX00176,BR01,Rent,2025-02-25,7426.7,Rent - Glow Skin Cairo
+EX00177,BR01,Salaries,2025-02-25,15921.76,Salaries - Glow Skin Cairo
+EX00178,BR01,Utilities,2025-02-25,1462.95,Utilities - Glow Skin Cairo
+EX00179,BR01,Marketing,2025-02-25,1989.55,Marketing - Glow Skin Cairo
+EX00180,BR01,Transportation,2025-02-25,982.24,Transportation - Glow Skin Cairo
+EX00181,BR01,Maintenance,2025-02-25,804.69,Maintenance - Glow Skin Cairo
+EX00182,BR01,Other Operating Expenses,2025-02-25,705.71,Other Operating Expenses - Glow Skin Cairo
+EX00183,BR01,Rent,2025-03-25,7951.62,Rent - Glow Skin Cairo
+EX00184,BR01,Salaries,2025-03-25,17299.43,Salaries - Glow Skin Cairo
+EX00185,BR01,Utilities,2025-03-25,1566.19,Utilities - Glow Skin Cairo
+EX00186,BR01,Marketing,2025-03-25,2148.99,Marketing - Glow Skin Cairo
+EX00187,BR01,Transportation,2025-03-25,1009.91,Transportation - Glow Skin Cairo
+EX00188,BR01,Maintenance,2025-03-25,841.66,Maintenance - Glow Skin Cairo
+EX00189,BR01,Other Operating Expenses,2025-03-25,673.55,Other Operating Expenses - Glow Skin Cairo
+EX00190,BR01,Rent,2025-04-25,7554.05,Rent - Glow Skin Cairo
+EX00191,BR01,Salaries,2025-04-25,16897.14,Salaries - Glow Skin Cairo
+EX00192,BR01,Utilities,2025-04-25,1509.18,Utilities - Glow Skin Cairo
+EX00193,BR01,Marketing,2025-04-25,2064.76,Marketing - Glow Skin Cairo
+EX00194,BR01,Transportation,2025-04-25,969.59,Transportation - Glow Skin Cairo
+EX00195,BR01,Maintenance,2025-04-25,782.87,Maintenance - Glow Skin Cairo
+EX00196,BR01,Other Operating Expenses,2025-04-25,620.23,Other Operating Expenses - Glow Skin Cairo
+EX00197,BR01,Rent,2025-05-25,7413.58,Rent - Glow Skin Cairo
+EX00198,BR01,Salaries,2025-05-25,16116.49,Salaries - Glow Skin Cairo
+EX00199,BR01,Utilities,2025-05-25,1505.82,Utilities - Glow Skin Cairo
+EX00200,BR01,Marketing,2025-05-25,2116.88,Marketing - Glow Skin Cairo
+EX00201,BR01,Transportation,2025-05-25,937.21,Transportation - Glow Skin Cairo
+EX00202,BR01,Maintenance,2025-05-25,808.17,Maintenance - Glow Skin Cairo
+EX00203,BR01,Other Operating Expenses,2025-05-25,717.13,Other Operating Expenses - Glow Skin Cairo
+EX00204,BR01,Rent,2025-06-25,8061.39,Rent - Glow Skin Cairo
+EX00205,BR01,Salaries,2025-06-25,15914.33,Salaries - Glow Skin Cairo
+EX00206,BR01,Utilities,2025-06-25,1398.19,Utilities - Glow Skin Cairo
+EX00207,BR01,Marketing,2025-06-25,2122.72,Marketing - Glow Skin Cairo
+EX00208,BR01,Transportation,2025-06-25,907.53,Transportation - Glow Skin Cairo
+EX00209,BR01,Maintenance,2025-06-25,794.1,Maintenance - Glow Skin Cairo
+EX00210,BR01,Other Operating Expenses,2025-06-25,670.11,Other Operating Expenses - Glow Skin Cairo
+EX00211,BR01,Rent,2025-07-25,7007.01,Rent - Glow Skin Cairo
+EX00212,BR01,Salaries,2025-07-25,15740.09,Salaries - Glow Skin Cairo
+EX00213,BR01,Utilities,2025-07-25,1379.58,Utilities - Glow Skin Cairo
+EX00214,BR01,Marketing,2025-07-25,2007.0,Marketing - Glow Skin Cairo
+EX00215,BR01,Transportation,2025-07-25,943.05,Transportation - Glow Skin Cairo
+EX00216,BR01,Maintenance,2025-07-25,851.43,Maintenance - Glow Skin Cairo
+EX00217,BR01,Other Operating Expenses,2025-07-25,678.16,Other Operating Expenses - Glow Skin Cairo
+EX00218,BR01,Rent,2025-08-25,7038.53,Rent - Glow Skin Cairo
+EX00219,BR01,Salaries,2025-08-25,15654.41,Salaries - Glow Skin Cairo
+EX00220,BR01,Utilities,2025-08-25,1463.89,Utilities - Glow Skin Cairo
+EX00221,BR01,Marketing,2025-08-25,1907.72,Marketing - Glow Skin Cairo
+EX00222,BR01,Transportation,2025-08-25,1007.6,Transportation - Glow Skin Cairo
+EX00223,BR01,Maintenance,2025-08-25,771.5,Maintenance - Glow Skin Cairo
+EX00224,BR01,Other Operating Expenses,2025-08-25,680.0,Other Operating Expenses - Glow Skin Cairo
+EX00225,BR01,Rent,2025-09-25,8097.22,Rent - Glow Skin Cairo
+EX00226,BR01,Salaries,2025-09-25,16980.21,Salaries - Glow Skin Cairo
+EX00227,BR01,Utilities,2025-09-25,1548.15,Utilities - Glow Skin Cairo
+EX00228,BR01,Marketing,2025-09-25,2177.7,Marketing - Glow Skin Cairo
+EX00229,BR01,Transportation,2025-09-25,1051.69,Transportation - Glow Skin Cairo
+EX00230,BR01,Maintenance,2025-09-25,816.84,Maintenance - Glow Skin Cairo
+EX00231,BR01,Other Operating Expenses,2025-09-25,666.55,Other Operating Expenses - Glow Skin Cairo
+EX00232,BR01,Rent,2025-10-25,7535.26,Rent - Glow Skin Cairo
+EX00233,BR01,Salaries,2025-10-25,17104.99,Salaries - Glow Skin Cairo
+EX00234,BR01,Utilities,2025-10-25,1523.47,Utilities - Glow Skin Cairo
+EX00235,BR01,Marketing,2025-10-25,2140.99,Marketing - Glow Skin Cairo
+EX00236,BR01,Transportation,2025-10-25,911.55,Transportation - Glow Skin Cairo
+EX00237,BR01,Maintenance,2025-10-25,744.69,Maintenance - Glow Skin Cairo
+EX00238,BR01,Other Operating Expenses,2025-10-25,706.8,Other Operating Expenses - Glow Skin Cairo
+EX00239,BR01,Rent,2025-11-25,7173.64,Rent - Glow Skin Cairo
+EX00240,BR01,Salaries,2025-11-25,16769.56,Salaries - Glow Skin Cairo
+EX00241,BR01,Utilities,2025-11-25,1549.85,Utilities - Glow Skin Cairo
+EX00242,BR01,Marketing,2025-11-25,1934.52,Marketing - Glow Skin Cairo
+EX00243,BR01,Transportation,2025-11-25,967.28,Transportation - Glow Skin Cairo
+EX00244,BR01,Maintenance,2025-11-25,842.37,Maintenance - Glow Skin Cairo
+EX00245,BR01,Other Operating Expenses,2025-11-25,623.29,Other Operating Expenses - Glow Skin Cairo
+EX00246,BR01,Rent,2025-12-25,7720.47,Rent - Glow Skin Cairo
+EX00247,BR01,Salaries,2025-12-25,15140.35,Salaries - Glow Skin Cairo
+EX00248,BR01,Utilities,2025-12-25,1380.32,Utilities - Glow Skin Cairo
+EX00249,BR01,Marketing,2025-12-25,2060.53,Marketing - Glow Skin Cairo
+EX00250,BR01,Transportation,2025-12-25,1049.67,Transportation - Glow Skin Cairo
+EX00251,BR01,Maintenance,2025-12-25,764.46,Maintenance - Glow Skin Cairo
+EX00252,BR01,Other Operating Expenses,2025-12-25,678.88,Other Operating Expenses - Glow Skin Cairo
+EX00253,BR01,Rent,2026-01-25,7279.48,Rent - Glow Skin Cairo
+EX00254,BR01,Salaries,2026-01-25,17644.08,Salaries - Glow Skin Cairo
+EX00255,BR01,Utilities,2026-01-25,1602.09,Utilities - Glow Skin Cairo
+EX00256,BR01,Marketing,2026-01-25,2064.73,Marketing - Glow Skin Cairo
+EX00257,BR01,Transportation,2026-01-25,1047.01,Transportation - Glow Skin Cairo
+EX00258,BR01,Maintenance,2026-01-25,881.0,Maintenance - Glow Skin Cairo
+EX00259,BR01,Other Operating Expenses,2026-01-25,701.22,Other Operating Expenses - Glow Skin Cairo
+EX00260,BR01,Rent,2026-02-25,8365.69,Rent - Glow Skin Cairo
+EX00261,BR01,Salaries,2026-02-25,16839.42,Salaries - Glow Skin Cairo
+EX00262,BR01,Utilities,2026-02-25,1623.07,Utilities - Glow Skin Cairo
+EX00263,BR01,Marketing,2026-02-25,2092.2,Marketing - Glow Skin Cairo
+EX00264,BR01,Transportation,2026-02-25,1066.47,Transportation - Glow Skin Cairo
+EX00265,BR01,Maintenance,2026-02-25,851.73,Maintenance - Glow Skin Cairo
+EX00266,BR01,Other Operating Expenses,2026-02-25,647.3,Other Operating Expenses - Glow Skin Cairo
+EX00267,BR01,Rent,2026-03-25,8226.05,Rent - Glow Skin Cairo
+EX00268,BR01,Salaries,2026-03-25,16802.28,Salaries - Glow Skin Cairo
+EX00269,BR01,Utilities,2026-03-25,1574.98,Utilities - Glow Skin Cairo
+EX00270,BR01,Marketing,2026-03-25,1991.06,Marketing - Glow Skin Cairo
+EX00271,BR01,Transportation,2026-03-25,1006.71,Transportation - Glow Skin Cairo
+EX00272,BR01,Maintenance,2026-03-25,802.86,Maintenance - Glow Skin Cairo
+EX00273,BR01,Other Operating Expenses,2026-03-25,661.11,Other Operating Expenses - Glow Skin Cairo
+EX00274,BR01,Rent,2026-04-25,7851.83,Rent - Glow Skin Cairo
+EX00275,BR01,Salaries,2026-04-25,15978.51,Salaries - Glow Skin Cairo
+EX00276,BR01,Utilities,2026-04-25,1579.04,Utilities - Glow Skin Cairo
+EX00277,BR01,Marketing,2026-04-25,2229.93,Marketing - Glow Skin Cairo
+EX00278,BR01,Transportation,2026-04-25,940.01,Transportation - Glow Skin Cairo
+EX00279,BR01,Maintenance,2026-04-25,802.64,Maintenance - Glow Skin Cairo
+EX00280,BR01,Other Operating Expenses,2026-04-25,676.82,Other Operating Expenses - Glow Skin Cairo
+EX00281,BR01,Rent,2026-05-25,7659.78,Rent - Glow Skin Cairo
+EX00282,BR01,Salaries,2026-05-25,16969.38,Salaries - Glow Skin Cairo
+EX00283,BR01,Utilities,2026-05-25,1567.55,Utilities - Glow Skin Cairo
+EX00284,BR01,Marketing,2026-05-25,2143.85,Marketing - Glow Skin Cairo
+EX00285,BR01,Transportation,2026-05-25,1009.69,Transportation - Glow Skin Cairo
+EX00286,BR01,Maintenance,2026-05-25,783.12,Maintenance - Glow Skin Cairo
+EX00287,BR01,Other Operating Expenses,2026-05-25,649.94,Other Operating Expenses - Glow Skin Cairo
+EX00288,BR01,Rent,2026-06-25,8114.23,Rent - Glow Skin Cairo
+EX00289,BR01,Salaries,2026-06-25,16010.33,Salaries - Glow Skin Cairo
+EX00290,BR01,Utilities,2026-06-25,1543.66,Utilities - Glow Skin Cairo
+EX00291,BR01,Marketing,2026-06-25,2270.46,Marketing - Glow Skin Cairo
+EX00292,BR01,Transportation,2026-06-25,1055.71,Transportation - Glow Skin Cairo
+EX00293,BR01,Maintenance,2026-06-25,866.49,Maintenance - Glow Skin Cairo
+EX00294,BR01,Other Operating Expenses,2026-06-25,663.06,Other Operating Expenses - Glow Skin Cairo
+EX00295,BR01,Rent,2026-07-25,7698.51,Rent - Glow Skin Cairo
+EX00296,BR01,Salaries,2026-07-25,15748.61,Salaries - Glow Skin Cairo
+EX00297,BR01,Utilities,2026-07-25,1573.92,Utilities - Glow Skin Cairo
+EX00298,BR01,Marketing,2026-07-25,2042.63,Marketing - Glow Skin Cairo
+EX00299,BR01,Transportation,2026-07-25,1066.41,Transportation - Glow Skin Cairo
+EX00300,BR01,Maintenance,2026-07-25,848.34,Maintenance - Glow Skin Cairo
+EX00301,BR01,Other Operating Expenses,2026-07-25,733.72,Other Operating Expenses - Glow Skin Cairo
+EX00302,BR01,Rent,2026-08-25,7483.71,Rent - Glow Skin Cairo
+EX00303,BR01,Salaries,2026-08-25,17439.89,Salaries - Glow Skin Cairo
+EX00304,BR01,Utilities,2026-08-25,1439.46,Utilities - Glow Skin Cairo
+EX00305,BR01,Marketing,2026-08-25,1981.36,Marketing - Glow Skin Cairo
+EX00306,BR01,Transportation,2026-08-25,1046.49,Transportation - Glow Skin Cairo
+EX00307,BR01,Maintenance,2026-08-25,790.77,Maintenance - Glow Skin Cairo
+EX00308,BR01,Other Operating Expenses,2026-08-25,655.09,Other Operating Expenses - Glow Skin Cairo
+EX00309,BR01,Rent,2026-09-25,7629.44,Rent - Glow Skin Cairo
+EX00310,BR01,Salaries,2026-09-25,16111.37,Salaries - Glow Skin Cairo
+EX00311,BR01,Utilities,2026-09-25,1452.07,Utilities - Glow Skin Cairo
+EX00312,BR01,Marketing,2026-09-25,2244.41,Marketing - Glow Skin Cairo
+EX00313,BR01,Transportation,2026-09-25,966.36,Transportation - Glow Skin Cairo
+EX00314,BR01,Maintenance,2026-09-25,805.27,Maintenance - Glow Skin Cairo
+EX00315,BR01,Other Operating Expenses,2026-09-25,712.66,Other Operating Expenses - Glow Skin Cairo
+EX00316,BR01,Rent,2026-10-25,7569.72,Rent - Glow Skin Cairo
+EX00317,BR01,Salaries,2026-10-25,16773.1,Salaries - Glow Skin Cairo
+EX00318,BR01,Utilities,2026-10-25,1540.82,Utilities - Glow Skin Cairo
+EX00319,BR01,Marketing,2026-10-25,2074.99,Marketing - Glow Skin Cairo
+EX00320,BR01,Transportation,2026-10-25,1036.78,Transportation - Glow Skin Cairo
+EX00321,BR01,Maintenance,2026-10-25,824.45,Maintenance - Glow Skin Cairo
+EX00322,BR01,Other Operating Expenses,2026-10-25,705.78,Other Operating Expenses - Glow Skin Cairo
+EX00323,BR01,Rent,2026-11-25,8233.88,Rent - Glow Skin Cairo
+EX00324,BR01,Salaries,2026-11-25,15636.93,Salaries - Glow Skin Cairo
+EX00325,BR01,Utilities,2026-11-25,1599.02,Utilities - Glow Skin Cairo
+EX00326,BR01,Marketing,2026-11-25,2086.66,Marketing - Glow Skin Cairo
+EX00327,BR01,Transportation,2026-11-25,1021.04,Transportation - Glow Skin Cairo
+EX00328,BR01,Maintenance,2026-11-25,794.82,Maintenance - Glow Skin Cairo
+EX00329,BR01,Other Operating Expenses,2026-11-25,713.13,Other Operating Expenses - Glow Skin Cairo
+EX00330,BR01,Rent,2026-12-25,7666.18,Rent - Glow Skin Cairo
+EX00331,BR01,Salaries,2026-12-25,17577.97,Salaries - Glow Skin Cairo
+EX00332,BR01,Utilities,2026-12-25,1590.28,Utilities - Glow Skin Cairo
+EX00333,BR01,Marketing,2026-12-25,2030.19,Marketing - Glow Skin Cairo
+EX00334,BR01,Transportation,2026-12-25,1045.55,Transportation - Glow Skin Cairo
+EX00335,BR01,Maintenance,2026-12-25,831.16,Maintenance - Glow Skin Cairo
+EX00336,BR01,Other Operating Expenses,2026-12-25,726.32,Other Operating Expenses - Glow Skin Cairo
+EX00337,BR02,Rent,2023-01-25,10344.56,Rent - Glow Skin Dubai
+EX00338,BR02,Salaries,2023-01-25,19921.57,Salaries - Glow Skin Dubai
+EX00339,BR02,Utilities,2023-01-25,2002.07,Utilities - Glow Skin Dubai
+EX00340,BR02,Marketing,2023-01-25,2584.58,Marketing - Glow Skin Dubai
+EX00341,BR02,Transportation,2023-01-25,1276.2,Transportation - Glow Skin Dubai
+EX00342,BR02,Maintenance,2023-01-25,975.84,Maintenance - Glow Skin Dubai
+EX00343,BR02,Other Operating Expenses,2023-01-25,824.15,Other Operating Expenses - Glow Skin Dubai
+EX00344,BR02,Rent,2023-02-25,10143.47,Rent - Glow Skin Dubai
+EX00345,BR02,Salaries,2023-02-25,20224.53,Salaries - Glow Skin Dubai
+EX00346,BR02,Utilities,2023-02-25,1820.16,Utilities - Glow Skin Dubai
+EX00347,BR02,Marketing,2023-02-25,2716.09,Marketing - Glow Skin Dubai
+EX00348,BR02,Transportation,2023-02-25,1257.93,Transportation - Glow Skin Dubai
+EX00349,BR02,Maintenance,2023-02-25,1030.1,Maintenance - Glow Skin Dubai
+EX00350,BR02,Other Operating Expenses,2023-02-25,885.88,Other Operating Expenses - Glow Skin Dubai
+EX00351,BR02,Rent,2023-03-25,9219.86,Rent - Glow Skin Dubai
+EX00352,BR02,Salaries,2023-03-25,21855.0,Salaries - Glow Skin Dubai
+EX00353,BR02,Utilities,2023-03-25,1960.74,Utilities - Glow Skin Dubai
+EX00354,BR02,Marketing,2023-03-25,2829.15,Marketing - Glow Skin Dubai
+EX00355,BR02,Transportation,2023-03-25,1188.19,Transportation - Glow Skin Dubai
+EX00356,BR02,Maintenance,2023-03-25,1036.91,Maintenance - Glow Skin Dubai
+EX00357,BR02,Other Operating Expenses,2023-03-25,852.78,Other Operating Expenses - Glow Skin Dubai
+EX00358,BR02,Rent,2023-04-25,10128.02,Rent - Glow Skin Dubai
+EX00359,BR02,Salaries,2023-04-25,19951.5,Salaries - Glow Skin Dubai
+EX00360,BR02,Utilities,2023-04-25,2042.19,Utilities - Glow Skin Dubai
+EX00361,BR02,Marketing,2023-04-25,2603.81,Marketing - Glow Skin Dubai
+EX00362,BR02,Transportation,2023-04-25,1276.03,Transportation - Glow Skin Dubai
+EX00363,BR02,Maintenance,2023-04-25,1000.07,Maintenance - Glow Skin Dubai
+EX00364,BR02,Other Operating Expenses,2023-04-25,811.94,Other Operating Expenses - Glow Skin Dubai
+EX00365,BR02,Rent,2023-05-25,10366.64,Rent - Glow Skin Dubai
+EX00366,BR02,Salaries,2023-05-25,21079.63,Salaries - Glow Skin Dubai
+EX00367,BR02,Utilities,2023-05-25,1945.38,Utilities - Glow Skin Dubai
+EX00368,BR02,Marketing,2023-05-25,2655.31,Marketing - Glow Skin Dubai
+EX00369,BR02,Transportation,2023-05-25,1263.11,Transportation - Glow Skin Dubai
+EX00370,BR02,Maintenance,2023-05-25,1101.54,Maintenance - Glow Skin Dubai
+EX00371,BR02,Other Operating Expenses,2023-05-25,842.06,Other Operating Expenses - Glow Skin Dubai
+EX00372,BR02,Rent,2023-06-25,9721.78,Rent - Glow Skin Dubai
+EX00373,BR02,Salaries,2023-06-25,20704.15,Salaries - Glow Skin Dubai
+EX00374,BR02,Utilities,2023-06-25,1974.83,Utilities - Glow Skin Dubai
+EX00375,BR02,Marketing,2023-06-25,2601.37,Marketing - Glow Skin Dubai
+EX00376,BR02,Transportation,2023-06-25,1372.48,Transportation - Glow Skin Dubai
+EX00377,BR02,Maintenance,2023-06-25,1108.33,Maintenance - Glow Skin Dubai
+EX00378,BR02,Other Operating Expenses,2023-06-25,908.69,Other Operating Expenses - Glow Skin Dubai
+EX00379,BR02,Rent,2023-07-25,10502.18,Rent - Glow Skin Dubai
+EX00380,BR02,Salaries,2023-07-25,21239.6,Salaries - Glow Skin Dubai
+EX00381,BR02,Utilities,2023-07-25,1900.89,Utilities - Glow Skin Dubai
+EX00382,BR02,Marketing,2023-07-25,2791.02,Marketing - Glow Skin Dubai
+EX00383,BR02,Transportation,2023-07-25,1369.27,Transportation - Glow Skin Dubai
+EX00384,BR02,Maintenance,2023-07-25,1033.68,Maintenance - Glow Skin Dubai
+EX00385,BR02,Other Operating Expenses,2023-07-25,812.83,Other Operating Expenses - Glow Skin Dubai
+EX00386,BR02,Rent,2023-08-25,9927.35,Rent - Glow Skin Dubai
+EX00387,BR02,Salaries,2023-08-25,22555.07,Salaries - Glow Skin Dubai
+EX00388,BR02,Utilities,2023-08-25,2034.56,Utilities - Glow Skin Dubai
+EX00389,BR02,Marketing,2023-08-25,2867.53,Marketing - Glow Skin Dubai
+EX00390,BR02,Transportation,2023-08-25,1367.14,Transportation - Glow Skin Dubai
+EX00391,BR02,Maintenance,2023-08-25,1002.0,Maintenance - Glow Skin Dubai
+EX00392,BR02,Other Operating Expenses,2023-08-25,936.0,Other Operating Expenses - Glow Skin Dubai
+EX00393,BR02,Rent,2023-09-25,10281.79,Rent - Glow Skin Dubai
+EX00394,BR02,Salaries,2023-09-25,20045.5,Salaries - Glow Skin Dubai
+EX00395,BR02,Utilities,2023-09-25,1875.67,Utilities - Glow Skin Dubai
+EX00396,BR02,Marketing,2023-09-25,2865.4,Marketing - Glow Skin Dubai
+EX00397,BR02,Transportation,2023-09-25,1372.4,Transportation - Glow Skin Dubai
+EX00398,BR02,Maintenance,2023-09-25,1019.35,Maintenance - Glow Skin Dubai
+EX00399,BR02,Other Operating Expenses,2023-09-25,909.04,Other Operating Expenses - Glow Skin Dubai
+EX00400,BR02,Rent,2023-10-25,10355.2,Rent - Glow Skin Dubai
+EX00401,BR02,Salaries,2023-10-25,21086.81,Salaries - Glow Skin Dubai
+EX00402,BR02,Utilities,2023-10-25,1827.49,Utilities - Glow Skin Dubai
+EX00403,BR02,Marketing,2023-10-25,2481.58,Marketing - Glow Skin Dubai
+EX00404,BR02,Transportation,2023-10-25,1214.91,Transportation - Glow Skin Dubai
+EX00405,BR02,Maintenance,2023-10-25,1109.19,Maintenance - Glow Skin Dubai
+EX00406,BR02,Other Operating Expenses,2023-10-25,848.42,Other Operating Expenses - Glow Skin Dubai
+EX00407,BR02,Rent,2023-11-25,9288.68,Rent - Glow Skin Dubai
+EX00408,BR02,Salaries,2023-11-25,20382.11,Salaries - Glow Skin Dubai
+EX00409,BR02,Utilities,2023-11-25,1838.39,Utilities - Glow Skin Dubai
+EX00410,BR02,Marketing,2023-11-25,2517.32,Marketing - Glow Skin Dubai
+EX00411,BR02,Transportation,2023-11-25,1233.52,Transportation - Glow Skin Dubai
+EX00412,BR02,Maintenance,2023-11-25,1078.15,Maintenance - Glow Skin Dubai
+EX00413,BR02,Other Operating Expenses,2023-11-25,919.46,Other Operating Expenses - Glow Skin Dubai
+EX00414,BR02,Rent,2023-12-25,9723.33,Rent - Glow Skin Dubai
+EX00415,BR02,Salaries,2023-12-25,21145.81,Salaries - Glow Skin Dubai
+EX00416,BR02,Utilities,2023-12-25,1878.99,Utilities - Glow Skin Dubai
+EX00417,BR02,Marketing,2023-12-25,2669.65,Marketing - Glow Skin Dubai
+EX00418,BR02,Transportation,2023-12-25,1318.13,Transportation - Glow Skin Dubai
+EX00419,BR02,Maintenance,2023-12-25,1080.35,Maintenance - Glow Skin Dubai
+EX00420,BR02,Other Operating Expenses,2023-12-25,928.22,Other Operating Expenses - Glow Skin Dubai
+EX00421,BR02,Rent,2024-01-25,10564.75,Rent - Glow Skin Dubai
+EX00422,BR02,Salaries,2024-01-25,23157.54,Salaries - Glow Skin Dubai
+EX00423,BR02,Utilities,2024-01-25,2062.09,Utilities - Glow Skin Dubai
+EX00424,BR02,Marketing,2024-01-25,2898.08,Marketing - Glow Skin Dubai
+EX00425,BR02,Transportation,2024-01-25,1253.22,Transportation - Glow Skin Dubai
+EX00426,BR02,Maintenance,2024-01-25,1030.69,Maintenance - Glow Skin Dubai
+EX00427,BR02,Other Operating Expenses,2024-01-25,945.02,Other Operating Expenses - Glow Skin Dubai
+EX00428,BR02,Rent,2024-02-25,9741.98,Rent - Glow Skin Dubai
+EX00429,BR02,Salaries,2024-02-25,22966.24,Salaries - Glow Skin Dubai
+EX00430,BR02,Utilities,2024-02-25,2119.36,Utilities - Glow Skin Dubai
+EX00431,BR02,Marketing,2024-02-25,2921.69,Marketing - Glow Skin Dubai
+EX00432,BR02,Transportation,2024-02-25,1379.53,Transportation - Glow Skin Dubai
+EX00433,BR02,Maintenance,2024-02-25,1078.91,Maintenance - Glow Skin Dubai
+EX00434,BR02,Other Operating Expenses,2024-02-25,894.92,Other Operating Expenses - Glow Skin Dubai
+EX00435,BR02,Rent,2024-03-25,9646.81,Rent - Glow Skin Dubai
+EX00436,BR02,Salaries,2024-03-25,22027.76,Salaries - Glow Skin Dubai
+EX00437,BR02,Utilities,2024-03-25,2072.3,Utilities - Glow Skin Dubai
+EX00438,BR02,Marketing,2024-03-25,2824.57,Marketing - Glow Skin Dubai
+EX00439,BR02,Transportation,2024-03-25,1278.28,Transportation - Glow Skin Dubai
+EX00440,BR02,Maintenance,2024-03-25,1108.86,Maintenance - Glow Skin Dubai
+EX00441,BR02,Other Operating Expenses,2024-03-25,945.68,Other Operating Expenses - Glow Skin Dubai
+EX00442,BR02,Rent,2024-04-25,10104.38,Rent - Glow Skin Dubai
+EX00443,BR02,Salaries,2024-04-25,21538.82,Salaries - Glow Skin Dubai
+EX00444,BR02,Utilities,2024-04-25,2097.03,Utilities - Glow Skin Dubai
+EX00445,BR02,Marketing,2024-04-25,2834.61,Marketing - Glow Skin Dubai
+EX00446,BR02,Transportation,2024-04-25,1383.77,Transportation - Glow Skin Dubai
+EX00447,BR02,Maintenance,2024-04-25,1158.71,Maintenance - Glow Skin Dubai
+EX00448,BR02,Other Operating Expenses,2024-04-25,929.08,Other Operating Expenses - Glow Skin Dubai
+EX00449,BR02,Rent,2024-05-25,9748.98,Rent - Glow Skin Dubai
+EX00450,BR02,Salaries,2024-05-25,21038.6,Salaries - Glow Skin Dubai
+EX00451,BR02,Utilities,2024-05-25,1914.29,Utilities - Glow Skin Dubai
+EX00452,BR02,Marketing,2024-05-25,2761.71,Marketing - Glow Skin Dubai
+EX00453,BR02,Transportation,2024-05-25,1301.74,Transportation - Glow Skin Dubai
+EX00454,BR02,Maintenance,2024-05-25,1116.28,Maintenance - Glow Skin Dubai
+EX00455,BR02,Other Operating Expenses,2024-05-25,899.24,Other Operating Expenses - Glow Skin Dubai
+EX00456,BR02,Rent,2024-06-25,9974.91,Rent - Glow Skin Dubai
+EX00457,BR02,Salaries,2024-06-25,21693.49,Salaries - Glow Skin Dubai
+EX00458,BR02,Utilities,2024-06-25,2096.44,Utilities - Glow Skin Dubai
+EX00459,BR02,Marketing,2024-06-25,2594.98,Marketing - Glow Skin Dubai
+EX00460,BR02,Transportation,2024-06-25,1424.94,Transportation - Glow Skin Dubai
+EX00461,BR02,Maintenance,2024-06-25,1078.44,Maintenance - Glow Skin Dubai
+EX00462,BR02,Other Operating Expenses,2024-06-25,863.66,Other Operating Expenses - Glow Skin Dubai
+EX00463,BR02,Rent,2024-07-25,10586.14,Rent - Glow Skin Dubai
+EX00464,BR02,Salaries,2024-07-25,23167.05,Salaries - Glow Skin Dubai
+EX00465,BR02,Utilities,2024-07-25,1990.04,Utilities - Glow Skin Dubai
+EX00466,BR02,Marketing,2024-07-25,2614.89,Marketing - Glow Skin Dubai
+EX00467,BR02,Transportation,2024-07-25,1370.71,Transportation - Glow Skin Dubai
+EX00468,BR02,Maintenance,2024-07-25,1026.27,Maintenance - Glow Skin Dubai
+EX00469,BR02,Other Operating Expenses,2024-07-25,958.52,Other Operating Expenses - Glow Skin Dubai
+EX00470,BR02,Rent,2024-08-25,10772.58,Rent - Glow Skin Dubai
+EX00471,BR02,Salaries,2024-08-25,20459.79,Salaries - Glow Skin Dubai
+EX00472,BR02,Utilities,2024-08-25,1946.48,Utilities - Glow Skin Dubai
+EX00473,BR02,Marketing,2024-08-25,2819.68,Marketing - Glow Skin Dubai
+EX00474,BR02,Transportation,2024-08-25,1310.58,Transportation - Glow Skin Dubai
+EX00475,BR02,Maintenance,2024-08-25,1083.81,Maintenance - Glow Skin Dubai
+EX00476,BR02,Other Operating Expenses,2024-08-25,907.44,Other Operating Expenses - Glow Skin Dubai
+EX00477,BR02,Rent,2024-09-25,11013.1,Rent - Glow Skin Dubai
+EX00478,BR02,Salaries,2024-09-25,21742.53,Salaries - Glow Skin Dubai
+EX00479,BR02,Utilities,2024-09-25,2081.54,Utilities - Glow Skin Dubai
+EX00480,BR02,Marketing,2024-09-25,2706.58,Marketing - Glow Skin Dubai
+EX00481,BR02,Transportation,2024-09-25,1285.63,Transportation - Glow Skin Dubai
+EX00482,BR02,Maintenance,2024-09-25,1113.03,Maintenance - Glow Skin Dubai
+EX00483,BR02,Other Operating Expenses,2024-09-25,923.39,Other Operating Expenses - Glow Skin Dubai
+EX00484,BR02,Rent,2024-10-25,10770.84,Rent - Glow Skin Dubai
+EX00485,BR02,Salaries,2024-10-25,21902.48,Salaries - Glow Skin Dubai
+EX00486,BR02,Utilities,2024-10-25,1962.54,Utilities - Glow Skin Dubai
+EX00487,BR02,Marketing,2024-10-25,2777.58,Marketing - Glow Skin Dubai
+EX00488,BR02,Transportation,2024-10-25,1300.84,Transportation - Glow Skin Dubai
+EX00489,BR02,Maintenance,2024-10-25,1096.89,Maintenance - Glow Skin Dubai
+EX00490,BR02,Other Operating Expenses,2024-10-25,890.98,Other Operating Expenses - Glow Skin Dubai
+EX00491,BR02,Rent,2024-11-25,10744.81,Rent - Glow Skin Dubai
+EX00492,BR02,Salaries,2024-11-25,23649.55,Salaries - Glow Skin Dubai
+EX00493,BR02,Utilities,2024-11-25,2009.98,Utilities - Glow Skin Dubai
+EX00494,BR02,Marketing,2024-11-25,2740.09,Marketing - Glow Skin Dubai
+EX00495,BR02,Transportation,2024-11-25,1368.45,Transportation - Glow Skin Dubai
+EX00496,BR02,Maintenance,2024-11-25,1034.25,Maintenance - Glow Skin Dubai
+EX00497,BR02,Other Operating Expenses,2024-11-25,887.22,Other Operating Expenses - Glow Skin Dubai
+EX00498,BR02,Rent,2024-12-25,10973.51,Rent - Glow Skin Dubai
+EX00499,BR02,Salaries,2024-12-25,22363.18,Salaries - Glow Skin Dubai
+EX00500,BR02,Utilities,2024-12-25,1910.22,Utilities - Glow Skin Dubai
+EX00501,BR02,Marketing,2024-12-25,2918.8,Marketing - Glow Skin Dubai
+EX00502,BR02,Transportation,2024-12-25,1378.99,Transportation - Glow Skin Dubai
+EX00503,BR02,Maintenance,2024-12-25,1083.86,Maintenance - Glow Skin Dubai
+EX00504,BR02,Other Operating Expenses,2024-12-25,848.05,Other Operating Expenses - Glow Skin Dubai
+EX00505,BR02,Rent,2025-01-25,10353.37,Rent - Glow Skin Dubai
+EX00506,BR02,Salaries,2025-01-25,21620.62,Salaries - Glow Skin Dubai
+EX00507,BR02,Utilities,2025-01-25,2074.24,Utilities - Glow Skin Dubai
+EX00508,BR02,Marketing,2025-01-25,2838.41,Marketing - Glow Skin Dubai
+EX00509,BR02,Transportation,2025-01-25,1465.42,Transportation - Glow Skin Dubai
+EX00510,BR02,Maintenance,2025-01-25,1164.68,Maintenance - Glow Skin Dubai
+EX00511,BR02,Other Operating Expenses,2025-01-25,909.39,Other Operating Expenses - Glow Skin Dubai
+EX00512,BR02,Rent,2025-02-25,10442.42,Rent - Glow Skin Dubai
+EX00513,BR02,Salaries,2025-02-25,22217.75,Salaries - Glow Skin Dubai
+EX00514,BR02,Utilities,2025-02-25,2176.42,Utilities - Glow Skin Dubai
+EX00515,BR02,Marketing,2025-02-25,2914.32,Marketing - Glow Skin Dubai
+EX00516,BR02,Transportation,2025-02-25,1318.56,Transportation - Glow Skin Dubai
+EX00517,BR02,Maintenance,2025-02-25,1108.95,Maintenance - Glow Skin Dubai
+EX00518,BR02,Other Operating Expenses,2025-02-25,876.3,Other Operating Expenses - Glow Skin Dubai
+EX00519,BR02,Rent,2025-03-25,10421.93,Rent - Glow Skin Dubai
+EX00520,BR02,Salaries,2025-03-25,23380.05,Salaries - Glow Skin Dubai
+EX00521,BR02,Utilities,2025-03-25,2107.15,Utilities - Glow Skin Dubai
+EX00522,BR02,Marketing,2025-03-25,2834.15,Marketing - Glow Skin Dubai
+EX00523,BR02,Transportation,2025-03-25,1289.18,Transportation - Glow Skin Dubai
+EX00524,BR02,Maintenance,2025-03-25,1173.53,Maintenance - Glow Skin Dubai
+EX00525,BR02,Other Operating Expenses,2025-03-25,908.87,Other Operating Expenses - Glow Skin Dubai
+EX00526,BR02,Rent,2025-04-25,10037.63,Rent - Glow Skin Dubai
+EX00527,BR02,Salaries,2025-04-25,21528.34,Salaries - Glow Skin Dubai
+EX00528,BR02,Utilities,2025-04-25,2147.78,Utilities - Glow Skin Dubai
+EX00529,BR02,Marketing,2025-04-25,2953.3,Marketing - Glow Skin Dubai
+EX00530,BR02,Transportation,2025-04-25,1370.73,Transportation - Glow Skin Dubai
+EX00531,BR02,Maintenance,2025-04-25,1095.05,Maintenance - Glow Skin Dubai
+EX00532,BR02,Other Operating Expenses,2025-04-25,1010.8,Other Operating Expenses - Glow Skin Dubai
+EX00533,BR02,Rent,2025-05-25,11003.92,Rent - Glow Skin Dubai
+EX00534,BR02,Salaries,2025-05-25,22039.75,Salaries - Glow Skin Dubai
+EX00535,BR02,Utilities,2025-05-25,2178.4,Utilities - Glow Skin Dubai
+EX00536,BR02,Marketing,2025-05-25,3040.6,Marketing - Glow Skin Dubai
+EX00537,BR02,Transportation,2025-05-25,1433.07,Transportation - Glow Skin Dubai
+EX00538,BR02,Maintenance,2025-05-25,1137.14,Maintenance - Glow Skin Dubai
+EX00539,BR02,Other Operating Expenses,2025-05-25,938.44,Other Operating Expenses - Glow Skin Dubai
+EX00540,BR02,Rent,2025-06-25,10025.64,Rent - Glow Skin Dubai
+EX00541,BR02,Salaries,2025-06-25,22479.91,Salaries - Glow Skin Dubai
+EX00542,BR02,Utilities,2025-06-25,1967.92,Utilities - Glow Skin Dubai
+EX00543,BR02,Marketing,2025-06-25,3101.95,Marketing - Glow Skin Dubai
+EX00544,BR02,Transportation,2025-06-25,1413.46,Transportation - Glow Skin Dubai
+EX00545,BR02,Maintenance,2025-06-25,1197.77,Maintenance - Glow Skin Dubai
+EX00546,BR02,Other Operating Expenses,2025-06-25,927.65,Other Operating Expenses - Glow Skin Dubai
+EX00547,BR02,Rent,2025-07-25,11469.18,Rent - Glow Skin Dubai
+EX00548,BR02,Salaries,2025-07-25,21474.28,Salaries - Glow Skin Dubai
+EX00549,BR02,Utilities,2025-07-25,2209.99,Utilities - Glow Skin Dubai
+EX00550,BR02,Marketing,2025-07-25,3003.58,Marketing - Glow Skin Dubai
+EX00551,BR02,Transportation,2025-07-25,1368.96,Transportation - Glow Skin Dubai
+EX00552,BR02,Maintenance,2025-07-25,1052.38,Maintenance - Glow Skin Dubai
+EX00553,BR02,Other Operating Expenses,2025-07-25,1007.77,Other Operating Expenses - Glow Skin Dubai
+EX00554,BR02,Rent,2025-08-25,10313.67,Rent - Glow Skin Dubai
+EX00555,BR02,Salaries,2025-08-25,23437.89,Salaries - Glow Skin Dubai
+EX00556,BR02,Utilities,2025-08-25,2196.19,Utilities - Glow Skin Dubai
+EX00557,BR02,Marketing,2025-08-25,3041.44,Marketing - Glow Skin Dubai
+EX00558,BR02,Transportation,2025-08-25,1371.21,Transportation - Glow Skin Dubai
+EX00559,BR02,Maintenance,2025-08-25,1068.28,Maintenance - Glow Skin Dubai
+EX00560,BR02,Other Operating Expenses,2025-08-25,900.84,Other Operating Expenses - Glow Skin Dubai
+EX00561,BR02,Rent,2025-09-25,10320.25,Rent - Glow Skin Dubai
+EX00562,BR02,Salaries,2025-09-25,22241.89,Salaries - Glow Skin Dubai
+EX00563,BR02,Utilities,2025-09-25,2081.81,Utilities - Glow Skin Dubai
+EX00564,BR02,Marketing,2025-09-25,3048.96,Marketing - Glow Skin Dubai
+EX00565,BR02,Transportation,2025-09-25,1332.0,Transportation - Glow Skin Dubai
+EX00566,BR02,Maintenance,2025-09-25,1183.72,Maintenance - Glow Skin Dubai
+EX00567,BR02,Other Operating Expenses,2025-09-25,926.57,Other Operating Expenses - Glow Skin Dubai
+EX00568,BR02,Rent,2025-10-25,10658.79,Rent - Glow Skin Dubai
+EX00569,BR02,Salaries,2025-10-25,23806.66,Salaries - Glow Skin Dubai
+EX00570,BR02,Utilities,2025-10-25,2057.9,Utilities - Glow Skin Dubai
+EX00571,BR02,Marketing,2025-10-25,3002.55,Marketing - Glow Skin Dubai
+EX00572,BR02,Transportation,2025-10-25,1442.5,Transportation - Glow Skin Dubai
+EX00573,BR02,Maintenance,2025-10-25,1095.42,Maintenance - Glow Skin Dubai
+EX00574,BR02,Other Operating Expenses,2025-10-25,968.46,Other Operating Expenses - Glow Skin Dubai
+EX00575,BR02,Rent,2025-11-25,10869.16,Rent - Glow Skin Dubai
+EX00576,BR02,Salaries,2025-11-25,24316.36,Salaries - Glow Skin Dubai
+EX00577,BR02,Utilities,2025-11-25,2132.71,Utilities - Glow Skin Dubai
+EX00578,BR02,Marketing,2025-11-25,2797.6,Marketing - Glow Skin Dubai
+EX00579,BR02,Transportation,2025-11-25,1365.78,Transportation - Glow Skin Dubai
+EX00580,BR02,Maintenance,2025-11-25,1051.76,Maintenance - Glow Skin Dubai
+EX00581,BR02,Other Operating Expenses,2025-11-25,932.22,Other Operating Expenses - Glow Skin Dubai
+EX00582,BR02,Rent,2025-12-25,10110.66,Rent - Glow Skin Dubai
+EX00583,BR02,Salaries,2025-12-25,22118.25,Salaries - Glow Skin Dubai
+EX00584,BR02,Utilities,2025-12-25,2108.18,Utilities - Glow Skin Dubai
+EX00585,BR02,Marketing,2025-12-25,3101.54,Marketing - Glow Skin Dubai
+EX00586,BR02,Transportation,2025-12-25,1347.38,Transportation - Glow Skin Dubai
+EX00587,BR02,Maintenance,2025-12-25,1086.03,Maintenance - Glow Skin Dubai
+EX00588,BR02,Other Operating Expenses,2025-12-25,876.38,Other Operating Expenses - Glow Skin Dubai
+EX00589,BR02,Rent,2026-01-25,10807.88,Rent - Glow Skin Dubai
+EX00590,BR02,Salaries,2026-01-25,22216.27,Salaries - Glow Skin Dubai
+EX00591,BR02,Utilities,2026-01-25,2086.18,Utilities - Glow Skin Dubai
+EX00592,BR02,Marketing,2026-01-25,3098.14,Marketing - Glow Skin Dubai
+EX00593,BR02,Transportation,2026-01-25,1506.36,Transportation - Glow Skin Dubai
+EX00594,BR02,Maintenance,2026-01-25,1190.55,Maintenance - Glow Skin Dubai
+EX00595,BR02,Other Operating Expenses,2026-01-25,998.97,Other Operating Expenses - Glow Skin Dubai
+EX00596,BR02,Rent,2026-02-25,10814.75,Rent - Glow Skin Dubai
+EX00597,BR02,Salaries,2026-02-25,23370.11,Salaries - Glow Skin Dubai
+EX00598,BR02,Utilities,2026-02-25,2292.62,Utilities - Glow Skin Dubai
+EX00599,BR02,Marketing,2026-02-25,2784.62,Marketing - Glow Skin Dubai
+EX00600,BR02,Transportation,2026-02-25,1402.09,Transportation - Glow Skin Dubai
+EX00601,BR02,Maintenance,2026-02-25,1148.18,Maintenance - Glow Skin Dubai
+EX00602,BR02,Other Operating Expenses,2026-02-25,971.14,Other Operating Expenses - Glow Skin Dubai
+EX00603,BR02,Rent,2026-03-25,11035.38,Rent - Glow Skin Dubai
+EX00604,BR02,Salaries,2026-03-25,24624.02,Salaries - Glow Skin Dubai
+EX00605,BR02,Utilities,2026-03-25,2061.35,Utilities - Glow Skin Dubai
+EX00606,BR02,Marketing,2026-03-25,3091.73,Marketing - Glow Skin Dubai
+EX00607,BR02,Transportation,2026-03-25,1473.35,Transportation - Glow Skin Dubai
+EX00608,BR02,Maintenance,2026-03-25,1132.28,Maintenance - Glow Skin Dubai
+EX00609,BR02,Other Operating Expenses,2026-03-25,910.91,Other Operating Expenses - Glow Skin Dubai
+EX00610,BR02,Rent,2026-04-25,11681.98,Rent - Glow Skin Dubai
+EX00611,BR02,Salaries,2026-04-25,25422.6,Salaries - Glow Skin Dubai
+EX00612,BR02,Utilities,2026-04-25,2196.65,Utilities - Glow Skin Dubai
+EX00613,BR02,Marketing,2026-04-25,3030.59,Marketing - Glow Skin Dubai
+EX00614,BR02,Transportation,2026-04-25,1403.1,Transportation - Glow Skin Dubai
+EX00615,BR02,Maintenance,2026-04-25,1123.83,Maintenance - Glow Skin Dubai
+EX00616,BR02,Other Operating Expenses,2026-04-25,1050.14,Other Operating Expenses - Glow Skin Dubai
+EX00617,BR02,Rent,2026-05-25,10881.73,Rent - Glow Skin Dubai
+EX00618,BR02,Salaries,2026-05-25,23025.3,Salaries - Glow Skin Dubai
+EX00619,BR02,Utilities,2026-05-25,2095.02,Utilities - Glow Skin Dubai
+EX00620,BR02,Marketing,2026-05-25,3081.32,Marketing - Glow Skin Dubai
+EX00621,BR02,Transportation,2026-05-25,1335.42,Transportation - Glow Skin Dubai
+EX00622,BR02,Maintenance,2026-05-25,1197.03,Maintenance - Glow Skin Dubai
+EX00623,BR02,Other Operating Expenses,2026-05-25,930.56,Other Operating Expenses - Glow Skin Dubai
+EX00624,BR02,Rent,2026-06-25,10852.64,Rent - Glow Skin Dubai
+EX00625,BR02,Salaries,2026-06-25,23520.82,Salaries - Glow Skin Dubai
+EX00626,BR02,Utilities,2026-06-25,2313.83,Utilities - Glow Skin Dubai
+EX00627,BR02,Marketing,2026-06-25,2789.48,Marketing - Glow Skin Dubai
+EX00628,BR02,Transportation,2026-06-25,1537.74,Transportation - Glow Skin Dubai
+EX00629,BR02,Maintenance,2026-06-25,1185.03,Maintenance - Glow Skin Dubai
+EX00630,BR02,Other Operating Expenses,2026-06-25,977.92,Other Operating Expenses - Glow Skin Dubai
+EX00631,BR02,Rent,2026-07-25,10658.98,Rent - Glow Skin Dubai
+EX00632,BR02,Salaries,2026-07-25,25257.5,Salaries - Glow Skin Dubai
+EX00633,BR02,Utilities,2026-07-25,2035.97,Utilities - Glow Skin Dubai
+EX00634,BR02,Marketing,2026-07-25,3051.12,Marketing - Glow Skin Dubai
+EX00635,BR02,Transportation,2026-07-25,1511.22,Transportation - Glow Skin Dubai
+EX00636,BR02,Maintenance,2026-07-25,1104.44,Maintenance - Glow Skin Dubai
+EX00637,BR02,Other Operating Expenses,2026-07-25,938.1,Other Operating Expenses - Glow Skin Dubai
+EX00638,BR02,Rent,2026-08-25,11913.62,Rent - Glow Skin Dubai
+EX00639,BR02,Salaries,2026-08-25,24014.59,Salaries - Glow Skin Dubai
+EX00640,BR02,Utilities,2026-08-25,2051.06,Utilities - Glow Skin Dubai
+EX00641,BR02,Marketing,2026-08-25,2850.31,Marketing - Glow Skin Dubai
+EX00642,BR02,Transportation,2026-08-25,1495.76,Transportation - Glow Skin Dubai
+EX00643,BR02,Maintenance,2026-08-25,1216.25,Maintenance - Glow Skin Dubai
+EX00644,BR02,Other Operating Expenses,2026-08-25,964.82,Other Operating Expenses - Glow Skin Dubai
+EX00645,BR02,Rent,2026-09-25,10946.87,Rent - Glow Skin Dubai
+EX00646,BR02,Salaries,2026-09-25,24654.91,Salaries - Glow Skin Dubai
+EX00647,BR02,Utilities,2026-09-25,2128.09,Utilities - Glow Skin Dubai
+EX00648,BR02,Marketing,2026-09-25,3047.59,Marketing - Glow Skin Dubai
+EX00649,BR02,Transportation,2026-09-25,1397.55,Transportation - Glow Skin Dubai
+EX00650,BR02,Maintenance,2026-09-25,1151.13,Maintenance - Glow Skin Dubai
+EX00651,BR02,Other Operating Expenses,2026-09-25,921.63,Other Operating Expenses - Glow Skin Dubai
+EX00652,BR02,Rent,2026-10-25,11735.76,Rent - Glow Skin Dubai
+EX00653,BR02,Salaries,2026-10-25,25396.05,Salaries - Glow Skin Dubai
+EX00654,BR02,Utilities,2026-10-25,2238.57,Utilities - Glow Skin Dubai
+EX00655,BR02,Marketing,2026-10-25,2921.42,Marketing - Glow Skin Dubai
+EX00656,BR02,Transportation,2026-10-25,1443.9,Transportation - Glow Skin Dubai
+EX00657,BR02,Maintenance,2026-10-25,1156.21,Maintenance - Glow Skin Dubai
+EX00658,BR02,Other Operating Expenses,2026-10-25,1031.75,Other Operating Expenses - Glow Skin Dubai
+EX00659,BR02,Rent,2026-11-25,11089.86,Rent - Glow Skin Dubai
+EX00660,BR02,Salaries,2026-11-25,23635.68,Salaries - Glow Skin Dubai
+EX00661,BR02,Utilities,2026-11-25,2259.27,Utilities - Glow Skin Dubai
+EX00662,BR02,Marketing,2026-11-25,2980.45,Marketing - Glow Skin Dubai
+EX00663,BR02,Transportation,2026-11-25,1527.14,Transportation - Glow Skin Dubai
+EX00664,BR02,Maintenance,2026-11-25,1118.58,Maintenance - Glow Skin Dubai
+EX00665,BR02,Other Operating Expenses,2026-11-25,948.35,Other Operating Expenses - Glow Skin Dubai
+EX00666,BR02,Rent,2026-12-25,11152.53,Rent - Glow Skin Dubai
+EX00667,BR02,Salaries,2026-12-25,23175.09,Salaries - Glow Skin Dubai
+EX00668,BR02,Utilities,2026-12-25,2142.83,Utilities - Glow Skin Dubai
+EX00669,BR02,Marketing,2026-12-25,2856.2,Marketing - Glow Skin Dubai
+EX00670,BR02,Transportation,2026-12-25,1523.57,Transportation - Glow Skin Dubai
+EX00671,BR02,Maintenance,2026-12-25,1154.67,Maintenance - Glow Skin Dubai
+EX00672,BR02,Other Operating Expenses,2026-12-25,1001.65,Other Operating Expenses - Glow Skin Dubai
+EX00673,BR03,Rent,2023-01-25,8598.34,Rent - Glow Skin Riyadh
+EX00674,BR03,Salaries,2023-01-25,16963.34,Salaries - Glow Skin Riyadh
+EX00675,BR03,Utilities,2023-01-25,1590.49,Utilities - Glow Skin Riyadh
+EX00676,BR03,Marketing,2023-01-25,2211.36,Marketing - Glow Skin Riyadh
+EX00677,BR03,Transportation,2023-01-25,983.11,Transportation - Glow Skin Riyadh
+EX00678,BR03,Maintenance,2023-01-25,865.45,Maintenance - Glow Skin Riyadh
+EX00679,BR03,Other Operating Expenses,2023-01-25,761.28,Other Operating Expenses - Glow Skin Riyadh
+EX00680,BR03,Rent,2023-02-25,8149.28,Rent - Glow Skin Riyadh
+EX00681,BR03,Salaries,2023-02-25,17789.28,Salaries - Glow Skin Riyadh
+EX00682,BR03,Utilities,2023-02-25,1662.4,Utilities - Glow Skin Riyadh
+EX00683,BR03,Marketing,2023-02-25,2116.06,Marketing - Glow Skin Riyadh
+EX00684,BR03,Transportation,2023-02-25,1000.39,Transportation - Glow Skin Riyadh
+EX00685,BR03,Maintenance,2023-02-25,859.02,Maintenance - Glow Skin Riyadh
+EX00686,BR03,Other Operating Expenses,2023-02-25,705.55,Other Operating Expenses - Glow Skin Riyadh
+EX00687,BR03,Rent,2023-03-25,7539.72,Rent - Glow Skin Riyadh
+EX00688,BR03,Salaries,2023-03-25,16860.69,Salaries - Glow Skin Riyadh
+EX00689,BR03,Utilities,2023-03-25,1615.28,Utilities - Glow Skin Riyadh
+EX00690,BR03,Marketing,2023-03-25,2297.18,Marketing - Glow Skin Riyadh
+EX00691,BR03,Transportation,2023-03-25,1063.07,Transportation - Glow Skin Riyadh
+EX00692,BR03,Maintenance,2023-03-25,856.84,Maintenance - Glow Skin Riyadh
+EX00693,BR03,Other Operating Expenses,2023-03-25,746.96,Other Operating Expenses - Glow Skin Riyadh
+EX00694,BR03,Rent,2023-04-25,8449.8,Rent - Glow Skin Riyadh
+EX00695,BR03,Salaries,2023-04-25,16324.57,Salaries - Glow Skin Riyadh
+EX00696,BR03,Utilities,2023-04-25,1528.29,Utilities - Glow Skin Riyadh
+EX00697,BR03,Marketing,2023-04-25,2294.31,Marketing - Glow Skin Riyadh
+EX00698,BR03,Transportation,2023-04-25,988.8,Transportation - Glow Skin Riyadh
+EX00699,BR03,Maintenance,2023-04-25,905.7,Maintenance - Glow Skin Riyadh
+EX00700,BR03,Other Operating Expenses,2023-04-25,753.09,Other Operating Expenses - Glow Skin Riyadh
+EX00701,BR03,Rent,2023-05-25,7817.48,Rent - Glow Skin Riyadh
+EX00702,BR03,Salaries,2023-05-25,16662.29,Salaries - Glow Skin Riyadh
+EX00703,BR03,Utilities,2023-05-25,1650.52,Utilities - Glow Skin Riyadh
+EX00704,BR03,Marketing,2023-05-25,2077.79,Marketing - Glow Skin Riyadh
+EX00705,BR03,Transportation,2023-05-25,1033.15,Transportation - Glow Skin Riyadh
+EX00706,BR03,Maintenance,2023-05-25,817.88,Maintenance - Glow Skin Riyadh
+EX00707,BR03,Other Operating Expenses,2023-05-25,719.44,Other Operating Expenses - Glow Skin Riyadh
+EX00708,BR03,Rent,2023-06-25,8616.87,Rent - Glow Skin Riyadh
+EX00709,BR03,Salaries,2023-06-25,17955.07,Salaries - Glow Skin Riyadh
+EX00710,BR03,Utilities,2023-06-25,1668.75,Utilities - Glow Skin Riyadh
+EX00711,BR03,Marketing,2023-06-25,2172.88,Marketing - Glow Skin Riyadh
+EX00712,BR03,Transportation,2023-06-25,978.86,Transportation - Glow Skin Riyadh
+EX00713,BR03,Maintenance,2023-06-25,863.43,Maintenance - Glow Skin Riyadh
+EX00714,BR03,Other Operating Expenses,2023-06-25,690.68,Other Operating Expenses - Glow Skin Riyadh
+EX00715,BR03,Rent,2023-07-25,8533.51,Rent - Glow Skin Riyadh
+EX00716,BR03,Salaries,2023-07-25,16319.15,Salaries - Glow Skin Riyadh
+EX00717,BR03,Utilities,2023-07-25,1549.96,Utilities - Glow Skin Riyadh
+EX00718,BR03,Marketing,2023-07-25,2322.79,Marketing - Glow Skin Riyadh
+EX00719,BR03,Transportation,2023-07-25,962.69,Transportation - Glow Skin Riyadh
+EX00720,BR03,Maintenance,2023-07-25,790.88,Maintenance - Glow Skin Riyadh
+EX00721,BR03,Other Operating Expenses,2023-07-25,727.23,Other Operating Expenses - Glow Skin Riyadh
+EX00722,BR03,Rent,2023-08-25,8469.87,Rent - Glow Skin Riyadh
+EX00723,BR03,Salaries,2023-08-25,18465.18,Salaries - Glow Skin Riyadh
+EX00724,BR03,Utilities,2023-08-25,1643.01,Utilities - Glow Skin Riyadh
+EX00725,BR03,Marketing,2023-08-25,2033.48,Marketing - Glow Skin Riyadh
+EX00726,BR03,Transportation,2023-08-25,1026.31,Transportation - Glow Skin Riyadh
+EX00727,BR03,Maintenance,2023-08-25,819.78,Maintenance - Glow Skin Riyadh
+EX00728,BR03,Other Operating Expenses,2023-08-25,731.36,Other Operating Expenses - Glow Skin Riyadh
+EX00729,BR03,Rent,2023-09-25,7575.7,Rent - Glow Skin Riyadh
+EX00730,BR03,Salaries,2023-09-25,17903.34,Salaries - Glow Skin Riyadh
+EX00731,BR03,Utilities,2023-09-25,1592.98,Utilities - Glow Skin Riyadh
+EX00732,BR03,Marketing,2023-09-25,2183.89,Marketing - Glow Skin Riyadh
+EX00733,BR03,Transportation,2023-09-25,965.3,Transportation - Glow Skin Riyadh
+EX00734,BR03,Maintenance,2023-09-25,847.79,Maintenance - Glow Skin Riyadh
+EX00735,BR03,Other Operating Expenses,2023-09-25,732.43,Other Operating Expenses - Glow Skin Riyadh
+EX00736,BR03,Rent,2023-10-25,7781.82,Rent - Glow Skin Riyadh
+EX00737,BR03,Salaries,2023-10-25,16932.81,Salaries - Glow Skin Riyadh
+EX00738,BR03,Utilities,2023-10-25,1633.74,Utilities - Glow Skin Riyadh
+EX00739,BR03,Marketing,2023-10-25,2259.97,Marketing - Glow Skin Riyadh
+EX00740,BR03,Transportation,2023-10-25,1017.98,Transportation - Glow Skin Riyadh
+EX00741,BR03,Maintenance,2023-10-25,877.72,Maintenance - Glow Skin Riyadh
+EX00742,BR03,Other Operating Expenses,2023-10-25,709.75,Other Operating Expenses - Glow Skin Riyadh
+EX00743,BR03,Rent,2023-11-25,8209.28,Rent - Glow Skin Riyadh
+EX00744,BR03,Salaries,2023-11-25,17010.28,Salaries - Glow Skin Riyadh
+EX00745,BR03,Utilities,2023-11-25,1471.29,Utilities - Glow Skin Riyadh
+EX00746,BR03,Marketing,2023-11-25,2058.0,Marketing - Glow Skin Riyadh
+EX00747,BR03,Transportation,2023-11-25,1002.33,Transportation - Glow Skin Riyadh
+EX00748,BR03,Maintenance,2023-11-25,891.5,Maintenance - Glow Skin Riyadh
+EX00749,BR03,Other Operating Expenses,2023-11-25,735.34,Other Operating Expenses - Glow Skin Riyadh
+EX00750,BR03,Rent,2023-12-25,7564.67,Rent - Glow Skin Riyadh
+EX00751,BR03,Salaries,2023-12-25,16344.01,Salaries - Glow Skin Riyadh
+EX00752,BR03,Utilities,2023-12-25,1538.49,Utilities - Glow Skin Riyadh
+EX00753,BR03,Marketing,2023-12-25,2120.87,Marketing - Glow Skin Riyadh
+EX00754,BR03,Transportation,2023-12-25,1103.22,Transportation - Glow Skin Riyadh
+EX00755,BR03,Maintenance,2023-12-25,887.74,Maintenance - Glow Skin Riyadh
+EX00756,BR03,Other Operating Expenses,2023-12-25,677.87,Other Operating Expenses - Glow Skin Riyadh
+EX00757,BR03,Rent,2024-01-25,7848.99,Rent - Glow Skin Riyadh
+EX00758,BR03,Salaries,2024-01-25,18260.35,Salaries - Glow Skin Riyadh
+EX00759,BR03,Utilities,2024-01-25,1518.05,Utilities - Glow Skin Riyadh
+EX00760,BR03,Marketing,2024-01-25,2394.36,Marketing - Glow Skin Riyadh
+EX00761,BR03,Transportation,2024-01-25,1079.38,Transportation - Glow Skin Riyadh
+EX00762,BR03,Maintenance,2024-01-25,850.55,Maintenance - Glow Skin Riyadh
+EX00763,BR03,Other Operating Expenses,2024-01-25,710.47,Other Operating Expenses - Glow Skin Riyadh
+EX00764,BR03,Rent,2024-02-25,8095.99,Rent - Glow Skin Riyadh
+EX00765,BR03,Salaries,2024-02-25,17733.62,Salaries - Glow Skin Riyadh
+EX00766,BR03,Utilities,2024-02-25,1690.64,Utilities - Glow Skin Riyadh
+EX00767,BR03,Marketing,2024-02-25,2327.03,Marketing - Glow Skin Riyadh
+EX00768,BR03,Transportation,2024-02-25,1091.74,Transportation - Glow Skin Riyadh
+EX00769,BR03,Maintenance,2024-02-25,896.7,Maintenance - Glow Skin Riyadh
+EX00770,BR03,Other Operating Expenses,2024-02-25,765.61,Other Operating Expenses - Glow Skin Riyadh
+EX00771,BR03,Rent,2024-03-25,7912.43,Rent - Glow Skin Riyadh
+EX00772,BR03,Salaries,2024-03-25,17316.63,Salaries - Glow Skin Riyadh
+EX00773,BR03,Utilities,2024-03-25,1553.6,Utilities - Glow Skin Riyadh
+EX00774,BR03,Marketing,2024-03-25,2216.16,Marketing - Glow Skin Riyadh
+EX00775,BR03,Transportation,2024-03-25,1058.59,Transportation - Glow Skin Riyadh
+EX00776,BR03,Maintenance,2024-03-25,856.69,Maintenance - Glow Skin Riyadh
+EX00777,BR03,Other Operating Expenses,2024-03-25,785.78,Other Operating Expenses - Glow Skin Riyadh
+EX00778,BR03,Rent,2024-04-25,7925.24,Rent - Glow Skin Riyadh
+EX00779,BR03,Salaries,2024-04-25,18238.63,Salaries - Glow Skin Riyadh
+EX00780,BR03,Utilities,2024-04-25,1615.13,Utilities - Glow Skin Riyadh
+EX00781,BR03,Marketing,2024-04-25,2239.44,Marketing - Glow Skin Riyadh
+EX00782,BR03,Transportation,2024-04-25,1047.65,Transportation - Glow Skin Riyadh
+EX00783,BR03,Maintenance,2024-04-25,916.41,Maintenance - Glow Skin Riyadh
+EX00784,BR03,Other Operating Expenses,2024-04-25,758.32,Other Operating Expenses - Glow Skin Riyadh
+EX00785,BR03,Rent,2024-05-25,7910.56,Rent - Glow Skin Riyadh
+EX00786,BR03,Salaries,2024-05-25,17327.05,Salaries - Glow Skin Riyadh
+EX00787,BR03,Utilities,2024-05-25,1593.09,Utilities - Glow Skin Riyadh
+EX00788,BR03,Marketing,2024-05-25,2305.85,Marketing - Glow Skin Riyadh
+EX00789,BR03,Transportation,2024-05-25,1004.6,Transportation - Glow Skin Riyadh
+EX00790,BR03,Maintenance,2024-05-25,846.19,Maintenance - Glow Skin Riyadh
+EX00791,BR03,Other Operating Expenses,2024-05-25,715.2,Other Operating Expenses - Glow Skin Riyadh
+EX00792,BR03,Rent,2024-06-25,8456.14,Rent - Glow Skin Riyadh
+EX00793,BR03,Salaries,2024-06-25,17239.21,Salaries - Glow Skin Riyadh
+EX00794,BR03,Utilities,2024-06-25,1674.61,Utilities - Glow Skin Riyadh
+EX00795,BR03,Marketing,2024-06-25,2342.51,Marketing - Glow Skin Riyadh
+EX00796,BR03,Transportation,2024-06-25,1160.76,Transportation - Glow Skin Riyadh
+EX00797,BR03,Maintenance,2024-06-25,871.81,Maintenance - Glow Skin Riyadh
+EX00798,BR03,Other Operating Expenses,2024-06-25,749.89,Other Operating Expenses - Glow Skin Riyadh
+EX00799,BR03,Rent,2024-07-25,7940.33,Rent - Glow Skin Riyadh
+EX00800,BR03,Salaries,2024-07-25,17465.51,Salaries - Glow Skin Riyadh
+EX00801,BR03,Utilities,2024-07-25,1537.84,Utilities - Glow Skin Riyadh
+EX00802,BR03,Marketing,2024-07-25,2378.65,Marketing - Glow Skin Riyadh
+EX00803,BR03,Transportation,2024-07-25,1050.78,Transportation - Glow Skin Riyadh
+EX00804,BR03,Maintenance,2024-07-25,867.66,Maintenance - Glow Skin Riyadh
+EX00805,BR03,Other Operating Expenses,2024-07-25,777.05,Other Operating Expenses - Glow Skin Riyadh
+EX00806,BR03,Rent,2024-08-25,8332.76,Rent - Glow Skin Riyadh
+EX00807,BR03,Salaries,2024-08-25,16998.22,Salaries - Glow Skin Riyadh
+EX00808,BR03,Utilities,2024-08-25,1627.21,Utilities - Glow Skin Riyadh
+EX00809,BR03,Marketing,2024-08-25,2150.24,Marketing - Glow Skin Riyadh
+EX00810,BR03,Transportation,2024-08-25,1144.8,Transportation - Glow Skin Riyadh
+EX00811,BR03,Maintenance,2024-08-25,820.13,Maintenance - Glow Skin Riyadh
+EX00812,BR03,Other Operating Expenses,2024-08-25,786.02,Other Operating Expenses - Glow Skin Riyadh
+EX00813,BR03,Rent,2024-09-25,8154.67,Rent - Glow Skin Riyadh
+EX00814,BR03,Salaries,2024-09-25,17372.35,Salaries - Glow Skin Riyadh
+EX00815,BR03,Utilities,2024-09-25,1554.4,Utilities - Glow Skin Riyadh
+EX00816,BR03,Marketing,2024-09-25,2184.95,Marketing - Glow Skin Riyadh
+EX00817,BR03,Transportation,2024-09-25,1125.58,Transportation - Glow Skin Riyadh
+EX00818,BR03,Maintenance,2024-09-25,922.42,Maintenance - Glow Skin Riyadh
+EX00819,BR03,Other Operating Expenses,2024-09-25,753.36,Other Operating Expenses - Glow Skin Riyadh
+EX00820,BR03,Rent,2024-10-25,8172.29,Rent - Glow Skin Riyadh
+EX00821,BR03,Salaries,2024-10-25,17772.72,Salaries - Glow Skin Riyadh
+EX00822,BR03,Utilities,2024-10-25,1720.96,Utilities - Glow Skin Riyadh
+EX00823,BR03,Marketing,2024-10-25,2396.76,Marketing - Glow Skin Riyadh
+EX00824,BR03,Transportation,2024-10-25,1135.58,Transportation - Glow Skin Riyadh
+EX00825,BR03,Maintenance,2024-10-25,929.87,Maintenance - Glow Skin Riyadh
+EX00826,BR03,Other Operating Expenses,2024-10-25,768.0,Other Operating Expenses - Glow Skin Riyadh
+EX00827,BR03,Rent,2024-11-25,8381.21,Rent - Glow Skin Riyadh
+EX00828,BR03,Salaries,2024-11-25,17156.35,Salaries - Glow Skin Riyadh
+EX00829,BR03,Utilities,2024-11-25,1549.13,Utilities - Glow Skin Riyadh
+EX00830,BR03,Marketing,2024-11-25,2315.12,Marketing - Glow Skin Riyadh
+EX00831,BR03,Transportation,2024-11-25,1064.36,Transportation - Glow Skin Riyadh
+EX00832,BR03,Maintenance,2024-11-25,831.3,Maintenance - Glow Skin Riyadh
+EX00833,BR03,Other Operating Expenses,2024-11-25,718.12,Other Operating Expenses - Glow Skin Riyadh
+EX00834,BR03,Rent,2024-12-25,7811.69,Rent - Glow Skin Riyadh
+EX00835,BR03,Salaries,2024-12-25,18023.49,Salaries - Glow Skin Riyadh
+EX00836,BR03,Utilities,2024-12-25,1629.51,Utilities - Glow Skin Riyadh
+EX00837,BR03,Marketing,2024-12-25,2341.09,Marketing - Glow Skin Riyadh
+EX00838,BR03,Transportation,2024-12-25,1140.84,Transportation - Glow Skin Riyadh
+EX00839,BR03,Maintenance,2024-12-25,946.33,Maintenance - Glow Skin Riyadh
+EX00840,BR03,Other Operating Expenses,2024-12-25,688.03,Other Operating Expenses - Glow Skin Riyadh
+EX00841,BR03,Rent,2025-01-25,8758.68,Rent - Glow Skin Riyadh
+EX00842,BR03,Salaries,2025-01-25,17870.53,Salaries - Glow Skin Riyadh
+EX00843,BR03,Utilities,2025-01-25,1622.17,Utilities - Glow Skin Riyadh
+EX00844,BR03,Marketing,2025-01-25,2430.5,Marketing - Glow Skin Riyadh
+EX00845,BR03,Transportation,2025-01-25,1154.08,Transportation - Glow Skin Riyadh
+EX00846,BR03,Maintenance,2025-01-25,938.92,Maintenance - Glow Skin Riyadh
+EX00847,BR03,Other Operating Expenses,2025-01-25,736.09,Other Operating Expenses - Glow Skin Riyadh
+EX00848,BR03,Rent,2025-02-25,8917.81,Rent - Glow Skin Riyadh
+EX00849,BR03,Salaries,2025-02-25,18447.26,Salaries - Glow Skin Riyadh
+EX00850,BR03,Utilities,2025-02-25,1567.93,Utilities - Glow Skin Riyadh
+EX00851,BR03,Marketing,2025-02-25,2384.86,Marketing - Glow Skin Riyadh
+EX00852,BR03,Transportation,2025-02-25,1131.01,Transportation - Glow Skin Riyadh
+EX00853,BR03,Maintenance,2025-02-25,862.24,Maintenance - Glow Skin Riyadh
+EX00854,BR03,Other Operating Expenses,2025-02-25,729.8,Other Operating Expenses - Glow Skin Riyadh
+EX00855,BR03,Rent,2025-03-25,9100.39,Rent - Glow Skin Riyadh
+EX00856,BR03,Salaries,2025-03-25,17359.73,Salaries - Glow Skin Riyadh
+EX00857,BR03,Utilities,2025-03-25,1784.75,Utilities - Glow Skin Riyadh
+EX00858,BR03,Marketing,2025-03-25,2354.54,Marketing - Glow Skin Riyadh
+EX00859,BR03,Transportation,2025-03-25,1048.74,Transportation - Glow Skin Riyadh
+EX00860,BR03,Maintenance,2025-03-25,880.91,Maintenance - Glow Skin Riyadh
+EX00861,BR03,Other Operating Expenses,2025-03-25,774.99,Other Operating Expenses - Glow Skin Riyadh
+EX00862,BR03,Rent,2025-04-25,8777.54,Rent - Glow Skin Riyadh
+EX00863,BR03,Salaries,2025-04-25,18470.0,Salaries - Glow Skin Riyadh
+EX00864,BR03,Utilities,2025-04-25,1692.74,Utilities - Glow Skin Riyadh
+EX00865,BR03,Marketing,2025-04-25,2445.2,Marketing - Glow Skin Riyadh
+EX00866,BR03,Transportation,2025-04-25,1091.96,Transportation - Glow Skin Riyadh
+EX00867,BR03,Maintenance,2025-04-25,936.6,Maintenance - Glow Skin Riyadh
+EX00868,BR03,Other Operating Expenses,2025-04-25,730.54,Other Operating Expenses - Glow Skin Riyadh
+EX00869,BR03,Rent,2025-05-25,8175.83,Rent - Glow Skin Riyadh
+EX00870,BR03,Salaries,2025-05-25,17414.38,Salaries - Glow Skin Riyadh
+EX00871,BR03,Utilities,2025-05-25,1607.42,Utilities - Glow Skin Riyadh
+EX00872,BR03,Marketing,2025-05-25,2361.47,Marketing - Glow Skin Riyadh
+EX00873,BR03,Transportation,2025-05-25,1074.56,Transportation - Glow Skin Riyadh
+EX00874,BR03,Maintenance,2025-05-25,916.5,Maintenance - Glow Skin Riyadh
+EX00875,BR03,Other Operating Expenses,2025-05-25,773.13,Other Operating Expenses - Glow Skin Riyadh
+EX00876,BR03,Rent,2025-06-25,8778.11,Rent - Glow Skin Riyadh
+EX00877,BR03,Salaries,2025-06-25,19569.92,Salaries - Glow Skin Riyadh
+EX00878,BR03,Utilities,2025-06-25,1585.85,Utilities - Glow Skin Riyadh
+EX00879,BR03,Marketing,2025-06-25,2482.01,Marketing - Glow Skin Riyadh
+EX00880,BR03,Transportation,2025-06-25,1168.77,Transportation - Glow Skin Riyadh
+EX00881,BR03,Maintenance,2025-06-25,876.42,Maintenance - Glow Skin Riyadh
+EX00882,BR03,Other Operating Expenses,2025-06-25,800.13,Other Operating Expenses - Glow Skin Riyadh
+EX00883,BR03,Rent,2025-07-25,8820.44,Rent - Glow Skin Riyadh
+EX00884,BR03,Salaries,2025-07-25,18447.78,Salaries - Glow Skin Riyadh
+EX00885,BR03,Utilities,2025-07-25,1557.95,Utilities - Glow Skin Riyadh
+EX00886,BR03,Marketing,2025-07-25,2435.79,Marketing - Glow Skin Riyadh
+EX00887,BR03,Transportation,2025-07-25,1139.28,Transportation - Glow Skin Riyadh
+EX00888,BR03,Maintenance,2025-07-25,917.23,Maintenance - Glow Skin Riyadh
+EX00889,BR03,Other Operating Expenses,2025-07-25,728.26,Other Operating Expenses - Glow Skin Riyadh
+EX00890,BR03,Rent,2025-08-25,8681.79,Rent - Glow Skin Riyadh
+EX00891,BR03,Salaries,2025-08-25,18608.38,Salaries - Glow Skin Riyadh
+EX00892,BR03,Utilities,2025-08-25,1796.88,Utilities - Glow Skin Riyadh
+EX00893,BR03,Marketing,2025-08-25,2276.46,Marketing - Glow Skin Riyadh
+EX00894,BR03,Transportation,2025-08-25,1183.82,Transportation - Glow Skin Riyadh
+EX00895,BR03,Maintenance,2025-08-25,883.85,Maintenance - Glow Skin Riyadh
+EX00896,BR03,Other Operating Expenses,2025-08-25,739.54,Other Operating Expenses - Glow Skin Riyadh
+EX00897,BR03,Rent,2025-09-25,8751.65,Rent - Glow Skin Riyadh
+EX00898,BR03,Salaries,2025-09-25,18039.12,Salaries - Glow Skin Riyadh
+EX00899,BR03,Utilities,2025-09-25,1668.39,Utilities - Glow Skin Riyadh
+EX00900,BR03,Marketing,2025-09-25,2513.78,Marketing - Glow Skin Riyadh
+EX00901,BR03,Transportation,2025-09-25,1196.96,Transportation - Glow Skin Riyadh
+EX00902,BR03,Maintenance,2025-09-25,916.55,Maintenance - Glow Skin Riyadh
+EX00903,BR03,Other Operating Expenses,2025-09-25,744.56,Other Operating Expenses - Glow Skin Riyadh
+EX00904,BR03,Rent,2025-10-25,9286.34,Rent - Glow Skin Riyadh
+EX00905,BR03,Salaries,2025-10-25,18487.28,Salaries - Glow Skin Riyadh
+EX00906,BR03,Utilities,2025-10-25,1598.81,Utilities - Glow Skin Riyadh
+EX00907,BR03,Marketing,2025-10-25,2194.47,Marketing - Glow Skin Riyadh
+EX00908,BR03,Transportation,2025-10-25,1110.92,Transportation - Glow Skin Riyadh
+EX00909,BR03,Maintenance,2025-10-25,891.47,Maintenance - Glow Skin Riyadh
+EX00910,BR03,Other Operating Expenses,2025-10-25,813.78,Other Operating Expenses - Glow Skin Riyadh
+EX00911,BR03,Rent,2025-11-25,8598.82,Rent - Glow Skin Riyadh
+EX00912,BR03,Salaries,2025-11-25,18951.17,Salaries - Glow Skin Riyadh
+EX00913,BR03,Utilities,2025-11-25,1693.15,Utilities - Glow Skin Riyadh
+EX00914,BR03,Marketing,2025-11-25,2235.49,Marketing - Glow Skin Riyadh
+EX00915,BR03,Transportation,2025-11-25,1169.0,Transportation - Glow Skin Riyadh
+EX00916,BR03,Maintenance,2025-11-25,954.27,Maintenance - Glow Skin Riyadh
+EX00917,BR03,Other Operating Expenses,2025-11-25,732.45,Other Operating Expenses - Glow Skin Riyadh
+EX00918,BR03,Rent,2025-12-25,8674.65,Rent - Glow Skin Riyadh
+EX00919,BR03,Salaries,2025-12-25,18070.2,Salaries - Glow Skin Riyadh
+EX00920,BR03,Utilities,2025-12-25,1691.09,Utilities - Glow Skin Riyadh
+EX00921,BR03,Marketing,2025-12-25,2207.56,Marketing - Glow Skin Riyadh
+EX00922,BR03,Transportation,2025-12-25,1088.81,Transportation - Glow Skin Riyadh
+EX00923,BR03,Maintenance,2025-12-25,933.26,Maintenance - Glow Skin Riyadh
+EX00924,BR03,Other Operating Expenses,2025-12-25,773.32,Other Operating Expenses - Glow Skin Riyadh
+EX00925,BR03,Rent,2026-01-25,8529.9,Rent - Glow Skin Riyadh
+EX00926,BR03,Salaries,2026-01-25,18269.17,Salaries - Glow Skin Riyadh
+EX00927,BR03,Utilities,2026-01-25,1815.22,Utilities - Glow Skin Riyadh
+EX00928,BR03,Marketing,2026-01-25,2537.36,Marketing - Glow Skin Riyadh
+EX00929,BR03,Transportation,2026-01-25,1225.08,Transportation - Glow Skin Riyadh
+EX00930,BR03,Maintenance,2026-01-25,967.91,Maintenance - Glow Skin Riyadh
+EX00931,BR03,Other Operating Expenses,2026-01-25,752.94,Other Operating Expenses - Glow Skin Riyadh
+EX00932,BR03,Rent,2026-02-25,9606.59,Rent - Glow Skin Riyadh
+EX00933,BR03,Salaries,2026-02-25,20639.67,Salaries - Glow Skin Riyadh
+EX00934,BR03,Utilities,2026-02-25,1785.8,Utilities - Glow Skin Riyadh
+EX00935,BR03,Marketing,2026-02-25,2538.43,Marketing - Glow Skin Riyadh
+EX00936,BR03,Transportation,2026-02-25,1212.47,Transportation - Glow Skin Riyadh
+EX00937,BR03,Maintenance,2026-02-25,919.48,Maintenance - Glow Skin Riyadh
+EX00938,BR03,Other Operating Expenses,2026-02-25,844.81,Other Operating Expenses - Glow Skin Riyadh
+EX00939,BR03,Rent,2026-03-25,8955.93,Rent - Glow Skin Riyadh
+EX00940,BR03,Salaries,2026-03-25,20280.64,Salaries - Glow Skin Riyadh
+EX00941,BR03,Utilities,2026-03-25,1694.63,Utilities - Glow Skin Riyadh
+EX00942,BR03,Marketing,2026-03-25,2304.6,Marketing - Glow Skin Riyadh
+EX00943,BR03,Transportation,2026-03-25,1134.99,Transportation - Glow Skin Riyadh
+EX00944,BR03,Maintenance,2026-03-25,931.5,Maintenance - Glow Skin Riyadh
+EX00945,BR03,Other Operating Expenses,2026-03-25,822.59,Other Operating Expenses - Glow Skin Riyadh
+EX00946,BR03,Rent,2026-04-25,8926.04,Rent - Glow Skin Riyadh
+EX00947,BR03,Salaries,2026-04-25,19042.06,Salaries - Glow Skin Riyadh
+EX00948,BR03,Utilities,2026-04-25,1718.07,Utilities - Glow Skin Riyadh
+EX00949,BR03,Marketing,2026-04-25,2403.45,Marketing - Glow Skin Riyadh
+EX00950,BR03,Transportation,2026-04-25,1209.42,Transportation - Glow Skin Riyadh
+EX00951,BR03,Maintenance,2026-04-25,938.62,Maintenance - Glow Skin Riyadh
+EX00952,BR03,Other Operating Expenses,2026-04-25,849.06,Other Operating Expenses - Glow Skin Riyadh
+EX00953,BR03,Rent,2026-05-25,8797.04,Rent - Glow Skin Riyadh
+EX00954,BR03,Salaries,2026-05-25,20134.44,Salaries - Glow Skin Riyadh
+EX00955,BR03,Utilities,2026-05-25,1869.57,Utilities - Glow Skin Riyadh
+EX00956,BR03,Marketing,2026-05-25,2530.54,Marketing - Glow Skin Riyadh
+EX00957,BR03,Transportation,2026-05-25,1080.4,Transportation - Glow Skin Riyadh
+EX00958,BR03,Maintenance,2026-05-25,981.3,Maintenance - Glow Skin Riyadh
+EX00959,BR03,Other Operating Expenses,2026-05-25,759.04,Other Operating Expenses - Glow Skin Riyadh
+EX00960,BR03,Rent,2026-06-25,9284.39,Rent - Glow Skin Riyadh
+EX00961,BR03,Salaries,2026-06-25,18666.98,Salaries - Glow Skin Riyadh
+EX00962,BR03,Utilities,2026-06-25,1712.84,Utilities - Glow Skin Riyadh
+EX00963,BR03,Marketing,2026-06-25,2368.84,Marketing - Glow Skin Riyadh
+EX00964,BR03,Transportation,2026-06-25,1214.41,Transportation - Glow Skin Riyadh
+EX00965,BR03,Maintenance,2026-06-25,927.48,Maintenance - Glow Skin Riyadh
+EX00966,BR03,Other Operating Expenses,2026-06-25,800.65,Other Operating Expenses - Glow Skin Riyadh
+EX00967,BR03,Rent,2026-07-25,8590.11,Rent - Glow Skin Riyadh
+EX00968,BR03,Salaries,2026-07-25,18437.58,Salaries - Glow Skin Riyadh
+EX00969,BR03,Utilities,2026-07-25,1746.57,Utilities - Glow Skin Riyadh
+EX00970,BR03,Marketing,2026-07-25,2563.0,Marketing - Glow Skin Riyadh
+EX00971,BR03,Transportation,2026-07-25,1095.57,Transportation - Glow Skin Riyadh
+EX00972,BR03,Maintenance,2026-07-25,915.75,Maintenance - Glow Skin Riyadh
+EX00973,BR03,Other Operating Expenses,2026-07-25,772.88,Other Operating Expenses - Glow Skin Riyadh
+EX00974,BR03,Rent,2026-08-25,8966.27,Rent - Glow Skin Riyadh
+EX00975,BR03,Salaries,2026-08-25,19892.71,Salaries - Glow Skin Riyadh
+EX00976,BR03,Utilities,2026-08-25,1737.96,Utilities - Glow Skin Riyadh
+EX00977,BR03,Marketing,2026-08-25,2604.67,Marketing - Glow Skin Riyadh
+EX00978,BR03,Transportation,2026-08-25,1085.01,Transportation - Glow Skin Riyadh
+EX00979,BR03,Maintenance,2026-08-25,974.92,Maintenance - Glow Skin Riyadh
+EX00980,BR03,Other Operating Expenses,2026-08-25,815.79,Other Operating Expenses - Glow Skin Riyadh
+EX00981,BR03,Rent,2026-09-25,9542.4,Rent - Glow Skin Riyadh
+EX00982,BR03,Salaries,2026-09-25,19219.52,Salaries - Glow Skin Riyadh
+EX00983,BR03,Utilities,2026-09-25,1688.52,Utilities - Glow Skin Riyadh
+EX00984,BR03,Marketing,2026-09-25,2472.3,Marketing - Glow Skin Riyadh
+EX00985,BR03,Transportation,2026-09-25,1142.16,Transportation - Glow Skin Riyadh
+EX00986,BR03,Maintenance,2026-09-25,895.61,Maintenance - Glow Skin Riyadh
+EX00987,BR03,Other Operating Expenses,2026-09-25,810.09,Other Operating Expenses - Glow Skin Riyadh
+EX00988,BR03,Rent,2026-10-25,8692.93,Rent - Glow Skin Riyadh
+EX00989,BR03,Salaries,2026-10-25,18881.54,Salaries - Glow Skin Riyadh
+EX00990,BR03,Utilities,2026-10-25,1856.18,Utilities - Glow Skin Riyadh
+EX00991,BR03,Marketing,2026-10-25,2292.27,Marketing - Glow Skin Riyadh
+EX00992,BR03,Transportation,2026-10-25,1100.34,Transportation - Glow Skin Riyadh
+EX00993,BR03,Maintenance,2026-10-25,987.76,Maintenance - Glow Skin Riyadh
+EX00994,BR03,Other Operating Expenses,2026-10-25,772.77,Other Operating Expenses - Glow Skin Riyadh
+EX00995,BR03,Rent,2026-11-25,9363.01,Rent - Glow Skin Riyadh
+EX00996,BR03,Salaries,2026-11-25,19008.95,Salaries - Glow Skin Riyadh
+EX00997,BR03,Utilities,2026-11-25,1655.07,Utilities - Glow Skin Riyadh
+EX00998,BR03,Marketing,2026-11-25,2306.57,Marketing - Glow Skin Riyadh
+EX00999,BR03,Transportation,2026-11-25,1128.93,Transportation - Glow Skin Riyadh
+EX01000,BR03,Maintenance,2026-11-25,909.62,Maintenance - Glow Skin Riyadh
+EX01001,BR03,Other Operating Expenses,2026-11-25,744.75,Other Operating Expenses - Glow Skin Riyadh
+EX01002,BR03,Rent,2026-12-25,8651.56,Rent - Glow Skin Riyadh
+EX01003,BR03,Salaries,2026-12-25,19465.81,Salaries - Glow Skin Riyadh
+EX01004,BR03,Utilities,2026-12-25,1814.28,Utilities - Glow Skin Riyadh
+EX01005,BR03,Marketing,2026-12-25,2346.64,Marketing - Glow Skin Riyadh
+EX01006,BR03,Transportation,2026-12-25,1169.26,Transportation - Glow Skin Riyadh
+EX01007,BR03,Maintenance,2026-12-25,922.61,Maintenance - Glow Skin Riyadh
+EX01008,BR03,Other Operating Expenses,2026-12-25,736.92,Other Operating Expenses - Glow Skin Riyadh
+EX01009,BR04,Rent,2023-01-25,11111.79,Rent - Glow Skin London
+EX01010,BR04,Salaries,2023-01-25,21389.56,Salaries - Glow Skin London
+EX01011,BR04,Utilities,2023-01-25,2161.26,Utilities - Glow Skin London
+EX01012,BR04,Marketing,2023-01-25,2980.54,Marketing - Glow Skin London
+EX01013,BR04,Transportation,2023-01-25,1343.5,Transportation - Glow Skin London
+EX01014,BR04,Maintenance,2023-01-25,1190.27,Maintenance - Glow Skin London
+EX01015,BR04,Other Operating Expenses,2023-01-25,999.16,Other Operating Expenses - Glow Skin London
+EX01016,BR04,Rent,2023-02-25,10591.81,Rent - Glow Skin London
+EX01017,BR04,Salaries,2023-02-25,24176.15,Salaries - Glow Skin London
+EX01018,BR04,Utilities,2023-02-25,1975.09,Utilities - Glow Skin London
+EX01019,BR04,Marketing,2023-02-25,2875.72,Marketing - Glow Skin London
+EX01020,BR04,Transportation,2023-02-25,1373.79,Transportation - Glow Skin London
+EX01021,BR04,Maintenance,2023-02-25,1102.45,Maintenance - Glow Skin London
+EX01022,BR04,Other Operating Expenses,2023-02-25,967.17,Other Operating Expenses - Glow Skin London
+EX01023,BR04,Rent,2023-03-25,11003.35,Rent - Glow Skin London
+EX01024,BR04,Salaries,2023-03-25,22028.91,Salaries - Glow Skin London
+EX01025,BR04,Utilities,2023-03-25,2149.43,Utilities - Glow Skin London
+EX01026,BR04,Marketing,2023-03-25,2683.73,Marketing - Glow Skin London
+EX01027,BR04,Transportation,2023-03-25,1303.33,Transportation - Glow Skin London
+EX01028,BR04,Maintenance,2023-03-25,1115.57,Maintenance - Glow Skin London
+EX01029,BR04,Other Operating Expenses,2023-03-25,927.61,Other Operating Expenses - Glow Skin London
+EX01030,BR04,Rent,2023-04-25,10656.38,Rent - Glow Skin London
+EX01031,BR04,Salaries,2023-04-25,21321.41,Salaries - Glow Skin London
+EX01032,BR04,Utilities,2023-04-25,2081.6,Utilities - Glow Skin London
+EX01033,BR04,Marketing,2023-04-25,3067.47,Marketing - Glow Skin London
+EX01034,BR04,Transportation,2023-04-25,1384.4,Transportation - Glow Skin London
+EX01035,BR04,Maintenance,2023-04-25,1048.98,Maintenance - Glow Skin London
+EX01036,BR04,Other Operating Expenses,2023-04-25,933.36,Other Operating Expenses - Glow Skin London
+EX01037,BR04,Rent,2023-05-25,9932.38,Rent - Glow Skin London
+EX01038,BR04,Salaries,2023-05-25,22878.12,Salaries - Glow Skin London
+EX01039,BR04,Utilities,2023-05-25,2165.09,Utilities - Glow Skin London
+EX01040,BR04,Marketing,2023-05-25,3014.5,Marketing - Glow Skin London
+EX01041,BR04,Transportation,2023-05-25,1380.23,Transportation - Glow Skin London
+EX01042,BR04,Maintenance,2023-05-25,1143.25,Maintenance - Glow Skin London
+EX01043,BR04,Other Operating Expenses,2023-05-25,961.08,Other Operating Expenses - Glow Skin London
+EX01044,BR04,Rent,2023-06-25,11051.75,Rent - Glow Skin London
+EX01045,BR04,Salaries,2023-06-25,23086.61,Salaries - Glow Skin London
+EX01046,BR04,Utilities,2023-06-25,2219.53,Utilities - Glow Skin London
+EX01047,BR04,Marketing,2023-06-25,3010.38,Marketing - Glow Skin London
+EX01048,BR04,Transportation,2023-06-25,1388.43,Transportation - Glow Skin London
+EX01049,BR04,Maintenance,2023-06-25,1181.01,Maintenance - Glow Skin London
+EX01050,BR04,Other Operating Expenses,2023-06-25,990.89,Other Operating Expenses - Glow Skin London
+EX01051,BR04,Rent,2023-07-25,10021.07,Rent - Glow Skin London
+EX01052,BR04,Salaries,2023-07-25,24305.52,Salaries - Glow Skin London
+EX01053,BR04,Utilities,2023-07-25,2106.85,Utilities - Glow Skin London
+EX01054,BR04,Marketing,2023-07-25,3101.96,Marketing - Glow Skin London
+EX01055,BR04,Transportation,2023-07-25,1433.83,Transportation - Glow Skin London
+EX01056,BR04,Maintenance,2023-07-25,1175.7,Maintenance - Glow Skin London
+EX01057,BR04,Other Operating Expenses,2023-07-25,932.48,Other Operating Expenses - Glow Skin London
+EX01058,BR04,Rent,2023-08-25,10322.5,Rent - Glow Skin London
+EX01059,BR04,Salaries,2023-08-25,22697.52,Salaries - Glow Skin London
+EX01060,BR04,Utilities,2023-08-25,2190.54,Utilities - Glow Skin London
+EX01061,BR04,Marketing,2023-08-25,2992.42,Marketing - Glow Skin London
+EX01062,BR04,Transportation,2023-08-25,1412.9,Transportation - Glow Skin London
+EX01063,BR04,Maintenance,2023-08-25,1058.57,Maintenance - Glow Skin London
+EX01064,BR04,Other Operating Expenses,2023-08-25,962.98,Other Operating Expenses - Glow Skin London
+EX01065,BR04,Rent,2023-09-25,10422.82,Rent - Glow Skin London
+EX01066,BR04,Salaries,2023-09-25,22958.32,Salaries - Glow Skin London
+EX01067,BR04,Utilities,2023-09-25,2132.39,Utilities - Glow Skin London
+EX01068,BR04,Marketing,2023-09-25,3027.46,Marketing - Glow Skin London
+EX01069,BR04,Transportation,2023-09-25,1367.93,Transportation - Glow Skin London
+EX01070,BR04,Maintenance,2023-09-25,1049.88,Maintenance - Glow Skin London
+EX01071,BR04,Other Operating Expenses,2023-09-25,952.7,Other Operating Expenses - Glow Skin London
+EX01072,BR04,Rent,2023-10-25,9891.38,Rent - Glow Skin London
+EX01073,BR04,Salaries,2023-10-25,23983.81,Salaries - Glow Skin London
+EX01074,BR04,Utilities,2023-10-25,1923.96,Utilities - Glow Skin London
+EX01075,BR04,Marketing,2023-10-25,2770.88,Marketing - Glow Skin London
+EX01076,BR04,Transportation,2023-10-25,1366.85,Transportation - Glow Skin London
+EX01077,BR04,Maintenance,2023-10-25,1089.93,Maintenance - Glow Skin London
+EX01078,BR04,Other Operating Expenses,2023-10-25,903.22,Other Operating Expenses - Glow Skin London
+EX01079,BR04,Rent,2023-11-25,10956.3,Rent - Glow Skin London
+EX01080,BR04,Salaries,2023-11-25,22272.09,Salaries - Glow Skin London
+EX01081,BR04,Utilities,2023-11-25,2059.74,Utilities - Glow Skin London
+EX01082,BR04,Marketing,2023-11-25,2960.7,Marketing - Glow Skin London
+EX01083,BR04,Transportation,2023-11-25,1437.55,Transportation - Glow Skin London
+EX01084,BR04,Maintenance,2023-11-25,1143.19,Maintenance - Glow Skin London
+EX01085,BR04,Other Operating Expenses,2023-11-25,921.75,Other Operating Expenses - Glow Skin London
+EX01086,BR04,Rent,2023-12-25,11284.25,Rent - Glow Skin London
+EX01087,BR04,Salaries,2023-12-25,24116.97,Salaries - Glow Skin London
+EX01088,BR04,Utilities,2023-12-25,1965.34,Utilities - Glow Skin London
+EX01089,BR04,Marketing,2023-12-25,3007.1,Marketing - Glow Skin London
+EX01090,BR04,Transportation,2023-12-25,1321.27,Transportation - Glow Skin London
+EX01091,BR04,Maintenance,2023-12-25,1076.89,Maintenance - Glow Skin London
+EX01092,BR04,Other Operating Expenses,2023-12-25,875.56,Other Operating Expenses - Glow Skin London
+EX01093,BR04,Rent,2024-01-25,11274.18,Rent - Glow Skin London
+EX01094,BR04,Salaries,2024-01-25,25001.63,Salaries - Glow Skin London
+EX01095,BR04,Utilities,2024-01-25,2245.64,Utilities - Glow Skin London
+EX01096,BR04,Marketing,2024-01-25,3022.92,Marketing - Glow Skin London
+EX01097,BR04,Transportation,2024-01-25,1534.67,Transportation - Glow Skin London
+EX01098,BR04,Maintenance,2024-01-25,1145.57,Maintenance - Glow Skin London
+EX01099,BR04,Other Operating Expenses,2024-01-25,952.87,Other Operating Expenses - Glow Skin London
+EX01100,BR04,Rent,2024-02-25,10657.9,Rent - Glow Skin London
+EX01101,BR04,Salaries,2024-02-25,22744.86,Salaries - Glow Skin London
+EX01102,BR04,Utilities,2024-02-25,2092.32,Utilities - Glow Skin London
+EX01103,BR04,Marketing,2024-02-25,2970.99,Marketing - Glow Skin London
+EX01104,BR04,Transportation,2024-02-25,1388.05,Transportation - Glow Skin London
+EX01105,BR04,Maintenance,2024-02-25,1252.42,Maintenance - Glow Skin London
+EX01106,BR04,Other Operating Expenses,2024-02-25,938.52,Other Operating Expenses - Glow Skin London
+EX01107,BR04,Rent,2024-03-25,10865.48,Rent - Glow Skin London
+EX01108,BR04,Salaries,2024-03-25,22491.12,Salaries - Glow Skin London
+EX01109,BR04,Utilities,2024-03-25,2284.06,Utilities - Glow Skin London
+EX01110,BR04,Marketing,2024-03-25,2977.88,Marketing - Glow Skin London
+EX01111,BR04,Transportation,2024-03-25,1508.83,Transportation - Glow Skin London
+EX01112,BR04,Maintenance,2024-03-25,1153.93,Maintenance - Glow Skin London
+EX01113,BR04,Other Operating Expenses,2024-03-25,971.68,Other Operating Expenses - Glow Skin London
+EX01114,BR04,Rent,2024-04-25,11509.58,Rent - Glow Skin London
+EX01115,BR04,Salaries,2024-04-25,24629.75,Salaries - Glow Skin London
+EX01116,BR04,Utilities,2024-04-25,2117.25,Utilities - Glow Skin London
+EX01117,BR04,Marketing,2024-04-25,2981.1,Marketing - Glow Skin London
+EX01118,BR04,Transportation,2024-04-25,1415.52,Transportation - Glow Skin London
+EX01119,BR04,Maintenance,2024-04-25,1124.19,Maintenance - Glow Skin London
+EX01120,BR04,Other Operating Expenses,2024-04-25,962.4,Other Operating Expenses - Glow Skin London
+EX01121,BR04,Rent,2024-05-25,11626.53,Rent - Glow Skin London
+EX01122,BR04,Salaries,2024-05-25,22333.33,Salaries - Glow Skin London
+EX01123,BR04,Utilities,2024-05-25,2051.19,Utilities - Glow Skin London
+EX01124,BR04,Marketing,2024-05-25,3190.31,Marketing - Glow Skin London
+EX01125,BR04,Transportation,2024-05-25,1485.31,Transportation - Glow Skin London
+EX01126,BR04,Maintenance,2024-05-25,1109.46,Maintenance - Glow Skin London
+EX01127,BR04,Other Operating Expenses,2024-05-25,1017.4,Other Operating Expenses - Glow Skin London
+EX01128,BR04,Rent,2024-06-25,10475.99,Rent - Glow Skin London
+EX01129,BR04,Salaries,2024-06-25,23739.65,Salaries - Glow Skin London
+EX01130,BR04,Utilities,2024-06-25,2189.46,Utilities - Glow Skin London
+EX01131,BR04,Marketing,2024-06-25,3116.93,Marketing - Glow Skin London
+EX01132,BR04,Transportation,2024-06-25,1397.87,Transportation - Glow Skin London
+EX01133,BR04,Maintenance,2024-06-25,1121.62,Maintenance - Glow Skin London
+EX01134,BR04,Other Operating Expenses,2024-06-25,1050.83,Other Operating Expenses - Glow Skin London
+EX01135,BR04,Rent,2024-07-25,11602.15,Rent - Glow Skin London
+EX01136,BR04,Salaries,2024-07-25,23280.94,Salaries - Glow Skin London
+EX01137,BR04,Utilities,2024-07-25,2076.99,Utilities - Glow Skin London
+EX01138,BR04,Marketing,2024-07-25,2830.93,Marketing - Glow Skin London
+EX01139,BR04,Transportation,2024-07-25,1427.92,Transportation - Glow Skin London
+EX01140,BR04,Maintenance,2024-07-25,1089.37,Maintenance - Glow Skin London
+EX01141,BR04,Other Operating Expenses,2024-07-25,1024.25,Other Operating Expenses - Glow Skin London
+EX01142,BR04,Rent,2024-08-25,10940.01,Rent - Glow Skin London
+EX01143,BR04,Salaries,2024-08-25,25047.04,Salaries - Glow Skin London
+EX01144,BR04,Utilities,2024-08-25,2108.97,Utilities - Glow Skin London
+EX01145,BR04,Marketing,2024-08-25,3204.86,Marketing - Glow Skin London
+EX01146,BR04,Transportation,2024-08-25,1509.34,Transportation - Glow Skin London
+EX01147,BR04,Maintenance,2024-08-25,1164.29,Maintenance - Glow Skin London
+EX01148,BR04,Other Operating Expenses,2024-08-25,1030.74,Other Operating Expenses - Glow Skin London
+EX01149,BR04,Rent,2024-09-25,10774.9,Rent - Glow Skin London
+EX01150,BR04,Salaries,2024-09-25,25551.76,Salaries - Glow Skin London
+EX01151,BR04,Utilities,2024-09-25,2022.02,Utilities - Glow Skin London
+EX01152,BR04,Marketing,2024-09-25,3069.35,Marketing - Glow Skin London
+EX01153,BR04,Transportation,2024-09-25,1413.49,Transportation - Glow Skin London
+EX01154,BR04,Maintenance,2024-09-25,1170.82,Maintenance - Glow Skin London
+EX01155,BR04,Other Operating Expenses,2024-09-25,1045.88,Other Operating Expenses - Glow Skin London
+EX01156,BR04,Rent,2024-10-25,10731.84,Rent - Glow Skin London
+EX01157,BR04,Salaries,2024-10-25,24301.28,Salaries - Glow Skin London
+EX01158,BR04,Utilities,2024-10-25,2098.86,Utilities - Glow Skin London
+EX01159,BR04,Marketing,2024-10-25,2843.82,Marketing - Glow Skin London
+EX01160,BR04,Transportation,2024-10-25,1383.31,Transportation - Glow Skin London
+EX01161,BR04,Maintenance,2024-10-25,1187.18,Maintenance - Glow Skin London
+EX01162,BR04,Other Operating Expenses,2024-10-25,925.46,Other Operating Expenses - Glow Skin London
+EX01163,BR04,Rent,2024-11-25,10534.67,Rent - Glow Skin London
+EX01164,BR04,Salaries,2024-11-25,24470.6,Salaries - Glow Skin London
+EX01165,BR04,Utilities,2024-11-25,2240.12,Utilities - Glow Skin London
+EX01166,BR04,Marketing,2024-11-25,2808.14,Marketing - Glow Skin London
+EX01167,BR04,Transportation,2024-11-25,1502.01,Transportation - Glow Skin London
+EX01168,BR04,Maintenance,2024-11-25,1240.14,Maintenance - Glow Skin London
+EX01169,BR04,Other Operating Expenses,2024-11-25,1003.41,Other Operating Expenses - Glow Skin London
+EX01170,BR04,Rent,2024-12-25,10892.6,Rent - Glow Skin London
+EX01171,BR04,Salaries,2024-12-25,23476.2,Salaries - Glow Skin London
+EX01172,BR04,Utilities,2024-12-25,2045.52,Utilities - Glow Skin London
+EX01173,BR04,Marketing,2024-12-25,2858.03,Marketing - Glow Skin London
+EX01174,BR04,Transportation,2024-12-25,1530.73,Transportation - Glow Skin London
+EX01175,BR04,Maintenance,2024-12-25,1257.51,Maintenance - Glow Skin London
+EX01176,BR04,Other Operating Expenses,2024-12-25,1015.26,Other Operating Expenses - Glow Skin London
+EX01177,BR04,Rent,2025-01-25,12066.51,Rent - Glow Skin London
+EX01178,BR04,Salaries,2025-01-25,23519.44,Salaries - Glow Skin London
+EX01179,BR04,Utilities,2025-01-25,2365.3,Utilities - Glow Skin London
+EX01180,BR04,Marketing,2025-01-25,2938.6,Marketing - Glow Skin London
+EX01181,BR04,Transportation,2025-01-25,1417.22,Transportation - Glow Skin London
+EX01182,BR04,Maintenance,2025-01-25,1220.63,Maintenance - Glow Skin London
+EX01183,BR04,Other Operating Expenses,2025-01-25,988.11,Other Operating Expenses - Glow Skin London
+EX01184,BR04,Rent,2025-02-25,11748.07,Rent - Glow Skin London
+EX01185,BR04,Salaries,2025-02-25,26200.15,Salaries - Glow Skin London
+EX01186,BR04,Utilities,2025-02-25,2160.18,Utilities - Glow Skin London
+EX01187,BR04,Marketing,2025-02-25,3037.19,Marketing - Glow Skin London
+EX01188,BR04,Transportation,2025-02-25,1555.52,Transportation - Glow Skin London
+EX01189,BR04,Maintenance,2025-02-25,1190.38,Maintenance - Glow Skin London
+EX01190,BR04,Other Operating Expenses,2025-02-25,1076.61,Other Operating Expenses - Glow Skin London
+EX01191,BR04,Rent,2025-03-25,10730.66,Rent - Glow Skin London
+EX01192,BR04,Salaries,2025-03-25,26063.96,Salaries - Glow Skin London
+EX01193,BR04,Utilities,2025-03-25,2376.82,Utilities - Glow Skin London
+EX01194,BR04,Marketing,2025-03-25,2909.31,Marketing - Glow Skin London
+EX01195,BR04,Transportation,2025-03-25,1465.03,Transportation - Glow Skin London
+EX01196,BR04,Maintenance,2025-03-25,1239.03,Maintenance - Glow Skin London
+EX01197,BR04,Other Operating Expenses,2025-03-25,1021.39,Other Operating Expenses - Glow Skin London
+EX01198,BR04,Rent,2025-04-25,10944.0,Rent - Glow Skin London
+EX01199,BR04,Salaries,2025-04-25,22905.16,Salaries - Glow Skin London
+EX01200,BR04,Utilities,2025-04-25,2371.35,Utilities - Glow Skin London
+EX01201,BR04,Marketing,2025-04-25,2930.56,Marketing - Glow Skin London
+EX01202,BR04,Transportation,2025-04-25,1601.17,Transportation - Glow Skin London
+EX01203,BR04,Maintenance,2025-04-25,1150.44,Maintenance - Glow Skin London
+EX01204,BR04,Other Operating Expenses,2025-04-25,1013.87,Other Operating Expenses - Glow Skin London
+EX01205,BR04,Rent,2025-05-25,12364.37,Rent - Glow Skin London
+EX01206,BR04,Salaries,2025-05-25,26005.41,Salaries - Glow Skin London
+EX01207,BR04,Utilities,2025-05-25,2250.91,Utilities - Glow Skin London
+EX01208,BR04,Marketing,2025-05-25,2950.25,Marketing - Glow Skin London
+EX01209,BR04,Transportation,2025-05-25,1515.43,Transportation - Glow Skin London
+EX01210,BR04,Maintenance,2025-05-25,1246.02,Maintenance - Glow Skin London
+EX01211,BR04,Other Operating Expenses,2025-05-25,988.92,Other Operating Expenses - Glow Skin London
+EX01212,BR04,Rent,2025-06-25,11479.85,Rent - Glow Skin London
+EX01213,BR04,Salaries,2025-06-25,26177.68,Salaries - Glow Skin London
+EX01214,BR04,Utilities,2025-06-25,2114.41,Utilities - Glow Skin London
+EX01215,BR04,Marketing,2025-06-25,3193.36,Marketing - Glow Skin London
+EX01216,BR04,Transportation,2025-06-25,1462.48,Transportation - Glow Skin London
+EX01217,BR04,Maintenance,2025-06-25,1241.78,Maintenance - Glow Skin London
+EX01218,BR04,Other Operating Expenses,2025-06-25,1050.42,Other Operating Expenses - Glow Skin London
+EX01219,BR04,Rent,2025-07-25,11494.15,Rent - Glow Skin London
+EX01220,BR04,Salaries,2025-07-25,25609.5,Salaries - Glow Skin London
+EX01221,BR04,Utilities,2025-07-25,2356.24,Utilities - Glow Skin London
+EX01222,BR04,Marketing,2025-07-25,2979.07,Marketing - Glow Skin London
+EX01223,BR04,Transportation,2025-07-25,1429.9,Transportation - Glow Skin London
+EX01224,BR04,Maintenance,2025-07-25,1153.61,Maintenance - Glow Skin London
+EX01225,BR04,Other Operating Expenses,2025-07-25,1084.74,Other Operating Expenses - Glow Skin London
+EX01226,BR04,Rent,2025-08-25,11059.98,Rent - Glow Skin London
+EX01227,BR04,Salaries,2025-08-25,23153.01,Salaries - Glow Skin London
+EX01228,BR04,Utilities,2025-08-25,2103.25,Utilities - Glow Skin London
+EX01229,BR04,Marketing,2025-08-25,3075.74,Marketing - Glow Skin London
+EX01230,BR04,Transportation,2025-08-25,1578.61,Transportation - Glow Skin London
+EX01231,BR04,Maintenance,2025-08-25,1149.13,Maintenance - Glow Skin London
+EX01232,BR04,Other Operating Expenses,2025-08-25,975.98,Other Operating Expenses - Glow Skin London
+EX01233,BR04,Rent,2025-09-25,10989.54,Rent - Glow Skin London
+EX01234,BR04,Salaries,2025-09-25,25280.21,Salaries - Glow Skin London
+EX01235,BR04,Utilities,2025-09-25,2181.38,Utilities - Glow Skin London
+EX01236,BR04,Marketing,2025-09-25,3341.27,Marketing - Glow Skin London
+EX01237,BR04,Transportation,2025-09-25,1529.93,Transportation - Glow Skin London
+EX01238,BR04,Maintenance,2025-09-25,1224.7,Maintenance - Glow Skin London
+EX01239,BR04,Other Operating Expenses,2025-09-25,1029.28,Other Operating Expenses - Glow Skin London
+EX01240,BR04,Rent,2025-10-25,12192.62,Rent - Glow Skin London
+EX01241,BR04,Salaries,2025-10-25,25650.69,Salaries - Glow Skin London
+EX01242,BR04,Utilities,2025-10-25,2115.58,Utilities - Glow Skin London
+EX01243,BR04,Marketing,2025-10-25,3084.21,Marketing - Glow Skin London
+EX01244,BR04,Transportation,2025-10-25,1528.33,Transportation - Glow Skin London
+EX01245,BR04,Maintenance,2025-10-25,1235.54,Maintenance - Glow Skin London
+EX01246,BR04,Other Operating Expenses,2025-10-25,1083.57,Other Operating Expenses - Glow Skin London
+EX01247,BR04,Rent,2025-11-25,10730.66,Rent - Glow Skin London
+EX01248,BR04,Salaries,2025-11-25,26189.22,Salaries - Glow Skin London
+EX01249,BR04,Utilities,2025-11-25,2200.22,Utilities - Glow Skin London
+EX01250,BR04,Marketing,2025-11-25,2910.01,Marketing - Glow Skin London
+EX01251,BR04,Transportation,2025-11-25,1425.13,Transportation - Glow Skin London
+EX01252,BR04,Maintenance,2025-11-25,1163.15,Maintenance - Glow Skin London
+EX01253,BR04,Other Operating Expenses,2025-11-25,963.34,Other Operating Expenses - Glow Skin London
+EX01254,BR04,Rent,2025-12-25,10730.47,Rent - Glow Skin London
+EX01255,BR04,Salaries,2025-12-25,25779.23,Salaries - Glow Skin London
+EX01256,BR04,Utilities,2025-12-25,2125.66,Utilities - Glow Skin London
+EX01257,BR04,Marketing,2025-12-25,3037.87,Marketing - Glow Skin London
+EX01258,BR04,Transportation,2025-12-25,1508.48,Transportation - Glow Skin London
+EX01259,BR04,Maintenance,2025-12-25,1218.13,Maintenance - Glow Skin London
+EX01260,BR04,Other Operating Expenses,2025-12-25,993.86,Other Operating Expenses - Glow Skin London
+EX01261,BR04,Rent,2026-01-25,12189.25,Rent - Glow Skin London
+EX01262,BR04,Salaries,2026-01-25,26818.93,Salaries - Glow Skin London
+EX01263,BR04,Utilities,2026-01-25,2348.3,Utilities - Glow Skin London
+EX01264,BR04,Marketing,2026-01-25,3212.97,Marketing - Glow Skin London
+EX01265,BR04,Transportation,2026-01-25,1481.83,Transportation - Glow Skin London
+EX01266,BR04,Maintenance,2026-01-25,1289.23,Maintenance - Glow Skin London
+EX01267,BR04,Other Operating Expenses,2026-01-25,1062.48,Other Operating Expenses - Glow Skin London
+EX01268,BR04,Rent,2026-02-25,11277.31,Rent - Glow Skin London
+EX01269,BR04,Salaries,2026-02-25,24763.9,Salaries - Glow Skin London
+EX01270,BR04,Utilities,2026-02-25,2414.59,Utilities - Glow Skin London
+EX01271,BR04,Marketing,2026-02-25,3440.84,Marketing - Glow Skin London
+EX01272,BR04,Transportation,2026-02-25,1510.11,Transportation - Glow Skin London
+EX01273,BR04,Maintenance,2026-02-25,1340.49,Maintenance - Glow Skin London
+EX01274,BR04,Other Operating Expenses,2026-02-25,1016.71,Other Operating Expenses - Glow Skin London
+EX01275,BR04,Rent,2026-03-25,12507.47,Rent - Glow Skin London
+EX01276,BR04,Salaries,2026-03-25,25559.07,Salaries - Glow Skin London
+EX01277,BR04,Utilities,2026-03-25,2338.49,Utilities - Glow Skin London
+EX01278,BR04,Marketing,2026-03-25,3314.95,Marketing - Glow Skin London
+EX01279,BR04,Transportation,2026-03-25,1586.51,Transportation - Glow Skin London
+EX01280,BR04,Maintenance,2026-03-25,1236.51,Maintenance - Glow Skin London
+EX01281,BR04,Other Operating Expenses,2026-03-25,1058.25,Other Operating Expenses - Glow Skin London
+EX01282,BR04,Rent,2026-04-25,11179.67,Rent - Glow Skin London
+EX01283,BR04,Salaries,2026-04-25,25093.04,Salaries - Glow Skin London
+EX01284,BR04,Utilities,2026-04-25,2370.85,Utilities - Glow Skin London
+EX01285,BR04,Marketing,2026-04-25,3460.58,Marketing - Glow Skin London
+EX01286,BR04,Transportation,2026-04-25,1461.36,Transportation - Glow Skin London
+EX01287,BR04,Maintenance,2026-04-25,1214.73,Maintenance - Glow Skin London
+EX01288,BR04,Other Operating Expenses,2026-04-25,1048.55,Other Operating Expenses - Glow Skin London
+EX01289,BR04,Rent,2026-05-25,11265.38,Rent - Glow Skin London
+EX01290,BR04,Salaries,2026-05-25,25800.28,Salaries - Glow Skin London
+EX01291,BR04,Utilities,2026-05-25,2250.76,Utilities - Glow Skin London
+EX01292,BR04,Marketing,2026-05-25,3416.41,Marketing - Glow Skin London
+EX01293,BR04,Transportation,2026-05-25,1503.12,Transportation - Glow Skin London
+EX01294,BR04,Maintenance,2026-05-25,1254.24,Maintenance - Glow Skin London
+EX01295,BR04,Other Operating Expenses,2026-05-25,1131.53,Other Operating Expenses - Glow Skin London
+EX01296,BR04,Rent,2026-06-25,11215.1,Rent - Glow Skin London
+EX01297,BR04,Salaries,2026-06-25,27009.95,Salaries - Glow Skin London
+EX01298,BR04,Utilities,2026-06-25,2323.19,Utilities - Glow Skin London
+EX01299,BR04,Marketing,2026-06-25,3186.62,Marketing - Glow Skin London
+EX01300,BR04,Transportation,2026-06-25,1649.63,Transportation - Glow Skin London
+EX01301,BR04,Maintenance,2026-06-25,1360.52,Maintenance - Glow Skin London
+EX01302,BR04,Other Operating Expenses,2026-06-25,1007.19,Other Operating Expenses - Glow Skin London
+EX01303,BR04,Rent,2026-07-25,12566.42,Rent - Glow Skin London
+EX01304,BR04,Salaries,2026-07-25,24544.34,Salaries - Glow Skin London
+EX01305,BR04,Utilities,2026-07-25,2154.09,Utilities - Glow Skin London
+EX01306,BR04,Marketing,2026-07-25,3348.84,Marketing - Glow Skin London
+EX01307,BR04,Transportation,2026-07-25,1513.96,Transportation - Glow Skin London
+EX01308,BR04,Maintenance,2026-07-25,1285.38,Maintenance - Glow Skin London
+EX01309,BR04,Other Operating Expenses,2026-07-25,1000.4,Other Operating Expenses - Glow Skin London
+EX01310,BR04,Rent,2026-08-25,12601.97,Rent - Glow Skin London
+EX01311,BR04,Salaries,2026-08-25,25703.12,Salaries - Glow Skin London
+EX01312,BR04,Utilities,2026-08-25,2425.59,Utilities - Glow Skin London
+EX01313,BR04,Marketing,2026-08-25,3169.76,Marketing - Glow Skin London
+EX01314,BR04,Transportation,2026-08-25,1485.43,Transportation - Glow Skin London
+EX01315,BR04,Maintenance,2026-08-25,1350.81,Maintenance - Glow Skin London
+EX01316,BR04,Other Operating Expenses,2026-08-25,1060.11,Other Operating Expenses - Glow Skin London
+EX01317,BR04,Rent,2026-09-25,11735.43,Rent - Glow Skin London
+EX01318,BR04,Salaries,2026-09-25,24079.13,Salaries - Glow Skin London
+EX01319,BR04,Utilities,2026-09-25,2205.69,Utilities - Glow Skin London
+EX01320,BR04,Marketing,2026-09-25,3300.97,Marketing - Glow Skin London
+EX01321,BR04,Transportation,2026-09-25,1575.0,Transportation - Glow Skin London
+EX01322,BR04,Maintenance,2026-09-25,1331.17,Maintenance - Glow Skin London
+EX01323,BR04,Other Operating Expenses,2026-09-25,1094.8,Other Operating Expenses - Glow Skin London
+EX01324,BR04,Rent,2026-10-25,11338.41,Rent - Glow Skin London
+EX01325,BR04,Salaries,2026-10-25,27297.46,Salaries - Glow Skin London
+EX01326,BR04,Utilities,2026-10-25,2359.55,Utilities - Glow Skin London
+EX01327,BR04,Marketing,2026-10-25,3409.16,Marketing - Glow Skin London
+EX01328,BR04,Transportation,2026-10-25,1496.52,Transportation - Glow Skin London
+EX01329,BR04,Maintenance,2026-10-25,1353.06,Maintenance - Glow Skin London
+EX01330,BR04,Other Operating Expenses,2026-10-25,1125.95,Other Operating Expenses - Glow Skin London
+EX01331,BR04,Rent,2026-11-25,11596.25,Rent - Glow Skin London
+EX01332,BR04,Salaries,2026-11-25,27139.86,Salaries - Glow Skin London
+EX01333,BR04,Utilities,2026-11-25,2485.1,Utilities - Glow Skin London
+EX01334,BR04,Marketing,2026-11-25,3426.28,Marketing - Glow Skin London
+EX01335,BR04,Transportation,2026-11-25,1540.31,Transportation - Glow Skin London
+EX01336,BR04,Maintenance,2026-11-25,1197.53,Maintenance - Glow Skin London
+EX01337,BR04,Other Operating Expenses,2026-11-25,1124.26,Other Operating Expenses - Glow Skin London
+EX01338,BR04,Rent,2026-12-25,11067.63,Rent - Glow Skin London
+EX01339,BR04,Salaries,2026-12-25,24656.98,Salaries - Glow Skin London
+EX01340,BR04,Utilities,2026-12-25,2340.87,Utilities - Glow Skin London
+EX01341,BR04,Marketing,2026-12-25,3145.11,Marketing - Glow Skin London
+EX01342,BR04,Transportation,2026-12-25,1645.43,Transportation - Glow Skin London
+EX01343,BR04,Maintenance,2026-12-25,1287.68,Maintenance - Glow Skin London
+EX01344,BR04,Other Operating Expenses,2026-12-25,1127.59,Other Operating Expenses - Glow Skin London
+EX01345,BR05,Rent,2023-01-25,8618.95,Rent - Glow Skin Paris
+EX01346,BR05,Salaries,2023-01-25,19490.03,Salaries - Glow Skin Paris
+EX01347,BR05,Utilities,2023-01-25,1695.7,Utilities - Glow Skin Paris
+EX01348,BR05,Marketing,2023-01-25,2616.56,Marketing - Glow Skin Paris
+EX01349,BR05,Transportation,2023-01-25,1241.09,Transportation - Glow Skin Paris
+EX01350,BR05,Maintenance,2023-01-25,1021.62,Maintenance - Glow Skin Paris
+EX01351,BR05,Other Operating Expenses,2023-01-25,868.84,Other Operating Expenses - Glow Skin Paris
+EX01352,BR05,Rent,2023-02-25,8871.27,Rent - Glow Skin Paris
+EX01353,BR05,Salaries,2023-02-25,20598.44,Salaries - Glow Skin Paris
+EX01354,BR05,Utilities,2023-02-25,1829.96,Utilities - Glow Skin Paris
+EX01355,BR05,Marketing,2023-02-25,2455.81,Marketing - Glow Skin Paris
+EX01356,BR05,Transportation,2023-02-25,1139.3,Transportation - Glow Skin Paris
+EX01357,BR05,Maintenance,2023-02-25,1025.61,Maintenance - Glow Skin Paris
+EX01358,BR05,Other Operating Expenses,2023-02-25,761.87,Other Operating Expenses - Glow Skin Paris
+EX01359,BR05,Rent,2023-03-25,9863.94,Rent - Glow Skin Paris
+EX01360,BR05,Salaries,2023-03-25,19094.48,Salaries - Glow Skin Paris
+EX01361,BR05,Utilities,2023-03-25,1895.86,Utilities - Glow Skin Paris
+EX01362,BR05,Marketing,2023-03-25,2356.13,Marketing - Glow Skin Paris
+EX01363,BR05,Transportation,2023-03-25,1236.65,Transportation - Glow Skin Paris
+EX01364,BR05,Maintenance,2023-03-25,1041.64,Maintenance - Glow Skin Paris
+EX01365,BR05,Other Operating Expenses,2023-03-25,771.75,Other Operating Expenses - Glow Skin Paris
+EX01366,BR05,Rent,2023-04-25,9147.94,Rent - Glow Skin Paris
+EX01367,BR05,Salaries,2023-04-25,20262.11,Salaries - Glow Skin Paris
+EX01368,BR05,Utilities,2023-04-25,1860.56,Utilities - Glow Skin Paris
+EX01369,BR05,Marketing,2023-04-25,2314.13,Marketing - Glow Skin Paris
+EX01370,BR05,Transportation,2023-04-25,1125.74,Transportation - Glow Skin Paris
+EX01371,BR05,Maintenance,2023-04-25,949.33,Maintenance - Glow Skin Paris
+EX01372,BR05,Other Operating Expenses,2023-04-25,765.77,Other Operating Expenses - Glow Skin Paris
+EX01373,BR05,Rent,2023-05-25,9402.91,Rent - Glow Skin Paris
+EX01374,BR05,Salaries,2023-05-25,19669.1,Salaries - Glow Skin Paris
+EX01375,BR05,Utilities,2023-05-25,1833.79,Utilities - Glow Skin Paris
+EX01376,BR05,Marketing,2023-05-25,2421.46,Marketing - Glow Skin Paris
+EX01377,BR05,Transportation,2023-05-25,1127.09,Transportation - Glow Skin Paris
+EX01378,BR05,Maintenance,2023-05-25,1012.28,Maintenance - Glow Skin Paris
+EX01379,BR05,Other Operating Expenses,2023-05-25,808.51,Other Operating Expenses - Glow Skin Paris
+EX01380,BR05,Rent,2023-06-25,8634.34,Rent - Glow Skin Paris
+EX01381,BR05,Salaries,2023-06-25,21166.54,Salaries - Glow Skin Paris
+EX01382,BR05,Utilities,2023-06-25,1900.64,Utilities - Glow Skin Paris
+EX01383,BR05,Marketing,2023-06-25,2437.32,Marketing - Glow Skin Paris
+EX01384,BR05,Transportation,2023-06-25,1153.33,Transportation - Glow Skin Paris
+EX01385,BR05,Maintenance,2023-06-25,1048.0,Maintenance - Glow Skin Paris
+EX01386,BR05,Other Operating Expenses,2023-06-25,799.65,Other Operating Expenses - Glow Skin Paris
+EX01387,BR05,Rent,2023-07-25,9764.47,Rent - Glow Skin Paris
+EX01388,BR05,Salaries,2023-07-25,18612.77,Salaries - Glow Skin Paris
+EX01389,BR05,Utilities,2023-07-25,1781.96,Utilities - Glow Skin Paris
+EX01390,BR05,Marketing,2023-07-25,2528.08,Marketing - Glow Skin Paris
+EX01391,BR05,Transportation,2023-07-25,1260.99,Transportation - Glow Skin Paris
+EX01392,BR05,Maintenance,2023-07-25,1004.77,Maintenance - Glow Skin Paris
+EX01393,BR05,Other Operating Expenses,2023-07-25,849.83,Other Operating Expenses - Glow Skin Paris
+EX01394,BR05,Rent,2023-08-25,9581.8,Rent - Glow Skin Paris
+EX01395,BR05,Salaries,2023-08-25,18942.39,Salaries - Glow Skin Paris
+EX01396,BR05,Utilities,2023-08-25,1684.81,Utilities - Glow Skin Paris
+EX01397,BR05,Marketing,2023-08-25,2681.83,Marketing - Glow Skin Paris
+EX01398,BR05,Transportation,2023-08-25,1212.35,Transportation - Glow Skin Paris
+EX01399,BR05,Maintenance,2023-08-25,991.3,Maintenance - Glow Skin Paris
+EX01400,BR05,Other Operating Expenses,2023-08-25,797.35,Other Operating Expenses - Glow Skin Paris
+EX01401,BR05,Rent,2023-09-25,9734.51,Rent - Glow Skin Paris
+EX01402,BR05,Salaries,2023-09-25,20240.5,Salaries - Glow Skin Paris
+EX01403,BR05,Utilities,2023-09-25,1880.91,Utilities - Glow Skin Paris
+EX01404,BR05,Marketing,2023-09-25,2669.02,Marketing - Glow Skin Paris
+EX01405,BR05,Transportation,2023-09-25,1179.98,Transportation - Glow Skin Paris
+EX01406,BR05,Maintenance,2023-09-25,996.99,Maintenance - Glow Skin Paris
+EX01407,BR05,Other Operating Expenses,2023-09-25,858.42,Other Operating Expenses - Glow Skin Paris
+EX01408,BR05,Rent,2023-10-25,8923.24,Rent - Glow Skin Paris
+EX01409,BR05,Salaries,2023-10-25,20414.88,Salaries - Glow Skin Paris
+EX01410,BR05,Utilities,2023-10-25,1731.0,Utilities - Glow Skin Paris
+EX01411,BR05,Marketing,2023-10-25,2403.89,Marketing - Glow Skin Paris
+EX01412,BR05,Transportation,2023-10-25,1195.33,Transportation - Glow Skin Paris
+EX01413,BR05,Maintenance,2023-10-25,965.14,Maintenance - Glow Skin Paris
+EX01414,BR05,Other Operating Expenses,2023-10-25,854.91,Other Operating Expenses - Glow Skin Paris
+EX01415,BR05,Rent,2023-11-25,9891.11,Rent - Glow Skin Paris
+EX01416,BR05,Salaries,2023-11-25,18525.07,Salaries - Glow Skin Paris
+EX01417,BR05,Utilities,2023-11-25,1684.29,Utilities - Glow Skin Paris
+EX01418,BR05,Marketing,2023-11-25,2610.43,Marketing - Glow Skin Paris
+EX01419,BR05,Transportation,2023-11-25,1148.1,Transportation - Glow Skin Paris
+EX01420,BR05,Maintenance,2023-11-25,976.13,Maintenance - Glow Skin Paris
+EX01421,BR05,Other Operating Expenses,2023-11-25,825.12,Other Operating Expenses - Glow Skin Paris
+EX01422,BR05,Rent,2023-12-25,9453.97,Rent - Glow Skin Paris
+EX01423,BR05,Salaries,2023-12-25,18586.61,Salaries - Glow Skin Paris
+EX01424,BR05,Utilities,2023-12-25,1866.0,Utilities - Glow Skin Paris
+EX01425,BR05,Marketing,2023-12-25,2574.12,Marketing - Glow Skin Paris
+EX01426,BR05,Transportation,2023-12-25,1204.75,Transportation - Glow Skin Paris
+EX01427,BR05,Maintenance,2023-12-25,1026.05,Maintenance - Glow Skin Paris
+EX01428,BR05,Other Operating Expenses,2023-12-25,798.96,Other Operating Expenses - Glow Skin Paris
+EX01429,BR05,Rent,2024-01-25,9622.1,Rent - Glow Skin Paris
+EX01430,BR05,Salaries,2024-01-25,21848.39,Salaries - Glow Skin Paris
+EX01431,BR05,Utilities,2024-01-25,1829.91,Utilities - Glow Skin Paris
+EX01432,BR05,Marketing,2024-01-25,2635.67,Marketing - Glow Skin Paris
+EX01433,BR05,Transportation,2024-01-25,1258.44,Transportation - Glow Skin Paris
+EX01434,BR05,Maintenance,2024-01-25,1060.45,Maintenance - Glow Skin Paris
+EX01435,BR05,Other Operating Expenses,2024-01-25,903.99,Other Operating Expenses - Glow Skin Paris
+EX01436,BR05,Rent,2024-02-25,9703.24,Rent - Glow Skin Paris
+EX01437,BR05,Salaries,2024-02-25,19371.5,Salaries - Glow Skin Paris
+EX01438,BR05,Utilities,2024-02-25,1935.94,Utilities - Glow Skin Paris
+EX01439,BR05,Marketing,2024-02-25,2542.3,Marketing - Glow Skin Paris
+EX01440,BR05,Transportation,2024-02-25,1273.69,Transportation - Glow Skin Paris
+EX01441,BR05,Maintenance,2024-02-25,1077.16,Maintenance - Glow Skin Paris
+EX01442,BR05,Other Operating Expenses,2024-02-25,836.73,Other Operating Expenses - Glow Skin Paris
+EX01443,BR05,Rent,2024-03-25,9442.77,Rent - Glow Skin Paris
+EX01444,BR05,Salaries,2024-03-25,21293.59,Salaries - Glow Skin Paris
+EX01445,BR05,Utilities,2024-03-25,1820.1,Utilities - Glow Skin Paris
+EX01446,BR05,Marketing,2024-03-25,2707.93,Marketing - Glow Skin Paris
+EX01447,BR05,Transportation,2024-03-25,1306.98,Transportation - Glow Skin Paris
+EX01448,BR05,Maintenance,2024-03-25,1027.06,Maintenance - Glow Skin Paris
+EX01449,BR05,Other Operating Expenses,2024-03-25,849.49,Other Operating Expenses - Glow Skin Paris
+EX01450,BR05,Rent,2024-04-25,10225.33,Rent - Glow Skin Paris
+EX01451,BR05,Salaries,2024-04-25,21504.71,Salaries - Glow Skin Paris
+EX01452,BR05,Utilities,2024-04-25,1898.16,Utilities - Glow Skin Paris
+EX01453,BR05,Marketing,2024-04-25,2703.86,Marketing - Glow Skin Paris
+EX01454,BR05,Transportation,2024-04-25,1273.03,Transportation - Glow Skin Paris
+EX01455,BR05,Maintenance,2024-04-25,944.01,Maintenance - Glow Skin Paris
+EX01456,BR05,Other Operating Expenses,2024-04-25,855.07,Other Operating Expenses - Glow Skin Paris
+EX01457,BR05,Rent,2024-05-25,8913.47,Rent - Glow Skin Paris
+EX01458,BR05,Salaries,2024-05-25,21911.88,Salaries - Glow Skin Paris
+EX01459,BR05,Utilities,2024-05-25,1751.02,Utilities - Glow Skin Paris
+EX01460,BR05,Marketing,2024-05-25,2759.29,Marketing - Glow Skin Paris
+EX01461,BR05,Transportation,2024-05-25,1297.65,Transportation - Glow Skin Paris
+EX01462,BR05,Maintenance,2024-05-25,1050.67,Maintenance - Glow Skin Paris
+EX01463,BR05,Other Operating Expenses,2024-05-25,890.77,Other Operating Expenses - Glow Skin Paris
+EX01464,BR05,Rent,2024-06-25,9241.95,Rent - Glow Skin Paris
+EX01465,BR05,Salaries,2024-06-25,21520.68,Salaries - Glow Skin Paris
+EX01466,BR05,Utilities,2024-06-25,1819.19,Utilities - Glow Skin Paris
+EX01467,BR05,Marketing,2024-06-25,2779.79,Marketing - Glow Skin Paris
+EX01468,BR05,Transportation,2024-06-25,1195.12,Transportation - Glow Skin Paris
+EX01469,BR05,Maintenance,2024-06-25,1007.75,Maintenance - Glow Skin Paris
+EX01470,BR05,Other Operating Expenses,2024-06-25,789.47,Other Operating Expenses - Glow Skin Paris
+EX01471,BR05,Rent,2024-07-25,9535.08,Rent - Glow Skin Paris
+EX01472,BR05,Salaries,2024-07-25,22049.95,Salaries - Glow Skin Paris
+EX01473,BR05,Utilities,2024-07-25,1796.71,Utilities - Glow Skin Paris
+EX01474,BR05,Marketing,2024-07-25,2710.06,Marketing - Glow Skin Paris
+EX01475,BR05,Transportation,2024-07-25,1187.84,Transportation - Glow Skin Paris
+EX01476,BR05,Maintenance,2024-07-25,1057.0,Maintenance - Glow Skin Paris
+EX01477,BR05,Other Operating Expenses,2024-07-25,852.59,Other Operating Expenses - Glow Skin Paris
+EX01478,BR05,Rent,2024-08-25,9339.86,Rent - Glow Skin Paris
+EX01479,BR05,Salaries,2024-08-25,20241.87,Salaries - Glow Skin Paris
+EX01480,BR05,Utilities,2024-08-25,1820.44,Utilities - Glow Skin Paris
+EX01481,BR05,Marketing,2024-08-25,2718.52,Marketing - Glow Skin Paris
+EX01482,BR05,Transportation,2024-08-25,1305.58,Transportation - Glow Skin Paris
+EX01483,BR05,Maintenance,2024-08-25,1070.01,Maintenance - Glow Skin Paris
+EX01484,BR05,Other Operating Expenses,2024-08-25,825.61,Other Operating Expenses - Glow Skin Paris
+EX01485,BR05,Rent,2024-09-25,9761.63,Rent - Glow Skin Paris
+EX01486,BR05,Salaries,2024-09-25,21279.94,Salaries - Glow Skin Paris
+EX01487,BR05,Utilities,2024-09-25,1956.02,Utilities - Glow Skin Paris
+EX01488,BR05,Marketing,2024-09-25,2490.71,Marketing - Glow Skin Paris
+EX01489,BR05,Transportation,2024-09-25,1302.61,Transportation - Glow Skin Paris
+EX01490,BR05,Maintenance,2024-09-25,955.48,Maintenance - Glow Skin Paris
+EX01491,BR05,Other Operating Expenses,2024-09-25,874.66,Other Operating Expenses - Glow Skin Paris
+EX01492,BR05,Rent,2024-10-25,9794.64,Rent - Glow Skin Paris
+EX01493,BR05,Salaries,2024-10-25,19970.81,Salaries - Glow Skin Paris
+EX01494,BR05,Utilities,2024-10-25,1861.77,Utilities - Glow Skin Paris
+EX01495,BR05,Marketing,2024-10-25,2474.68,Marketing - Glow Skin Paris
+EX01496,BR05,Transportation,2024-10-25,1219.96,Transportation - Glow Skin Paris
+EX01497,BR05,Maintenance,2024-10-25,980.25,Maintenance - Glow Skin Paris
+EX01498,BR05,Other Operating Expenses,2024-10-25,872.82,Other Operating Expenses - Glow Skin Paris
+EX01499,BR05,Rent,2024-11-25,9380.97,Rent - Glow Skin Paris
+EX01500,BR05,Salaries,2024-11-25,21482.44,Salaries - Glow Skin Paris
+EX01501,BR05,Utilities,2024-11-25,1972.57,Utilities - Glow Skin Paris
+EX01502,BR05,Marketing,2024-11-25,2695.0,Marketing - Glow Skin Paris
+EX01503,BR05,Transportation,2024-11-25,1326.82,Transportation - Glow Skin Paris
+EX01504,BR05,Maintenance,2024-11-25,989.06,Maintenance - Glow Skin Paris
+EX01505,BR05,Other Operating Expenses,2024-11-25,797.52,Other Operating Expenses - Glow Skin Paris
+EX01506,BR05,Rent,2024-12-25,9712.15,Rent - Glow Skin Paris
+EX01507,BR05,Salaries,2024-12-25,21798.06,Salaries - Glow Skin Paris
+EX01508,BR05,Utilities,2024-12-25,1918.21,Utilities - Glow Skin Paris
+EX01509,BR05,Marketing,2024-12-25,2619.72,Marketing - Glow Skin Paris
+EX01510,BR05,Transportation,2024-12-25,1289.28,Transportation - Glow Skin Paris
+EX01511,BR05,Maintenance,2024-12-25,1021.73,Maintenance - Glow Skin Paris
+EX01512,BR05,Other Operating Expenses,2024-12-25,833.72,Other Operating Expenses - Glow Skin Paris
+EX01513,BR05,Rent,2025-01-25,10254.91,Rent - Glow Skin Paris
+EX01514,BR05,Salaries,2025-01-25,20374.95,Salaries - Glow Skin Paris
+EX01515,BR05,Utilities,2025-01-25,1815.98,Utilities - Glow Skin Paris
+EX01516,BR05,Marketing,2025-01-25,2735.56,Marketing - Glow Skin Paris
+EX01517,BR05,Transportation,2025-01-25,1362.0,Transportation - Glow Skin Paris
+EX01518,BR05,Maintenance,2025-01-25,1039.99,Maintenance - Glow Skin Paris
+EX01519,BR05,Other Operating Expenses,2025-01-25,848.12,Other Operating Expenses - Glow Skin Paris
+EX01520,BR05,Rent,2025-02-25,10285.03,Rent - Glow Skin Paris
+EX01521,BR05,Salaries,2025-02-25,21439.15,Salaries - Glow Skin Paris
+EX01522,BR05,Utilities,2025-02-25,1904.38,Utilities - Glow Skin Paris
+EX01523,BR05,Marketing,2025-02-25,2865.65,Marketing - Glow Skin Paris
+EX01524,BR05,Transportation,2025-02-25,1213.17,Transportation - Glow Skin Paris
+EX01525,BR05,Maintenance,2025-02-25,1126.82,Maintenance - Glow Skin Paris
+EX01526,BR05,Other Operating Expenses,2025-02-25,920.45,Other Operating Expenses - Glow Skin Paris
+EX01527,BR05,Rent,2025-03-25,10540.17,Rent - Glow Skin Paris
+EX01528,BR05,Salaries,2025-03-25,20678.38,Salaries - Glow Skin Paris
+EX01529,BR05,Utilities,2025-03-25,1954.42,Utilities - Glow Skin Paris
+EX01530,BR05,Marketing,2025-03-25,2528.01,Marketing - Glow Skin Paris
+EX01531,BR05,Transportation,2025-03-25,1385.58,Transportation - Glow Skin Paris
+EX01532,BR05,Maintenance,2025-03-25,1045.96,Maintenance - Glow Skin Paris
+EX01533,BR05,Other Operating Expenses,2025-03-25,818.91,Other Operating Expenses - Glow Skin Paris
+EX01534,BR05,Rent,2025-04-25,10035.34,Rent - Glow Skin Paris
+EX01535,BR05,Salaries,2025-04-25,21868.06,Salaries - Glow Skin Paris
+EX01536,BR05,Utilities,2025-04-25,1868.88,Utilities - Glow Skin Paris
+EX01537,BR05,Marketing,2025-04-25,2693.92,Marketing - Glow Skin Paris
+EX01538,BR05,Transportation,2025-04-25,1353.59,Transportation - Glow Skin Paris
+EX01539,BR05,Maintenance,2025-04-25,1131.11,Maintenance - Glow Skin Paris
+EX01540,BR05,Other Operating Expenses,2025-04-25,845.76,Other Operating Expenses - Glow Skin Paris
+EX01541,BR05,Rent,2025-05-25,9556.24,Rent - Glow Skin Paris
+EX01542,BR05,Salaries,2025-05-25,21805.56,Salaries - Glow Skin Paris
+EX01543,BR05,Utilities,2025-05-25,1852.19,Utilities - Glow Skin Paris
+EX01544,BR05,Marketing,2025-05-25,2499.93,Marketing - Glow Skin Paris
+EX01545,BR05,Transportation,2025-05-25,1240.12,Transportation - Glow Skin Paris
+EX01546,BR05,Maintenance,2025-05-25,979.55,Maintenance - Glow Skin Paris
+EX01547,BR05,Other Operating Expenses,2025-05-25,893.9,Other Operating Expenses - Glow Skin Paris
+EX01548,BR05,Rent,2025-06-25,10466.53,Rent - Glow Skin Paris
+EX01549,BR05,Salaries,2025-06-25,21062.45,Salaries - Glow Skin Paris
+EX01550,BR05,Utilities,2025-06-25,1948.97,Utilities - Glow Skin Paris
+EX01551,BR05,Marketing,2025-06-25,2723.53,Marketing - Glow Skin Paris
+EX01552,BR05,Transportation,2025-06-25,1272.58,Transportation - Glow Skin Paris
+EX01553,BR05,Maintenance,2025-06-25,1109.79,Maintenance - Glow Skin Paris
+EX01554,BR05,Other Operating Expenses,2025-06-25,889.79,Other Operating Expenses - Glow Skin Paris
+EX01555,BR05,Rent,2025-07-25,10153.22,Rent - Glow Skin Paris
+EX01556,BR05,Salaries,2025-07-25,22572.04,Salaries - Glow Skin Paris
+EX01557,BR05,Utilities,2025-07-25,2072.5,Utilities - Glow Skin Paris
+EX01558,BR05,Marketing,2025-07-25,2795.44,Marketing - Glow Skin Paris
+EX01559,BR05,Transportation,2025-07-25,1329.24,Transportation - Glow Skin Paris
+EX01560,BR05,Maintenance,2025-07-25,1130.89,Maintenance - Glow Skin Paris
+EX01561,BR05,Other Operating Expenses,2025-07-25,918.99,Other Operating Expenses - Glow Skin Paris
+EX01562,BR05,Rent,2025-08-25,9612.34,Rent - Glow Skin Paris
+EX01563,BR05,Salaries,2025-08-25,20921.39,Salaries - Glow Skin Paris
+EX01564,BR05,Utilities,2025-08-25,2049.67,Utilities - Glow Skin Paris
+EX01565,BR05,Marketing,2025-08-25,2871.95,Marketing - Glow Skin Paris
+EX01566,BR05,Transportation,2025-08-25,1254.84,Transportation - Glow Skin Paris
+EX01567,BR05,Maintenance,2025-08-25,1032.5,Maintenance - Glow Skin Paris
+EX01568,BR05,Other Operating Expenses,2025-08-25,939.28,Other Operating Expenses - Glow Skin Paris
+EX01569,BR05,Rent,2025-09-25,9420.4,Rent - Glow Skin Paris
+EX01570,BR05,Salaries,2025-09-25,22480.78,Salaries - Glow Skin Paris
+EX01571,BR05,Utilities,2025-09-25,2074.56,Utilities - Glow Skin Paris
+EX01572,BR05,Marketing,2025-09-25,2594.28,Marketing - Glow Skin Paris
+EX01573,BR05,Transportation,2025-09-25,1296.82,Transportation - Glow Skin Paris
+EX01574,BR05,Maintenance,2025-09-25,996.55,Maintenance - Glow Skin Paris
+EX01575,BR05,Other Operating Expenses,2025-09-25,942.29,Other Operating Expenses - Glow Skin Paris
+EX01576,BR05,Rent,2025-10-25,10386.65,Rent - Glow Skin Paris
+EX01577,BR05,Salaries,2025-10-25,21358.36,Salaries - Glow Skin Paris
+EX01578,BR05,Utilities,2025-10-25,1927.18,Utilities - Glow Skin Paris
+EX01579,BR05,Marketing,2025-10-25,2621.08,Marketing - Glow Skin Paris
+EX01580,BR05,Transportation,2025-10-25,1348.59,Transportation - Glow Skin Paris
+EX01581,BR05,Maintenance,2025-10-25,1071.4,Maintenance - Glow Skin Paris
+EX01582,BR05,Other Operating Expenses,2025-10-25,908.06,Other Operating Expenses - Glow Skin Paris
+EX01583,BR05,Rent,2025-11-25,10287.53,Rent - Glow Skin Paris
+EX01584,BR05,Salaries,2025-11-25,21796.23,Salaries - Glow Skin Paris
+EX01585,BR05,Utilities,2025-11-25,1949.79,Utilities - Glow Skin Paris
+EX01586,BR05,Marketing,2025-11-25,2891.33,Marketing - Glow Skin Paris
+EX01587,BR05,Transportation,2025-11-25,1282.77,Transportation - Glow Skin Paris
+EX01588,BR05,Maintenance,2025-11-25,1066.7,Maintenance - Glow Skin Paris
+EX01589,BR05,Other Operating Expenses,2025-11-25,820.55,Other Operating Expenses - Glow Skin Paris
+EX01590,BR05,Rent,2025-12-25,10140.66,Rent - Glow Skin Paris
+EX01591,BR05,Salaries,2025-12-25,21325.49,Salaries - Glow Skin Paris
+EX01592,BR05,Utilities,2025-12-25,1915.76,Utilities - Glow Skin Paris
+EX01593,BR05,Marketing,2025-12-25,2878.49,Marketing - Glow Skin Paris
+EX01594,BR05,Transportation,2025-12-25,1226.2,Transportation - Glow Skin Paris
+EX01595,BR05,Maintenance,2025-12-25,1064.45,Maintenance - Glow Skin Paris
+EX01596,BR05,Other Operating Expenses,2025-12-25,886.92,Other Operating Expenses - Glow Skin Paris
+EX01597,BR05,Rent,2026-01-25,9650.64,Rent - Glow Skin Paris
+EX01598,BR05,Salaries,2026-01-25,21621.55,Salaries - Glow Skin Paris
+EX01599,BR05,Utilities,2026-01-25,2115.86,Utilities - Glow Skin Paris
+EX01600,BR05,Marketing,2026-01-25,2649.05,Marketing - Glow Skin Paris
+EX01601,BR05,Transportation,2026-01-25,1373.54,Transportation - Glow Skin Paris
+EX01602,BR05,Maintenance,2026-01-25,1023.12,Maintenance - Glow Skin Paris
+EX01603,BR05,Other Operating Expenses,2026-01-25,941.52,Other Operating Expenses - Glow Skin Paris
+EX01604,BR05,Rent,2026-02-25,10440.58,Rent - Glow Skin Paris
+EX01605,BR05,Salaries,2026-02-25,23602.04,Salaries - Glow Skin Paris
+EX01606,BR05,Utilities,2026-02-25,2074.01,Utilities - Glow Skin Paris
+EX01607,BR05,Marketing,2026-02-25,2885.13,Marketing - Glow Skin Paris
+EX01608,BR05,Transportation,2026-02-25,1335.38,Transportation - Glow Skin Paris
+EX01609,BR05,Maintenance,2026-02-25,1127.43,Maintenance - Glow Skin Paris
+EX01610,BR05,Other Operating Expenses,2026-02-25,971.99,Other Operating Expenses - Glow Skin Paris
+EX01611,BR05,Rent,2026-03-25,11082.86,Rent - Glow Skin Paris
+EX01612,BR05,Salaries,2026-03-25,21184.34,Salaries - Glow Skin Paris
+EX01613,BR05,Utilities,2026-03-25,1991.48,Utilities - Glow Skin Paris
+EX01614,BR05,Marketing,2026-03-25,2812.01,Marketing - Glow Skin Paris
+EX01615,BR05,Transportation,2026-03-25,1372.07,Transportation - Glow Skin Paris
+EX01616,BR05,Maintenance,2026-03-25,1066.41,Maintenance - Glow Skin Paris
+EX01617,BR05,Other Operating Expenses,2026-03-25,921.24,Other Operating Expenses - Glow Skin Paris
+EX01618,BR05,Rent,2026-04-25,10912.84,Rent - Glow Skin Paris
+EX01619,BR05,Salaries,2026-04-25,23598.46,Salaries - Glow Skin Paris
+EX01620,BR05,Utilities,2026-04-25,1899.31,Utilities - Glow Skin Paris
+EX01621,BR05,Marketing,2026-04-25,2812.52,Marketing - Glow Skin Paris
+EX01622,BR05,Transportation,2026-04-25,1373.4,Transportation - Glow Skin Paris
+EX01623,BR05,Maintenance,2026-04-25,1063.79,Maintenance - Glow Skin Paris
+EX01624,BR05,Other Operating Expenses,2026-04-25,844.62,Other Operating Expenses - Glow Skin Paris
+EX01625,BR05,Rent,2026-05-25,10502.03,Rent - Glow Skin Paris
+EX01626,BR05,Salaries,2026-05-25,22825.24,Salaries - Glow Skin Paris
+EX01627,BR05,Utilities,2026-05-25,1963.41,Utilities - Glow Skin Paris
+EX01628,BR05,Marketing,2026-05-25,2637.28,Marketing - Glow Skin Paris
+EX01629,BR05,Transportation,2026-05-25,1432.48,Transportation - Glow Skin Paris
+EX01630,BR05,Maintenance,2026-05-25,1112.67,Maintenance - Glow Skin Paris
+EX01631,BR05,Other Operating Expenses,2026-05-25,915.79,Other Operating Expenses - Glow Skin Paris
+EX01632,BR05,Rent,2026-06-25,10688.31,Rent - Glow Skin Paris
+EX01633,BR05,Salaries,2026-06-25,22892.74,Salaries - Glow Skin Paris
+EX01634,BR05,Utilities,2026-06-25,1930.62,Utilities - Glow Skin Paris
+EX01635,BR05,Marketing,2026-06-25,2838.36,Marketing - Glow Skin Paris
+EX01636,BR05,Transportation,2026-06-25,1388.87,Transportation - Glow Skin Paris
+EX01637,BR05,Maintenance,2026-06-25,1041.72,Maintenance - Glow Skin Paris
+EX01638,BR05,Other Operating Expenses,2026-06-25,868.36,Other Operating Expenses - Glow Skin Paris
+EX01639,BR05,Rent,2026-07-25,10563.43,Rent - Glow Skin Paris
+EX01640,BR05,Salaries,2026-07-25,22108.2,Salaries - Glow Skin Paris
+EX01641,BR05,Utilities,2026-07-25,1891.91,Utilities - Glow Skin Paris
+EX01642,BR05,Marketing,2026-07-25,2624.52,Marketing - Glow Skin Paris
+EX01643,BR05,Transportation,2026-07-25,1426.26,Transportation - Glow Skin Paris
+EX01644,BR05,Maintenance,2026-07-25,1106.17,Maintenance - Glow Skin Paris
+EX01645,BR05,Other Operating Expenses,2026-07-25,972.84,Other Operating Expenses - Glow Skin Paris
+EX01646,BR05,Rent,2026-08-25,10159.43,Rent - Glow Skin Paris
+EX01647,BR05,Salaries,2026-08-25,21819.58,Salaries - Glow Skin Paris
+EX01648,BR05,Utilities,2026-08-25,2064.62,Utilities - Glow Skin Paris
+EX01649,BR05,Marketing,2026-08-25,2645.14,Marketing - Glow Skin Paris
+EX01650,BR05,Transportation,2026-08-25,1305.94,Transportation - Glow Skin Paris
+EX01651,BR05,Maintenance,2026-08-25,1028.09,Maintenance - Glow Skin Paris
+EX01652,BR05,Other Operating Expenses,2026-08-25,892.03,Other Operating Expenses - Glow Skin Paris
+EX01653,BR05,Rent,2026-09-25,10652.66,Rent - Glow Skin Paris
+EX01654,BR05,Salaries,2026-09-25,23376.54,Salaries - Glow Skin Paris
+EX01655,BR05,Utilities,2026-09-25,2005.72,Utilities - Glow Skin Paris
+EX01656,BR05,Marketing,2026-09-25,2664.36,Marketing - Glow Skin Paris
+EX01657,BR05,Transportation,2026-09-25,1317.54,Transportation - Glow Skin Paris
+EX01658,BR05,Maintenance,2026-09-25,1049.44,Maintenance - Glow Skin Paris
+EX01659,BR05,Other Operating Expenses,2026-09-25,977.82,Other Operating Expenses - Glow Skin Paris
+EX01660,BR05,Rent,2026-10-25,10538.14,Rent - Glow Skin Paris
+EX01661,BR05,Salaries,2026-10-25,21595.52,Salaries - Glow Skin Paris
+EX01662,BR05,Utilities,2026-10-25,2081.21,Utilities - Glow Skin Paris
+EX01663,BR05,Marketing,2026-10-25,2805.95,Marketing - Glow Skin Paris
+EX01664,BR05,Transportation,2026-10-25,1241.49,Transportation - Glow Skin Paris
+EX01665,BR05,Maintenance,2026-10-25,1111.42,Maintenance - Glow Skin Paris
+EX01666,BR05,Other Operating Expenses,2026-10-25,977.33,Other Operating Expenses - Glow Skin Paris
+EX01667,BR05,Rent,2026-11-25,9653.11,Rent - Glow Skin Paris
+EX01668,BR05,Salaries,2026-11-25,21705.9,Salaries - Glow Skin Paris
+EX01669,BR05,Utilities,2026-11-25,1906.58,Utilities - Glow Skin Paris
+EX01670,BR05,Marketing,2026-11-25,2989.46,Marketing - Glow Skin Paris
+EX01671,BR05,Transportation,2026-11-25,1343.02,Transportation - Glow Skin Paris
+EX01672,BR05,Maintenance,2026-11-25,1013.2,Maintenance - Glow Skin Paris
+EX01673,BR05,Other Operating Expenses,2026-11-25,896.05,Other Operating Expenses - Glow Skin Paris
+EX01674,BR05,Rent,2026-12-25,9604.54,Rent - Glow Skin Paris
+EX01675,BR05,Salaries,2026-12-25,23462.67,Salaries - Glow Skin Paris
+EX01676,BR05,Utilities,2026-12-25,2024.79,Utilities - Glow Skin Paris
+EX01677,BR05,Marketing,2026-12-25,2945.96,Marketing - Glow Skin Paris
+EX01678,BR05,Transportation,2026-12-25,1428.17,Transportation - Glow Skin Paris
+EX01679,BR05,Maintenance,2026-12-25,1043.21,Maintenance - Glow Skin Paris
+EX01680,BR05,Other Operating Expenses,2026-12-25,928.18,Other Operating Expenses - Glow Skin Paris
+EX01681,BR06,Rent,2023-01-25,9764.13,Rent - Glow Skin Toronto
+EX01682,BR06,Salaries,2023-01-25,21026.59,Salaries - Glow Skin Toronto
+EX01683,BR06,Utilities,2023-01-25,1943.94,Utilities - Glow Skin Toronto
+EX01684,BR06,Marketing,2023-01-25,2927.85,Marketing - Glow Skin Toronto
+EX01685,BR06,Transportation,2023-01-25,1408.3,Transportation - Glow Skin Toronto
+EX01686,BR06,Maintenance,2023-01-25,1101.55,Maintenance - Glow Skin Toronto
+EX01687,BR06,Other Operating Expenses,2023-01-25,914.49,Other Operating Expenses - Glow Skin Toronto
+EX01688,BR06,Rent,2023-02-25,10849.9,Rent - Glow Skin Toronto
+EX01689,BR06,Salaries,2023-02-25,22625.26,Salaries - Glow Skin Toronto
+EX01690,BR06,Utilities,2023-02-25,2102.66,Utilities - Glow Skin Toronto
+EX01691,BR06,Marketing,2023-02-25,2640.28,Marketing - Glow Skin Toronto
+EX01692,BR06,Transportation,2023-02-25,1257.07,Transportation - Glow Skin Toronto
+EX01693,BR06,Maintenance,2023-02-25,1137.08,Maintenance - Glow Skin Toronto
+EX01694,BR06,Other Operating Expenses,2023-02-25,841.1,Other Operating Expenses - Glow Skin Toronto
+EX01695,BR06,Rent,2023-03-25,9545.32,Rent - Glow Skin Toronto
+EX01696,BR06,Salaries,2023-03-25,22072.34,Salaries - Glow Skin Toronto
+EX01697,BR06,Utilities,2023-03-25,2125.94,Utilities - Glow Skin Toronto
+EX01698,BR06,Marketing,2023-03-25,2956.25,Marketing - Glow Skin Toronto
+EX01699,BR06,Transportation,2023-03-25,1387.43,Transportation - Glow Skin Toronto
+EX01700,BR06,Maintenance,2023-03-25,1054.89,Maintenance - Glow Skin Toronto
+EX01701,BR06,Other Operating Expenses,2023-03-25,876.34,Other Operating Expenses - Glow Skin Toronto
+EX01702,BR06,Rent,2023-04-25,10020.05,Rent - Glow Skin Toronto
+EX01703,BR06,Salaries,2023-04-25,20902.25,Salaries - Glow Skin Toronto
+EX01704,BR06,Utilities,2023-04-25,1995.39,Utilities - Glow Skin Toronto
+EX01705,BR06,Marketing,2023-04-25,2939.5,Marketing - Glow Skin Toronto
+EX01706,BR06,Transportation,2023-04-25,1326.13,Transportation - Glow Skin Toronto
+EX01707,BR06,Maintenance,2023-04-25,1102.17,Maintenance - Glow Skin Toronto
+EX01708,BR06,Other Operating Expenses,2023-04-25,971.64,Other Operating Expenses - Glow Skin Toronto
+EX01709,BR06,Rent,2023-05-25,10893.6,Rent - Glow Skin Toronto
+EX01710,BR06,Salaries,2023-05-25,23383.49,Salaries - Glow Skin Toronto
+EX01711,BR06,Utilities,2023-05-25,2117.2,Utilities - Glow Skin Toronto
+EX01712,BR06,Marketing,2023-05-25,2793.66,Marketing - Glow Skin Toronto
+EX01713,BR06,Transportation,2023-05-25,1304.59,Transportation - Glow Skin Toronto
+EX01714,BR06,Maintenance,2023-05-25,1076.97,Maintenance - Glow Skin Toronto
+EX01715,BR06,Other Operating Expenses,2023-05-25,852.71,Other Operating Expenses - Glow Skin Toronto
+EX01716,BR06,Rent,2023-06-25,10334.33,Rent - Glow Skin Toronto
+EX01717,BR06,Salaries,2023-06-25,21419.61,Salaries - Glow Skin Toronto
+EX01718,BR06,Utilities,2023-06-25,1950.01,Utilities - Glow Skin Toronto
+EX01719,BR06,Marketing,2023-06-25,2665.93,Marketing - Glow Skin Toronto
+EX01720,BR06,Transportation,2023-06-25,1389.48,Transportation - Glow Skin Toronto
+EX01721,BR06,Maintenance,2023-06-25,1034.91,Maintenance - Glow Skin Toronto
+EX01722,BR06,Other Operating Expenses,2023-06-25,891.58,Other Operating Expenses - Glow Skin Toronto
+EX01723,BR06,Rent,2023-07-25,10034.23,Rent - Glow Skin Toronto
+EX01724,BR06,Salaries,2023-07-25,23314.02,Salaries - Glow Skin Toronto
+EX01725,BR06,Utilities,2023-07-25,2114.97,Utilities - Glow Skin Toronto
+EX01726,BR06,Marketing,2023-07-25,2902.52,Marketing - Glow Skin Toronto
+EX01727,BR06,Transportation,2023-07-25,1407.71,Transportation - Glow Skin Toronto
+EX01728,BR06,Maintenance,2023-07-25,1119.04,Maintenance - Glow Skin Toronto
+EX01729,BR06,Other Operating Expenses,2023-07-25,950.27,Other Operating Expenses - Glow Skin Toronto
+EX01730,BR06,Rent,2023-08-25,9637.13,Rent - Glow Skin Toronto
+EX01731,BR06,Salaries,2023-08-25,22014.21,Salaries - Glow Skin Toronto
+EX01732,BR06,Utilities,2023-08-25,2038.46,Utilities - Glow Skin Toronto
+EX01733,BR06,Marketing,2023-08-25,2699.51,Marketing - Glow Skin Toronto
+EX01734,BR06,Transportation,2023-08-25,1332.01,Transportation - Glow Skin Toronto
+EX01735,BR06,Maintenance,2023-08-25,1097.56,Maintenance - Glow Skin Toronto
+EX01736,BR06,Other Operating Expenses,2023-08-25,908.81,Other Operating Expenses - Glow Skin Toronto
+EX01737,BR06,Rent,2023-09-25,10089.1,Rent - Glow Skin Toronto
+EX01738,BR06,Salaries,2023-09-25,22101.14,Salaries - Glow Skin Toronto
+EX01739,BR06,Utilities,2023-09-25,1901.08,Utilities - Glow Skin Toronto
+EX01740,BR06,Marketing,2023-09-25,2699.41,Marketing - Glow Skin Toronto
+EX01741,BR06,Transportation,2023-09-25,1316.29,Transportation - Glow Skin Toronto
+EX01742,BR06,Maintenance,2023-09-25,1036.48,Maintenance - Glow Skin Toronto
+EX01743,BR06,Other Operating Expenses,2023-09-25,964.47,Other Operating Expenses - Glow Skin Toronto
+EX01744,BR06,Rent,2023-10-25,10138.27,Rent - Glow Skin Toronto
+EX01745,BR06,Salaries,2023-10-25,21736.71,Salaries - Glow Skin Toronto
+EX01746,BR06,Utilities,2023-10-25,1865.87,Utilities - Glow Skin Toronto
+EX01747,BR06,Marketing,2023-10-25,2576.67,Marketing - Glow Skin Toronto
+EX01748,BR06,Transportation,2023-10-25,1248.26,Transportation - Glow Skin Toronto
+EX01749,BR06,Maintenance,2023-10-25,1095.32,Maintenance - Glow Skin Toronto
+EX01750,BR06,Other Operating Expenses,2023-10-25,919.3,Other Operating Expenses - Glow Skin Toronto
+EX01751,BR06,Rent,2023-11-25,9954.02,Rent - Glow Skin Toronto
+EX01752,BR06,Salaries,2023-11-25,23561.93,Salaries - Glow Skin Toronto
+EX01753,BR06,Utilities,2023-11-25,2070.31,Utilities - Glow Skin Toronto
+EX01754,BR06,Marketing,2023-11-25,2885.93,Marketing - Glow Skin Toronto
+EX01755,BR06,Transportation,2023-11-25,1365.98,Transportation - Glow Skin Toronto
+EX01756,BR06,Maintenance,2023-11-25,1089.86,Maintenance - Glow Skin Toronto
+EX01757,BR06,Other Operating Expenses,2023-11-25,842.62,Other Operating Expenses - Glow Skin Toronto
+EX01758,BR06,Rent,2023-12-25,10934.57,Rent - Glow Skin Toronto
+EX01759,BR06,Salaries,2023-12-25,21317.32,Salaries - Glow Skin Toronto
+EX01760,BR06,Utilities,2023-12-25,2015.88,Utilities - Glow Skin Toronto
+EX01761,BR06,Marketing,2023-12-25,2939.51,Marketing - Glow Skin Toronto
+EX01762,BR06,Transportation,2023-12-25,1335.07,Transportation - Glow Skin Toronto
+EX01763,BR06,Maintenance,2023-12-25,1108.23,Maintenance - Glow Skin Toronto
+EX01764,BR06,Other Operating Expenses,2023-12-25,936.8,Other Operating Expenses - Glow Skin Toronto
+EX01765,BR06,Rent,2024-01-25,10715.61,Rent - Glow Skin Toronto
+EX01766,BR06,Salaries,2024-01-25,21284.49,Salaries - Glow Skin Toronto
+EX01767,BR06,Utilities,2024-01-25,2008.63,Utilities - Glow Skin Toronto
+EX01768,BR06,Marketing,2024-01-25,2750.52,Marketing - Glow Skin Toronto
+EX01769,BR06,Transportation,2024-01-25,1475.25,Transportation - Glow Skin Toronto
+EX01770,BR06,Maintenance,2024-01-25,1053.41,Maintenance - Glow Skin Toronto
+EX01771,BR06,Other Operating Expenses,2024-01-25,986.37,Other Operating Expenses - Glow Skin Toronto
+EX01772,BR06,Rent,2024-02-25,11255.68,Rent - Glow Skin Toronto
+EX01773,BR06,Salaries,2024-02-25,23639.88,Salaries - Glow Skin Toronto
+EX01774,BR06,Utilities,2024-02-25,2076.9,Utilities - Glow Skin Toronto
+EX01775,BR06,Marketing,2024-02-25,2746.24,Marketing - Glow Skin Toronto
+EX01776,BR06,Transportation,2024-02-25,1353.06,Transportation - Glow Skin Toronto
+EX01777,BR06,Maintenance,2024-02-25,1162.37,Maintenance - Glow Skin Toronto
+EX01778,BR06,Other Operating Expenses,2024-02-25,998.34,Other Operating Expenses - Glow Skin Toronto
+EX01779,BR06,Rent,2024-03-25,10022.41,Rent - Glow Skin Toronto
+EX01780,BR06,Salaries,2024-03-25,24360.21,Salaries - Glow Skin Toronto
+EX01781,BR06,Utilities,2024-03-25,2190.69,Utilities - Glow Skin Toronto
+EX01782,BR06,Marketing,2024-03-25,2976.21,Marketing - Glow Skin Toronto
+EX01783,BR06,Transportation,2024-03-25,1291.73,Transportation - Glow Skin Toronto
+EX01784,BR06,Maintenance,2024-03-25,1078.88,Maintenance - Glow Skin Toronto
+EX01785,BR06,Other Operating Expenses,2024-03-25,899.51,Other Operating Expenses - Glow Skin Toronto
+EX01786,BR06,Rent,2024-04-25,10884.48,Rent - Glow Skin Toronto
+EX01787,BR06,Salaries,2024-04-25,21176.77,Salaries - Glow Skin Toronto
+EX01788,BR06,Utilities,2024-04-25,2199.87,Utilities - Glow Skin Toronto
+EX01789,BR06,Marketing,2024-04-25,2758.18,Marketing - Glow Skin Toronto
+EX01790,BR06,Transportation,2024-04-25,1418.66,Transportation - Glow Skin Toronto
+EX01791,BR06,Maintenance,2024-04-25,1200.3,Maintenance - Glow Skin Toronto
+EX01792,BR06,Other Operating Expenses,2024-04-25,871.15,Other Operating Expenses - Glow Skin Toronto
+EX01793,BR06,Rent,2024-05-25,10247.94,Rent - Glow Skin Toronto
+EX01794,BR06,Salaries,2024-05-25,23895.74,Salaries - Glow Skin Toronto
+EX01795,BR06,Utilities,2024-05-25,2171.83,Utilities - Glow Skin Toronto
+EX01796,BR06,Marketing,2024-05-25,3093.32,Marketing - Glow Skin Toronto
+EX01797,BR06,Transportation,2024-05-25,1479.96,Transportation - Glow Skin Toronto
+EX01798,BR06,Maintenance,2024-05-25,1183.84,Maintenance - Glow Skin Toronto
+EX01799,BR06,Other Operating Expenses,2024-05-25,922.68,Other Operating Expenses - Glow Skin Toronto
+EX01800,BR06,Rent,2024-06-25,11198.53,Rent - Glow Skin Toronto
+EX01801,BR06,Salaries,2024-06-25,21276.14,Salaries - Glow Skin Toronto
+EX01802,BR06,Utilities,2024-06-25,1958.81,Utilities - Glow Skin Toronto
+EX01803,BR06,Marketing,2024-06-25,2775.46,Marketing - Glow Skin Toronto
+EX01804,BR06,Transportation,2024-06-25,1414.37,Transportation - Glow Skin Toronto
+EX01805,BR06,Maintenance,2024-06-25,1193.17,Maintenance - Glow Skin Toronto
+EX01806,BR06,Other Operating Expenses,2024-06-25,929.85,Other Operating Expenses - Glow Skin Toronto
+EX01807,BR06,Rent,2024-07-25,10773.28,Rent - Glow Skin Toronto
+EX01808,BR06,Salaries,2024-07-25,24066.46,Salaries - Glow Skin Toronto
+EX01809,BR06,Utilities,2024-07-25,2108.47,Utilities - Glow Skin Toronto
+EX01810,BR06,Marketing,2024-07-25,2757.68,Marketing - Glow Skin Toronto
+EX01811,BR06,Transportation,2024-07-25,1457.64,Transportation - Glow Skin Toronto
+EX01812,BR06,Maintenance,2024-07-25,1168.68,Maintenance - Glow Skin Toronto
+EX01813,BR06,Other Operating Expenses,2024-07-25,908.76,Other Operating Expenses - Glow Skin Toronto
+EX01814,BR06,Rent,2024-08-25,10963.82,Rent - Glow Skin Toronto
+EX01815,BR06,Salaries,2024-08-25,22540.59,Salaries - Glow Skin Toronto
+EX01816,BR06,Utilities,2024-08-25,2042.82,Utilities - Glow Skin Toronto
+EX01817,BR06,Marketing,2024-08-25,2789.21,Marketing - Glow Skin Toronto
+EX01818,BR06,Transportation,2024-08-25,1462.25,Transportation - Glow Skin Toronto
+EX01819,BR06,Maintenance,2024-08-25,1182.18,Maintenance - Glow Skin Toronto
+EX01820,BR06,Other Operating Expenses,2024-08-25,939.03,Other Operating Expenses - Glow Skin Toronto
+EX01821,BR06,Rent,2024-09-25,10820.37,Rent - Glow Skin Toronto
+EX01822,BR06,Salaries,2024-09-25,23258.28,Salaries - Glow Skin Toronto
+EX01823,BR06,Utilities,2024-09-25,2037.21,Utilities - Glow Skin Toronto
+EX01824,BR06,Marketing,2024-09-25,2969.14,Marketing - Glow Skin Toronto
+EX01825,BR06,Transportation,2024-09-25,1369.19,Transportation - Glow Skin Toronto
+EX01826,BR06,Maintenance,2024-09-25,1156.27,Maintenance - Glow Skin Toronto
+EX01827,BR06,Other Operating Expenses,2024-09-25,901.79,Other Operating Expenses - Glow Skin Toronto
+EX01828,BR06,Rent,2024-10-25,10879.98,Rent - Glow Skin Toronto
+EX01829,BR06,Salaries,2024-10-25,21516.41,Salaries - Glow Skin Toronto
+EX01830,BR06,Utilities,2024-10-25,2193.73,Utilities - Glow Skin Toronto
+EX01831,BR06,Marketing,2024-10-25,2879.82,Marketing - Glow Skin Toronto
+EX01832,BR06,Transportation,2024-10-25,1314.46,Transportation - Glow Skin Toronto
+EX01833,BR06,Maintenance,2024-10-25,1099.73,Maintenance - Glow Skin Toronto
+EX01834,BR06,Other Operating Expenses,2024-10-25,1002.95,Other Operating Expenses - Glow Skin Toronto
+EX01835,BR06,Rent,2024-11-25,10273.58,Rent - Glow Skin Toronto
+EX01836,BR06,Salaries,2024-11-25,23443.52,Salaries - Glow Skin Toronto
+EX01837,BR06,Utilities,2024-11-25,2202.51,Utilities - Glow Skin Toronto
+EX01838,BR06,Marketing,2024-11-25,2840.92,Marketing - Glow Skin Toronto
+EX01839,BR06,Transportation,2024-11-25,1387.13,Transportation - Glow Skin Toronto
+EX01840,BR06,Maintenance,2024-11-25,1092.54,Maintenance - Glow Skin Toronto
+EX01841,BR06,Other Operating Expenses,2024-11-25,950.52,Other Operating Expenses - Glow Skin Toronto
+EX01842,BR06,Rent,2024-12-25,10038.07,Rent - Glow Skin Toronto
+EX01843,BR06,Salaries,2024-12-25,21530.45,Salaries - Glow Skin Toronto
+EX01844,BR06,Utilities,2024-12-25,2169.23,Utilities - Glow Skin Toronto
+EX01845,BR06,Marketing,2024-12-25,3050.1,Marketing - Glow Skin Toronto
+EX01846,BR06,Transportation,2024-12-25,1472.37,Transportation - Glow Skin Toronto
+EX01847,BR06,Maintenance,2024-12-25,1138.04,Maintenance - Glow Skin Toronto
+EX01848,BR06,Other Operating Expenses,2024-12-25,940.39,Other Operating Expenses - Glow Skin Toronto
+EX01849,BR06,Rent,2025-01-25,10454.92,Rent - Glow Skin Toronto
+EX01850,BR06,Salaries,2025-01-25,25458.46,Salaries - Glow Skin Toronto
+EX01851,BR06,Utilities,2025-01-25,2139.13,Utilities - Glow Skin Toronto
+EX01852,BR06,Marketing,2025-01-25,2821.03,Marketing - Glow Skin Toronto
+EX01853,BR06,Transportation,2025-01-25,1374.7,Transportation - Glow Skin Toronto
+EX01854,BR06,Maintenance,2025-01-25,1230.51,Maintenance - Glow Skin Toronto
+EX01855,BR06,Other Operating Expenses,2025-01-25,930.86,Other Operating Expenses - Glow Skin Toronto
+EX01856,BR06,Rent,2025-02-25,11504.9,Rent - Glow Skin Toronto
+EX01857,BR06,Salaries,2025-02-25,24789.24,Salaries - Glow Skin Toronto
+EX01858,BR06,Utilities,2025-02-25,2066.26,Utilities - Glow Skin Toronto
+EX01859,BR06,Marketing,2025-02-25,3047.27,Marketing - Glow Skin Toronto
+EX01860,BR06,Transportation,2025-02-25,1419.49,Transportation - Glow Skin Toronto
+EX01861,BR06,Maintenance,2025-02-25,1109.73,Maintenance - Glow Skin Toronto
+EX01862,BR06,Other Operating Expenses,2025-02-25,991.0,Other Operating Expenses - Glow Skin Toronto
+EX01863,BR06,Rent,2025-03-25,10312.71,Rent - Glow Skin Toronto
+EX01864,BR06,Salaries,2025-03-25,25239.3,Salaries - Glow Skin Toronto
+EX01865,BR06,Utilities,2025-03-25,2234.67,Utilities - Glow Skin Toronto
+EX01866,BR06,Marketing,2025-03-25,2856.64,Marketing - Glow Skin Toronto
+EX01867,BR06,Transportation,2025-03-25,1370.81,Transportation - Glow Skin Toronto
+EX01868,BR06,Maintenance,2025-03-25,1140.38,Maintenance - Glow Skin Toronto
+EX01869,BR06,Other Operating Expenses,2025-03-25,986.89,Other Operating Expenses - Glow Skin Toronto
+EX01870,BR06,Rent,2025-04-25,11812.33,Rent - Glow Skin Toronto
+EX01871,BR06,Salaries,2025-04-25,23143.81,Salaries - Glow Skin Toronto
+EX01872,BR06,Utilities,2025-04-25,2293.57,Utilities - Glow Skin Toronto
+EX01873,BR06,Marketing,2025-04-25,3184.32,Marketing - Glow Skin Toronto
+EX01874,BR06,Transportation,2025-04-25,1400.68,Transportation - Glow Skin Toronto
+EX01875,BR06,Maintenance,2025-04-25,1119.86,Maintenance - Glow Skin Toronto
+EX01876,BR06,Other Operating Expenses,2025-04-25,997.87,Other Operating Expenses - Glow Skin Toronto
+EX01877,BR06,Rent,2025-05-25,10891.48,Rent - Glow Skin Toronto
+EX01878,BR06,Salaries,2025-05-25,22477.77,Salaries - Glow Skin Toronto
+EX01879,BR06,Utilities,2025-05-25,2082.31,Utilities - Glow Skin Toronto
+EX01880,BR06,Marketing,2025-05-25,2800.6,Marketing - Glow Skin Toronto
+EX01881,BR06,Transportation,2025-05-25,1365.15,Transportation - Glow Skin Toronto
+EX01882,BR06,Maintenance,2025-05-25,1118.75,Maintenance - Glow Skin Toronto
+EX01883,BR06,Other Operating Expenses,2025-05-25,999.9,Other Operating Expenses - Glow Skin Toronto
+EX01884,BR06,Rent,2025-06-25,10970.07,Rent - Glow Skin Toronto
+EX01885,BR06,Salaries,2025-06-25,25018.96,Salaries - Glow Skin Toronto
+EX01886,BR06,Utilities,2025-06-25,2010.97,Utilities - Glow Skin Toronto
+EX01887,BR06,Marketing,2025-06-25,2882.04,Marketing - Glow Skin Toronto
+EX01888,BR06,Transportation,2025-06-25,1438.83,Transportation - Glow Skin Toronto
+EX01889,BR06,Maintenance,2025-06-25,1182.18,Maintenance - Glow Skin Toronto
+EX01890,BR06,Other Operating Expenses,2025-06-25,924.86,Other Operating Expenses - Glow Skin Toronto
+EX01891,BR06,Rent,2025-07-25,11838.09,Rent - Glow Skin Toronto
+EX01892,BR06,Salaries,2025-07-25,22136.75,Salaries - Glow Skin Toronto
+EX01893,BR06,Utilities,2025-07-25,2208.36,Utilities - Glow Skin Toronto
+EX01894,BR06,Marketing,2025-07-25,2955.43,Marketing - Glow Skin Toronto
+EX01895,BR06,Transportation,2025-07-25,1440.06,Transportation - Glow Skin Toronto
+EX01896,BR06,Maintenance,2025-07-25,1192.98,Maintenance - Glow Skin Toronto
+EX01897,BR06,Other Operating Expenses,2025-07-25,928.73,Other Operating Expenses - Glow Skin Toronto
+EX01898,BR06,Rent,2025-08-25,11786.24,Rent - Glow Skin Toronto
+EX01899,BR06,Salaries,2025-08-25,23246.5,Salaries - Glow Skin Toronto
+EX01900,BR06,Utilities,2025-08-25,2034.74,Utilities - Glow Skin Toronto
+EX01901,BR06,Marketing,2025-08-25,2818.55,Marketing - Glow Skin Toronto
+EX01902,BR06,Transportation,2025-08-25,1375.77,Transportation - Glow Skin Toronto
+EX01903,BR06,Maintenance,2025-08-25,1151.45,Maintenance - Glow Skin Toronto
+EX01904,BR06,Other Operating Expenses,2025-08-25,986.0,Other Operating Expenses - Glow Skin Toronto
+EX01905,BR06,Rent,2025-09-25,11589.45,Rent - Glow Skin Toronto
+EX01906,BR06,Salaries,2025-09-25,24655.8,Salaries - Glow Skin Toronto
+EX01907,BR06,Utilities,2025-09-25,2027.09,Utilities - Glow Skin Toronto
+EX01908,BR06,Marketing,2025-09-25,2872.53,Marketing - Glow Skin Toronto
+EX01909,BR06,Transportation,2025-09-25,1460.16,Transportation - Glow Skin Toronto
+EX01910,BR06,Maintenance,2025-09-25,1183.37,Maintenance - Glow Skin Toronto
+EX01911,BR06,Other Operating Expenses,2025-09-25,914.74,Other Operating Expenses - Glow Skin Toronto
+EX01912,BR06,Rent,2025-10-25,11317.06,Rent - Glow Skin Toronto
+EX01913,BR06,Salaries,2025-10-25,25158.62,Salaries - Glow Skin Toronto
+EX01914,BR06,Utilities,2025-10-25,2289.33,Utilities - Glow Skin Toronto
+EX01915,BR06,Marketing,2025-10-25,3060.44,Marketing - Glow Skin Toronto
+EX01916,BR06,Transportation,2025-10-25,1386.21,Transportation - Glow Skin Toronto
+EX01917,BR06,Maintenance,2025-10-25,1192.54,Maintenance - Glow Skin Toronto
+EX01918,BR06,Other Operating Expenses,2025-10-25,969.52,Other Operating Expenses - Glow Skin Toronto
+EX01919,BR06,Rent,2025-11-25,11480.99,Rent - Glow Skin Toronto
+EX01920,BR06,Salaries,2025-11-25,24352.18,Salaries - Glow Skin Toronto
+EX01921,BR06,Utilities,2025-11-25,2185.21,Utilities - Glow Skin Toronto
+EX01922,BR06,Marketing,2025-11-25,2926.47,Marketing - Glow Skin Toronto
+EX01923,BR06,Transportation,2025-11-25,1537.08,Transportation - Glow Skin Toronto
+EX01924,BR06,Maintenance,2025-11-25,1164.36,Maintenance - Glow Skin Toronto
+EX01925,BR06,Other Operating Expenses,2025-11-25,1038.01,Other Operating Expenses - Glow Skin Toronto
+EX01926,BR06,Rent,2025-12-25,10497.93,Rent - Glow Skin Toronto
+EX01927,BR06,Salaries,2025-12-25,23834.12,Salaries - Glow Skin Toronto
+EX01928,BR06,Utilities,2025-12-25,2104.23,Utilities - Glow Skin Toronto
+EX01929,BR06,Marketing,2025-12-25,2836.71,Marketing - Glow Skin Toronto
+EX01930,BR06,Transportation,2025-12-25,1462.04,Transportation - Glow Skin Toronto
+EX01931,BR06,Maintenance,2025-12-25,1115.26,Maintenance - Glow Skin Toronto
+EX01932,BR06,Other Operating Expenses,2025-12-25,1045.0,Other Operating Expenses - Glow Skin Toronto
+EX01933,BR06,Rent,2026-01-25,12336.45,Rent - Glow Skin Toronto
+EX01934,BR06,Salaries,2026-01-25,25984.48,Salaries - Glow Skin Toronto
+EX01935,BR06,Utilities,2026-01-25,2184.81,Utilities - Glow Skin Toronto
+EX01936,BR06,Marketing,2026-01-25,2884.52,Marketing - Glow Skin Toronto
+EX01937,BR06,Transportation,2026-01-25,1553.53,Transportation - Glow Skin Toronto
+EX01938,BR06,Maintenance,2026-01-25,1151.05,Maintenance - Glow Skin Toronto
+EX01939,BR06,Other Operating Expenses,2026-01-25,1006.98,Other Operating Expenses - Glow Skin Toronto
+EX01940,BR06,Rent,2026-02-25,11842.15,Rent - Glow Skin Toronto
+EX01941,BR06,Salaries,2026-02-25,24735.37,Salaries - Glow Skin Toronto
+EX01942,BR06,Utilities,2026-02-25,2137.87,Utilities - Glow Skin Toronto
+EX01943,BR06,Marketing,2026-02-25,3061.32,Marketing - Glow Skin Toronto
+EX01944,BR06,Transportation,2026-02-25,1561.22,Transportation - Glow Skin Toronto
+EX01945,BR06,Maintenance,2026-02-25,1188.97,Maintenance - Glow Skin Toronto
+EX01946,BR06,Other Operating Expenses,2026-02-25,1079.85,Other Operating Expenses - Glow Skin Toronto
+EX01947,BR06,Rent,2026-03-25,11345.99,Rent - Glow Skin Toronto
+EX01948,BR06,Salaries,2026-03-25,24281.23,Salaries - Glow Skin Toronto
+EX01949,BR06,Utilities,2026-03-25,2306.34,Utilities - Glow Skin Toronto
+EX01950,BR06,Marketing,2026-03-25,3080.64,Marketing - Glow Skin Toronto
+EX01951,BR06,Transportation,2026-03-25,1461.05,Transportation - Glow Skin Toronto
+EX01952,BR06,Maintenance,2026-03-25,1190.89,Maintenance - Glow Skin Toronto
+EX01953,BR06,Other Operating Expenses,2026-03-25,986.73,Other Operating Expenses - Glow Skin Toronto
+EX01954,BR06,Rent,2026-04-25,11307.85,Rent - Glow Skin Toronto
+EX01955,BR06,Salaries,2026-04-25,25402.45,Salaries - Glow Skin Toronto
+EX01956,BR06,Utilities,2026-04-25,2130.86,Utilities - Glow Skin Toronto
+EX01957,BR06,Marketing,2026-04-25,2975.42,Marketing - Glow Skin Toronto
+EX01958,BR06,Transportation,2026-04-25,1417.26,Transportation - Glow Skin Toronto
+EX01959,BR06,Maintenance,2026-04-25,1160.24,Maintenance - Glow Skin Toronto
+EX01960,BR06,Other Operating Expenses,2026-04-25,1069.53,Other Operating Expenses - Glow Skin Toronto
+EX01961,BR06,Rent,2026-05-25,11754.14,Rent - Glow Skin Toronto
+EX01962,BR06,Salaries,2026-05-25,25019.28,Salaries - Glow Skin Toronto
+EX01963,BR06,Utilities,2026-05-25,2361.86,Utilities - Glow Skin Toronto
+EX01964,BR06,Marketing,2026-05-25,3129.01,Marketing - Glow Skin Toronto
+EX01965,BR06,Transportation,2026-05-25,1544.33,Transportation - Glow Skin Toronto
+EX01966,BR06,Maintenance,2026-05-25,1198.99,Maintenance - Glow Skin Toronto
+EX01967,BR06,Other Operating Expenses,2026-05-25,1034.81,Other Operating Expenses - Glow Skin Toronto
+EX01968,BR06,Rent,2026-06-25,10990.2,Rent - Glow Skin Toronto
+EX01969,BR06,Salaries,2026-06-25,23267.11,Salaries - Glow Skin Toronto
+EX01970,BR06,Utilities,2026-06-25,2098.51,Utilities - Glow Skin Toronto
+EX01971,BR06,Marketing,2026-06-25,3177.25,Marketing - Glow Skin Toronto
+EX01972,BR06,Transportation,2026-06-25,1441.51,Transportation - Glow Skin Toronto
+EX01973,BR06,Maintenance,2026-06-25,1276.05,Maintenance - Glow Skin Toronto
+EX01974,BR06,Other Operating Expenses,2026-06-25,1054.56,Other Operating Expenses - Glow Skin Toronto
+EX01975,BR06,Rent,2026-07-25,11692.91,Rent - Glow Skin Toronto
+EX01976,BR06,Salaries,2026-07-25,22935.25,Salaries - Glow Skin Toronto
+EX01977,BR06,Utilities,2026-07-25,2134.61,Utilities - Glow Skin Toronto
+EX01978,BR06,Marketing,2026-07-25,3130.63,Marketing - Glow Skin Toronto
+EX01979,BR06,Transportation,2026-07-25,1409.67,Transportation - Glow Skin Toronto
+EX01980,BR06,Maintenance,2026-07-25,1194.65,Maintenance - Glow Skin Toronto
+EX01981,BR06,Other Operating Expenses,2026-07-25,1015.69,Other Operating Expenses - Glow Skin Toronto
+EX01982,BR06,Rent,2026-08-25,10933.31,Rent - Glow Skin Toronto
+EX01983,BR06,Salaries,2026-08-25,24373.89,Salaries - Glow Skin Toronto
+EX01984,BR06,Utilities,2026-08-25,2293.21,Utilities - Glow Skin Toronto
+EX01985,BR06,Marketing,2026-08-25,3053.78,Marketing - Glow Skin Toronto
+EX01986,BR06,Transportation,2026-08-25,1522.82,Transportation - Glow Skin Toronto
+EX01987,BR06,Maintenance,2026-08-25,1174.52,Maintenance - Glow Skin Toronto
+EX01988,BR06,Other Operating Expenses,2026-08-25,1050.23,Other Operating Expenses - Glow Skin Toronto
+EX01989,BR06,Rent,2026-09-25,11589.7,Rent - Glow Skin Toronto
+EX01990,BR06,Salaries,2026-09-25,23320.4,Salaries - Glow Skin Toronto
+EX01991,BR06,Utilities,2026-09-25,2196.05,Utilities - Glow Skin Toronto
+EX01992,BR06,Marketing,2026-09-25,3237.35,Marketing - Glow Skin Toronto
+EX01993,BR06,Transportation,2026-09-25,1418.78,Transportation - Glow Skin Toronto
+EX01994,BR06,Maintenance,2026-09-25,1199.55,Maintenance - Glow Skin Toronto
+EX01995,BR06,Other Operating Expenses,2026-09-25,1008.29,Other Operating Expenses - Glow Skin Toronto
+EX01996,BR06,Rent,2026-10-25,12111.78,Rent - Glow Skin Toronto
+EX01997,BR06,Salaries,2026-10-25,23227.57,Salaries - Glow Skin Toronto
+EX01998,BR06,Utilities,2026-10-25,2372.14,Utilities - Glow Skin Toronto
+EX01999,BR06,Marketing,2026-10-25,3021.44,Marketing - Glow Skin Toronto
+EX02000,BR06,Transportation,2026-10-25,1581.82,Transportation - Glow Skin Toronto
+EX02001,BR06,Maintenance,2026-10-25,1236.03,Maintenance - Glow Skin Toronto
+EX02002,BR06,Other Operating Expenses,2026-10-25,1048.62,Other Operating Expenses - Glow Skin Toronto
+EX02003,BR06,Rent,2026-11-25,12125.29,Rent - Glow Skin Toronto
+EX02004,BR06,Salaries,2026-11-25,25229.56,Salaries - Glow Skin Toronto
+EX02005,BR06,Utilities,2026-11-25,2324.14,Utilities - Glow Skin Toronto
+EX02006,BR06,Marketing,2026-11-25,2914.58,Marketing - Glow Skin Toronto
+EX02007,BR06,Transportation,2026-11-25,1376.83,Transportation - Glow Skin Toronto
+EX02008,BR06,Maintenance,2026-11-25,1281.37,Maintenance - Glow Skin Toronto
+EX02009,BR06,Other Operating Expenses,2026-11-25,945.42,Other Operating Expenses - Glow Skin Toronto
+EX02010,BR06,Rent,2026-12-25,12085.34,Rent - Glow Skin Toronto
+EX02011,BR06,Salaries,2026-12-25,23898.06,Salaries - Glow Skin Toronto
+EX02012,BR06,Utilities,2026-12-25,2362.34,Utilities - Glow Skin Toronto
+EX02013,BR06,Marketing,2026-12-25,2968.95,Marketing - Glow Skin Toronto
+EX02014,BR06,Transportation,2026-12-25,1408.31,Transportation - Glow Skin Toronto
+EX02015,BR06,Maintenance,2026-12-25,1163.58,Maintenance - Glow Skin Toronto
+EX02016,BR06,Other Operating Expenses,2026-12-25,1064.55,Other Operating Expenses - Glow Skin Toronto
+EX02017,BR07,Rent,2023-01-25,7363.62,Rent - Glow Skin Singapore
+EX02018,BR07,Salaries,2023-01-25,17079.25,Salaries - Glow Skin Singapore
+EX02019,BR07,Utilities,2023-01-25,1477.44,Utilities - Glow Skin Singapore
+EX02020,BR07,Marketing,2023-01-25,2133.78,Marketing - Glow Skin Singapore
+EX02021,BR07,Transportation,2023-01-25,969.22,Transportation - Glow Skin Singapore
+EX02022,BR07,Maintenance,2023-01-25,820.15,Maintenance - Glow Skin Singapore
+EX02023,BR07,Other Operating Expenses,2023-01-25,642.48,Other Operating Expenses - Glow Skin Singapore
+EX02024,BR07,Rent,2023-02-25,7070.28,Rent - Glow Skin Singapore
+EX02025,BR07,Salaries,2023-02-25,16244.76,Salaries - Glow Skin Singapore
+EX02026,BR07,Utilities,2023-02-25,1546.56,Utilities - Glow Skin Singapore
+EX02027,BR07,Marketing,2023-02-25,1928.47,Marketing - Glow Skin Singapore
+EX02028,BR07,Transportation,2023-02-25,960.52,Transportation - Glow Skin Singapore
+EX02029,BR07,Maintenance,2023-02-25,799.8,Maintenance - Glow Skin Singapore
+EX02030,BR07,Other Operating Expenses,2023-02-25,675.01,Other Operating Expenses - Glow Skin Singapore
+EX02031,BR07,Rent,2023-03-25,7133.99,Rent - Glow Skin Singapore
+EX02032,BR07,Salaries,2023-03-25,16221.78,Salaries - Glow Skin Singapore
+EX02033,BR07,Utilities,2023-03-25,1452.63,Utilities - Glow Skin Singapore
+EX02034,BR07,Marketing,2023-03-25,2180.85,Marketing - Glow Skin Singapore
+EX02035,BR07,Transportation,2023-03-25,1000.42,Transportation - Glow Skin Singapore
+EX02036,BR07,Maintenance,2023-03-25,843.91,Maintenance - Glow Skin Singapore
+EX02037,BR07,Other Operating Expenses,2023-03-25,710.44,Other Operating Expenses - Glow Skin Singapore
+EX02038,BR07,Rent,2023-04-25,7701.26,Rent - Glow Skin Singapore
+EX02039,BR07,Salaries,2023-04-25,15247.18,Salaries - Glow Skin Singapore
+EX02040,BR07,Utilities,2023-04-25,1447.26,Utilities - Glow Skin Singapore
+EX02041,BR07,Marketing,2023-04-25,2111.74,Marketing - Glow Skin Singapore
+EX02042,BR07,Transportation,2023-04-25,919.93,Transportation - Glow Skin Singapore
+EX02043,BR07,Maintenance,2023-04-25,781.82,Maintenance - Glow Skin Singapore
+EX02044,BR07,Other Operating Expenses,2023-04-25,651.36,Other Operating Expenses - Glow Skin Singapore
+EX02045,BR07,Rent,2023-05-25,7147.65,Rent - Glow Skin Singapore
+EX02046,BR07,Salaries,2023-05-25,14942.82,Salaries - Glow Skin Singapore
+EX02047,BR07,Utilities,2023-05-25,1500.23,Utilities - Glow Skin Singapore
+EX02048,BR07,Marketing,2023-05-25,2130.65,Marketing - Glow Skin Singapore
+EX02049,BR07,Transportation,2023-05-25,1035.41,Transportation - Glow Skin Singapore
+EX02050,BR07,Maintenance,2023-05-25,806.05,Maintenance - Glow Skin Singapore
+EX02051,BR07,Other Operating Expenses,2023-05-25,631.8,Other Operating Expenses - Glow Skin Singapore
+EX02052,BR07,Rent,2023-06-25,7959.45,Rent - Glow Skin Singapore
+EX02053,BR07,Salaries,2023-06-25,17225.92,Salaries - Glow Skin Singapore
+EX02054,BR07,Utilities,2023-06-25,1556.53,Utilities - Glow Skin Singapore
+EX02055,BR07,Marketing,2023-06-25,2054.4,Marketing - Glow Skin Singapore
+EX02056,BR07,Transportation,2023-06-25,1028.83,Transportation - Glow Skin Singapore
+EX02057,BR07,Maintenance,2023-06-25,853.91,Maintenance - Glow Skin Singapore
+EX02058,BR07,Other Operating Expenses,2023-06-25,701.56,Other Operating Expenses - Glow Skin Singapore
+EX02059,BR07,Rent,2023-07-25,7033.69,Rent - Glow Skin Singapore
+EX02060,BR07,Salaries,2023-07-25,15219.07,Salaries - Glow Skin Singapore
+EX02061,BR07,Utilities,2023-07-25,1415.72,Utilities - Glow Skin Singapore
+EX02062,BR07,Marketing,2023-07-25,2001.82,Marketing - Glow Skin Singapore
+EX02063,BR07,Transportation,2023-07-25,921.95,Transportation - Glow Skin Singapore
+EX02064,BR07,Maintenance,2023-07-25,854.52,Maintenance - Glow Skin Singapore
+EX02065,BR07,Other Operating Expenses,2023-07-25,692.11,Other Operating Expenses - Glow Skin Singapore
+EX02066,BR07,Rent,2023-08-25,7706.91,Rent - Glow Skin Singapore
+EX02067,BR07,Salaries,2023-08-25,17204.97,Salaries - Glow Skin Singapore
+EX02068,BR07,Utilities,2023-08-25,1420.21,Utilities - Glow Skin Singapore
+EX02069,BR07,Marketing,2023-08-25,2098.3,Marketing - Glow Skin Singapore
+EX02070,BR07,Transportation,2023-08-25,1038.0,Transportation - Glow Skin Singapore
+EX02071,BR07,Maintenance,2023-08-25,746.43,Maintenance - Glow Skin Singapore
+EX02072,BR07,Other Operating Expenses,2023-08-25,673.48,Other Operating Expenses - Glow Skin Singapore
+EX02073,BR07,Rent,2023-09-25,7853.23,Rent - Glow Skin Singapore
+EX02074,BR07,Salaries,2023-09-25,14933.21,Salaries - Glow Skin Singapore
+EX02075,BR07,Utilities,2023-09-25,1544.43,Utilities - Glow Skin Singapore
+EX02076,BR07,Marketing,2023-09-25,2009.15,Marketing - Glow Skin Singapore
+EX02077,BR07,Transportation,2023-09-25,924.79,Transportation - Glow Skin Singapore
+EX02078,BR07,Maintenance,2023-09-25,837.69,Maintenance - Glow Skin Singapore
+EX02079,BR07,Other Operating Expenses,2023-09-25,632.81,Other Operating Expenses - Glow Skin Singapore
+EX02080,BR07,Rent,2023-10-25,7270.84,Rent - Glow Skin Singapore
+EX02081,BR07,Salaries,2023-10-25,16145.16,Salaries - Glow Skin Singapore
+EX02082,BR07,Utilities,2023-10-25,1549.85,Utilities - Glow Skin Singapore
+EX02083,BR07,Marketing,2023-10-25,2030.97,Marketing - Glow Skin Singapore
+EX02084,BR07,Transportation,2023-10-25,1031.76,Transportation - Glow Skin Singapore
+EX02085,BR07,Maintenance,2023-10-25,742.74,Maintenance - Glow Skin Singapore
+EX02086,BR07,Other Operating Expenses,2023-10-25,637.44,Other Operating Expenses - Glow Skin Singapore
+EX02087,BR07,Rent,2023-11-25,7300.45,Rent - Glow Skin Singapore
+EX02088,BR07,Salaries,2023-11-25,15973.39,Salaries - Glow Skin Singapore
+EX02089,BR07,Utilities,2023-11-25,1444.66,Utilities - Glow Skin Singapore
+EX02090,BR07,Marketing,2023-11-25,1894.6,Marketing - Glow Skin Singapore
+EX02091,BR07,Transportation,2023-11-25,1009.14,Transportation - Glow Skin Singapore
+EX02092,BR07,Maintenance,2023-11-25,826.82,Maintenance - Glow Skin Singapore
+EX02093,BR07,Other Operating Expenses,2023-11-25,659.15,Other Operating Expenses - Glow Skin Singapore
+EX02094,BR07,Rent,2023-12-25,7046.43,Rent - Glow Skin Singapore
+EX02095,BR07,Salaries,2023-12-25,16219.26,Salaries - Glow Skin Singapore
+EX02096,BR07,Utilities,2023-12-25,1378.82,Utilities - Glow Skin Singapore
+EX02097,BR07,Marketing,2023-12-25,2179.32,Marketing - Glow Skin Singapore
+EX02098,BR07,Transportation,2023-12-25,990.87,Transportation - Glow Skin Singapore
+EX02099,BR07,Maintenance,2023-12-25,823.84,Maintenance - Glow Skin Singapore
+EX02100,BR07,Other Operating Expenses,2023-12-25,615.7,Other Operating Expenses - Glow Skin Singapore
+EX02101,BR07,Rent,2024-01-25,7678.85,Rent - Glow Skin Singapore
+EX02102,BR07,Salaries,2024-01-25,17750.65,Salaries - Glow Skin Singapore
+EX02103,BR07,Utilities,2024-01-25,1490.45,Utilities - Glow Skin Singapore
+EX02104,BR07,Marketing,2024-01-25,1968.97,Marketing - Glow Skin Singapore
+EX02105,BR07,Transportation,2024-01-25,1037.71,Transportation - Glow Skin Singapore
+EX02106,BR07,Maintenance,2024-01-25,852.12,Maintenance - Glow Skin Singapore
+EX02107,BR07,Other Operating Expenses,2024-01-25,672.91,Other Operating Expenses - Glow Skin Singapore
+EX02108,BR07,Rent,2024-02-25,8171.83,Rent - Glow Skin Singapore
+EX02109,BR07,Salaries,2024-02-25,17623.46,Salaries - Glow Skin Singapore
+EX02110,BR07,Utilities,2024-02-25,1581.99,Utilities - Glow Skin Singapore
+EX02111,BR07,Marketing,2024-02-25,2086.18,Marketing - Glow Skin Singapore
+EX02112,BR07,Transportation,2024-02-25,987.91,Transportation - Glow Skin Singapore
+EX02113,BR07,Maintenance,2024-02-25,882.52,Maintenance - Glow Skin Singapore
+EX02114,BR07,Other Operating Expenses,2024-02-25,712.39,Other Operating Expenses - Glow Skin Singapore
+EX02115,BR07,Rent,2024-03-25,7879.22,Rent - Glow Skin Singapore
+EX02116,BR07,Salaries,2024-03-25,16712.02,Salaries - Glow Skin Singapore
+EX02117,BR07,Utilities,2024-03-25,1464.78,Utilities - Glow Skin Singapore
+EX02118,BR07,Marketing,2024-03-25,2246.0,Marketing - Glow Skin Singapore
+EX02119,BR07,Transportation,2024-03-25,1074.99,Transportation - Glow Skin Singapore
+EX02120,BR07,Maintenance,2024-03-25,776.5,Maintenance - Glow Skin Singapore
+EX02121,BR07,Other Operating Expenses,2024-03-25,706.95,Other Operating Expenses - Glow Skin Singapore
+EX02122,BR07,Rent,2024-04-25,7606.44,Rent - Glow Skin Singapore
+EX02123,BR07,Salaries,2024-04-25,16761.89,Salaries - Glow Skin Singapore
+EX02124,BR07,Utilities,2024-04-25,1430.09,Utilities - Glow Skin Singapore
+EX02125,BR07,Marketing,2024-04-25,2213.6,Marketing - Glow Skin Singapore
+EX02126,BR07,Transportation,2024-04-25,1058.0,Transportation - Glow Skin Singapore
+EX02127,BR07,Maintenance,2024-04-25,779.25,Maintenance - Glow Skin Singapore
+EX02128,BR07,Other Operating Expenses,2024-04-25,646.01,Other Operating Expenses - Glow Skin Singapore
+EX02129,BR07,Rent,2024-05-25,7670.36,Rent - Glow Skin Singapore
+EX02130,BR07,Salaries,2024-05-25,15875.46,Salaries - Glow Skin Singapore
+EX02131,BR07,Utilities,2024-05-25,1585.91,Utilities - Glow Skin Singapore
+EX02132,BR07,Marketing,2024-05-25,2203.54,Marketing - Glow Skin Singapore
+EX02133,BR07,Transportation,2024-05-25,1066.67,Transportation - Glow Skin Singapore
+EX02134,BR07,Maintenance,2024-05-25,767.21,Maintenance - Glow Skin Singapore
+EX02135,BR07,Other Operating Expenses,2024-05-25,639.74,Other Operating Expenses - Glow Skin Singapore
+EX02136,BR07,Rent,2024-06-25,8176.31,Rent - Glow Skin Singapore
+EX02137,BR07,Salaries,2024-06-25,17664.77,Salaries - Glow Skin Singapore
+EX02138,BR07,Utilities,2024-06-25,1544.24,Utilities - Glow Skin Singapore
+EX02139,BR07,Marketing,2024-06-25,2006.95,Marketing - Glow Skin Singapore
+EX02140,BR07,Transportation,2024-06-25,1030.8,Transportation - Glow Skin Singapore
+EX02141,BR07,Maintenance,2024-06-25,873.68,Maintenance - Glow Skin Singapore
+EX02142,BR07,Other Operating Expenses,2024-06-25,685.79,Other Operating Expenses - Glow Skin Singapore
+EX02143,BR07,Rent,2024-07-25,8253.81,Rent - Glow Skin Singapore
+EX02144,BR07,Salaries,2024-07-25,17454.82,Salaries - Glow Skin Singapore
+EX02145,BR07,Utilities,2024-07-25,1428.35,Utilities - Glow Skin Singapore
+EX02146,BR07,Marketing,2024-07-25,1996.13,Marketing - Glow Skin Singapore
+EX02147,BR07,Transportation,2024-07-25,1042.58,Transportation - Glow Skin Singapore
+EX02148,BR07,Maintenance,2024-07-25,790.67,Maintenance - Glow Skin Singapore
+EX02149,BR07,Other Operating Expenses,2024-07-25,715.17,Other Operating Expenses - Glow Skin Singapore
+EX02150,BR07,Rent,2024-08-25,7329.35,Rent - Glow Skin Singapore
+EX02151,BR07,Salaries,2024-08-25,15719.8,Salaries - Glow Skin Singapore
+EX02152,BR07,Utilities,2024-08-25,1619.88,Utilities - Glow Skin Singapore
+EX02153,BR07,Marketing,2024-08-25,1958.83,Marketing - Glow Skin Singapore
+EX02154,BR07,Transportation,2024-08-25,1055.79,Transportation - Glow Skin Singapore
+EX02155,BR07,Maintenance,2024-08-25,794.82,Maintenance - Glow Skin Singapore
+EX02156,BR07,Other Operating Expenses,2024-08-25,643.5,Other Operating Expenses - Glow Skin Singapore
+EX02157,BR07,Rent,2024-09-25,7327.32,Rent - Glow Skin Singapore
+EX02158,BR07,Salaries,2024-09-25,16291.21,Salaries - Glow Skin Singapore
+EX02159,BR07,Utilities,2024-09-25,1524.27,Utilities - Glow Skin Singapore
+EX02160,BR07,Marketing,2024-09-25,2107.92,Marketing - Glow Skin Singapore
+EX02161,BR07,Transportation,2024-09-25,966.04,Transportation - Glow Skin Singapore
+EX02162,BR07,Maintenance,2024-09-25,888.08,Maintenance - Glow Skin Singapore
+EX02163,BR07,Other Operating Expenses,2024-09-25,700.69,Other Operating Expenses - Glow Skin Singapore
+EX02164,BR07,Rent,2024-10-25,7451.77,Rent - Glow Skin Singapore
+EX02165,BR07,Salaries,2024-10-25,16210.4,Salaries - Glow Skin Singapore
+EX02166,BR07,Utilities,2024-10-25,1557.53,Utilities - Glow Skin Singapore
+EX02167,BR07,Marketing,2024-10-25,2230.73,Marketing - Glow Skin Singapore
+EX02168,BR07,Transportation,2024-10-25,945.5,Transportation - Glow Skin Singapore
+EX02169,BR07,Maintenance,2024-10-25,788.87,Maintenance - Glow Skin Singapore
+EX02170,BR07,Other Operating Expenses,2024-10-25,639.0,Other Operating Expenses - Glow Skin Singapore
+EX02171,BR07,Rent,2024-11-25,7439.85,Rent - Glow Skin Singapore
+EX02172,BR07,Salaries,2024-11-25,15984.68,Salaries - Glow Skin Singapore
+EX02173,BR07,Utilities,2024-11-25,1436.97,Utilities - Glow Skin Singapore
+EX02174,BR07,Marketing,2024-11-25,2128.75,Marketing - Glow Skin Singapore
+EX02175,BR07,Transportation,2024-11-25,1083.14,Transportation - Glow Skin Singapore
+EX02176,BR07,Maintenance,2024-11-25,852.5,Maintenance - Glow Skin Singapore
+EX02177,BR07,Other Operating Expenses,2024-11-25,710.72,Other Operating Expenses - Glow Skin Singapore
+EX02178,BR07,Rent,2024-12-25,7323.08,Rent - Glow Skin Singapore
+EX02179,BR07,Salaries,2024-12-25,15958.01,Salaries - Glow Skin Singapore
+EX02180,BR07,Utilities,2024-12-25,1477.18,Utilities - Glow Skin Singapore
+EX02181,BR07,Marketing,2024-12-25,2270.82,Marketing - Glow Skin Singapore
+EX02182,BR07,Transportation,2024-12-25,960.78,Transportation - Glow Skin Singapore
+EX02183,BR07,Maintenance,2024-12-25,844.51,Maintenance - Glow Skin Singapore
+EX02184,BR07,Other Operating Expenses,2024-12-25,699.34,Other Operating Expenses - Glow Skin Singapore
+EX02185,BR07,Rent,2025-01-25,8241.85,Rent - Glow Skin Singapore
+EX02186,BR07,Salaries,2025-01-25,17401.03,Salaries - Glow Skin Singapore
+EX02187,BR07,Utilities,2025-01-25,1525.52,Utilities - Glow Skin Singapore
+EX02188,BR07,Marketing,2025-01-25,2172.76,Marketing - Glow Skin Singapore
+EX02189,BR07,Transportation,2025-01-25,1101.55,Transportation - Glow Skin Singapore
+EX02190,BR07,Maintenance,2025-01-25,889.85,Maintenance - Glow Skin Singapore
+EX02191,BR07,Other Operating Expenses,2025-01-25,719.63,Other Operating Expenses - Glow Skin Singapore
+EX02192,BR07,Rent,2025-02-25,8306.42,Rent - Glow Skin Singapore
+EX02193,BR07,Salaries,2025-02-25,18598.4,Salaries - Glow Skin Singapore
+EX02194,BR07,Utilities,2025-02-25,1517.59,Utilities - Glow Skin Singapore
+EX02195,BR07,Marketing,2025-02-25,2280.23,Marketing - Glow Skin Singapore
+EX02196,BR07,Transportation,2025-02-25,982.4,Transportation - Glow Skin Singapore
+EX02197,BR07,Maintenance,2025-02-25,803.54,Maintenance - Glow Skin Singapore
+EX02198,BR07,Other Operating Expenses,2025-02-25,699.71,Other Operating Expenses - Glow Skin Singapore
+EX02199,BR07,Rent,2025-03-25,8401.03,Rent - Glow Skin Singapore
+EX02200,BR07,Salaries,2025-03-25,17694.72,Salaries - Glow Skin Singapore
+EX02201,BR07,Utilities,2025-03-25,1650.73,Utilities - Glow Skin Singapore
+EX02202,BR07,Marketing,2025-03-25,2059.12,Marketing - Glow Skin Singapore
+EX02203,BR07,Transportation,2025-03-25,1092.13,Transportation - Glow Skin Singapore
+EX02204,BR07,Maintenance,2025-03-25,887.36,Maintenance - Glow Skin Singapore
+EX02205,BR07,Other Operating Expenses,2025-03-25,664.19,Other Operating Expenses - Glow Skin Singapore
+EX02206,BR07,Rent,2025-04-25,8414.79,Rent - Glow Skin Singapore
+EX02207,BR07,Salaries,2025-04-25,16315.4,Salaries - Glow Skin Singapore
+EX02208,BR07,Utilities,2025-04-25,1596.73,Utilities - Glow Skin Singapore
+EX02209,BR07,Marketing,2025-04-25,2333.36,Marketing - Glow Skin Singapore
+EX02210,BR07,Transportation,2025-04-25,1028.95,Transportation - Glow Skin Singapore
+EX02211,BR07,Maintenance,2025-04-25,882.87,Maintenance - Glow Skin Singapore
+EX02212,BR07,Other Operating Expenses,2025-04-25,735.42,Other Operating Expenses - Glow Skin Singapore
+EX02213,BR07,Rent,2025-05-25,7592.74,Rent - Glow Skin Singapore
+EX02214,BR07,Salaries,2025-05-25,16767.39,Salaries - Glow Skin Singapore
+EX02215,BR07,Utilities,2025-05-25,1655.91,Utilities - Glow Skin Singapore
+EX02216,BR07,Marketing,2025-05-25,2180.71,Marketing - Glow Skin Singapore
+EX02217,BR07,Transportation,2025-05-25,1088.65,Transportation - Glow Skin Singapore
+EX02218,BR07,Maintenance,2025-05-25,857.13,Maintenance - Glow Skin Singapore
+EX02219,BR07,Other Operating Expenses,2025-05-25,716.33,Other Operating Expenses - Glow Skin Singapore
+EX02220,BR07,Rent,2025-06-25,8437.98,Rent - Glow Skin Singapore
+EX02221,BR07,Salaries,2025-06-25,16899.81,Salaries - Glow Skin Singapore
+EX02222,BR07,Utilities,2025-06-25,1693.4,Utilities - Glow Skin Singapore
+EX02223,BR07,Marketing,2025-06-25,2095.3,Marketing - Glow Skin Singapore
+EX02224,BR07,Transportation,2025-06-25,1064.35,Transportation - Glow Skin Singapore
+EX02225,BR07,Maintenance,2025-06-25,800.96,Maintenance - Glow Skin Singapore
+EX02226,BR07,Other Operating Expenses,2025-06-25,700.64,Other Operating Expenses - Glow Skin Singapore
+EX02227,BR07,Rent,2025-07-25,8076.31,Rent - Glow Skin Singapore
+EX02228,BR07,Salaries,2025-07-25,17284.24,Salaries - Glow Skin Singapore
+EX02229,BR07,Utilities,2025-07-25,1675.61,Utilities - Glow Skin Singapore
+EX02230,BR07,Marketing,2025-07-25,2310.46,Marketing - Glow Skin Singapore
+EX02231,BR07,Transportation,2025-07-25,1124.73,Transportation - Glow Skin Singapore
+EX02232,BR07,Maintenance,2025-07-25,854.97,Maintenance - Glow Skin Singapore
+EX02233,BR07,Other Operating Expenses,2025-07-25,759.03,Other Operating Expenses - Glow Skin Singapore
+EX02234,BR07,Rent,2025-08-25,8060.84,Rent - Glow Skin Singapore
+EX02235,BR07,Salaries,2025-08-25,16455.12,Salaries - Glow Skin Singapore
+EX02236,BR07,Utilities,2025-08-25,1634.94,Utilities - Glow Skin Singapore
+EX02237,BR07,Marketing,2025-08-25,2170.49,Marketing - Glow Skin Singapore
+EX02238,BR07,Transportation,2025-08-25,976.1,Transportation - Glow Skin Singapore
+EX02239,BR07,Maintenance,2025-08-25,813.37,Maintenance - Glow Skin Singapore
+EX02240,BR07,Other Operating Expenses,2025-08-25,696.77,Other Operating Expenses - Glow Skin Singapore
+EX02241,BR07,Rent,2025-09-25,8712.27,Rent - Glow Skin Singapore
+EX02242,BR07,Salaries,2025-09-25,17726.75,Salaries - Glow Skin Singapore
+EX02243,BR07,Utilities,2025-09-25,1552.34,Utilities - Glow Skin Singapore
+EX02244,BR07,Marketing,2025-09-25,2037.48,Marketing - Glow Skin Singapore
+EX02245,BR07,Transportation,2025-09-25,1096.36,Transportation - Glow Skin Singapore
+EX02246,BR07,Maintenance,2025-09-25,880.39,Maintenance - Glow Skin Singapore
+EX02247,BR07,Other Operating Expenses,2025-09-25,681.38,Other Operating Expenses - Glow Skin Singapore
+EX02248,BR07,Rent,2025-10-25,8231.41,Rent - Glow Skin Singapore
+EX02249,BR07,Salaries,2025-10-25,16563.64,Salaries - Glow Skin Singapore
+EX02250,BR07,Utilities,2025-10-25,1480.7,Utilities - Glow Skin Singapore
+EX02251,BR07,Marketing,2025-10-25,2161.21,Marketing - Glow Skin Singapore
+EX02252,BR07,Transportation,2025-10-25,995.77,Transportation - Glow Skin Singapore
+EX02253,BR07,Maintenance,2025-10-25,838.76,Maintenance - Glow Skin Singapore
+EX02254,BR07,Other Operating Expenses,2025-10-25,665.22,Other Operating Expenses - Glow Skin Singapore
+EX02255,BR07,Rent,2025-11-25,7988.2,Rent - Glow Skin Singapore
+EX02256,BR07,Salaries,2025-11-25,16873.99,Salaries - Glow Skin Singapore
+EX02257,BR07,Utilities,2025-11-25,1683.07,Utilities - Glow Skin Singapore
+EX02258,BR07,Marketing,2025-11-25,2213.02,Marketing - Glow Skin Singapore
+EX02259,BR07,Transportation,2025-11-25,1007.97,Transportation - Glow Skin Singapore
+EX02260,BR07,Maintenance,2025-11-25,857.91,Maintenance - Glow Skin Singapore
+EX02261,BR07,Other Operating Expenses,2025-11-25,740.29,Other Operating Expenses - Glow Skin Singapore
+EX02262,BR07,Rent,2025-12-25,8037.43,Rent - Glow Skin Singapore
+EX02263,BR07,Salaries,2025-12-25,18544.41,Salaries - Glow Skin Singapore
+EX02264,BR07,Utilities,2025-12-25,1495.98,Utilities - Glow Skin Singapore
+EX02265,BR07,Marketing,2025-12-25,2350.66,Marketing - Glow Skin Singapore
+EX02266,BR07,Transportation,2025-12-25,981.63,Transportation - Glow Skin Singapore
+EX02267,BR07,Maintenance,2025-12-25,918.84,Maintenance - Glow Skin Singapore
+EX02268,BR07,Other Operating Expenses,2025-12-25,670.06,Other Operating Expenses - Glow Skin Singapore
+EX02269,BR07,Rent,2026-01-25,8197.42,Rent - Glow Skin Singapore
+EX02270,BR07,Salaries,2026-01-25,17964.92,Salaries - Glow Skin Singapore
+EX02271,BR07,Utilities,2026-01-25,1582.98,Utilities - Glow Skin Singapore
+EX02272,BR07,Marketing,2026-01-25,2188.16,Marketing - Glow Skin Singapore
+EX02273,BR07,Transportation,2026-01-25,1161.68,Transportation - Glow Skin Singapore
+EX02274,BR07,Maintenance,2026-01-25,931.87,Maintenance - Glow Skin Singapore
+EX02275,BR07,Other Operating Expenses,2026-01-25,733.62,Other Operating Expenses - Glow Skin Singapore
+EX02276,BR07,Rent,2026-02-25,7807.46,Rent - Glow Skin Singapore
+EX02277,BR07,Salaries,2026-02-25,17511.02,Salaries - Glow Skin Singapore
+EX02278,BR07,Utilities,2026-02-25,1551.09,Utilities - Glow Skin Singapore
+EX02279,BR07,Marketing,2026-02-25,2322.57,Marketing - Glow Skin Singapore
+EX02280,BR07,Transportation,2026-02-25,1119.51,Transportation - Glow Skin Singapore
+EX02281,BR07,Maintenance,2026-02-25,882.03,Maintenance - Glow Skin Singapore
+EX02282,BR07,Other Operating Expenses,2026-02-25,700.97,Other Operating Expenses - Glow Skin Singapore
+EX02283,BR07,Rent,2026-03-25,7953.81,Rent - Glow Skin Singapore
+EX02284,BR07,Salaries,2026-03-25,17440.76,Salaries - Glow Skin Singapore
+EX02285,BR07,Utilities,2026-03-25,1689.2,Utilities - Glow Skin Singapore
+EX02286,BR07,Marketing,2026-03-25,2382.65,Marketing - Glow Skin Singapore
+EX02287,BR07,Transportation,2026-03-25,1148.79,Transportation - Glow Skin Singapore
+EX02288,BR07,Maintenance,2026-03-25,874.12,Maintenance - Glow Skin Singapore
+EX02289,BR07,Other Operating Expenses,2026-03-25,795.06,Other Operating Expenses - Glow Skin Singapore
+EX02290,BR07,Rent,2026-04-25,7870.49,Rent - Glow Skin Singapore
+EX02291,BR07,Salaries,2026-04-25,17885.21,Salaries - Glow Skin Singapore
+EX02292,BR07,Utilities,2026-04-25,1614.12,Utilities - Glow Skin Singapore
+EX02293,BR07,Marketing,2026-04-25,2179.42,Marketing - Glow Skin Singapore
+EX02294,BR07,Transportation,2026-04-25,1061.32,Transportation - Glow Skin Singapore
+EX02295,BR07,Maintenance,2026-04-25,856.01,Maintenance - Glow Skin Singapore
+EX02296,BR07,Other Operating Expenses,2026-04-25,784.13,Other Operating Expenses - Glow Skin Singapore
+EX02297,BR07,Rent,2026-05-25,8183.91,Rent - Glow Skin Singapore
+EX02298,BR07,Salaries,2026-05-25,19146.23,Salaries - Glow Skin Singapore
+EX02299,BR07,Utilities,2026-05-25,1749.64,Utilities - Glow Skin Singapore
+EX02300,BR07,Marketing,2026-05-25,2375.74,Marketing - Glow Skin Singapore
+EX02301,BR07,Transportation,2026-05-25,1098.52,Transportation - Glow Skin Singapore
+EX02302,BR07,Maintenance,2026-05-25,901.75,Maintenance - Glow Skin Singapore
+EX02303,BR07,Other Operating Expenses,2026-05-25,724.16,Other Operating Expenses - Glow Skin Singapore
+EX02304,BR07,Rent,2026-06-25,8035.43,Rent - Glow Skin Singapore
+EX02305,BR07,Salaries,2026-06-25,17024.34,Salaries - Glow Skin Singapore
+EX02306,BR07,Utilities,2026-06-25,1590.91,Utilities - Glow Skin Singapore
+EX02307,BR07,Marketing,2026-06-25,2323.33,Marketing - Glow Skin Singapore
+EX02308,BR07,Transportation,2026-06-25,1166.2,Transportation - Glow Skin Singapore
+EX02309,BR07,Maintenance,2026-06-25,855.41,Maintenance - Glow Skin Singapore
+EX02310,BR07,Other Operating Expenses,2026-06-25,753.19,Other Operating Expenses - Glow Skin Singapore
+EX02311,BR07,Rent,2026-07-25,8089.01,Rent - Glow Skin Singapore
+EX02312,BR07,Salaries,2026-07-25,18887.71,Salaries - Glow Skin Singapore
+EX02313,BR07,Utilities,2026-07-25,1631.59,Utilities - Glow Skin Singapore
+EX02314,BR07,Marketing,2026-07-25,2267.93,Marketing - Glow Skin Singapore
+EX02315,BR07,Transportation,2026-07-25,1011.42,Transportation - Glow Skin Singapore
+EX02316,BR07,Maintenance,2026-07-25,892.93,Maintenance - Glow Skin Singapore
+EX02317,BR07,Other Operating Expenses,2026-07-25,698.05,Other Operating Expenses - Glow Skin Singapore
+EX02318,BR07,Rent,2026-08-25,8733.89,Rent - Glow Skin Singapore
+EX02319,BR07,Salaries,2026-08-25,18360.2,Salaries - Glow Skin Singapore
+EX02320,BR07,Utilities,2026-08-25,1532.24,Utilities - Glow Skin Singapore
+EX02321,BR07,Marketing,2026-08-25,2275.13,Marketing - Glow Skin Singapore
+EX02322,BR07,Transportation,2026-08-25,1106.27,Transportation - Glow Skin Singapore
+EX02323,BR07,Maintenance,2026-08-25,943.49,Maintenance - Glow Skin Singapore
+EX02324,BR07,Other Operating Expenses,2026-08-25,793.71,Other Operating Expenses - Glow Skin Singapore
+EX02325,BR07,Rent,2026-09-25,8125.44,Rent - Glow Skin Singapore
+EX02326,BR07,Salaries,2026-09-25,17891.69,Salaries - Glow Skin Singapore
+EX02327,BR07,Utilities,2026-09-25,1702.05,Utilities - Glow Skin Singapore
+EX02328,BR07,Marketing,2026-09-25,2377.26,Marketing - Glow Skin Singapore
+EX02329,BR07,Transportation,2026-09-25,1053.19,Transportation - Glow Skin Singapore
+EX02330,BR07,Maintenance,2026-09-25,843.99,Maintenance - Glow Skin Singapore
+EX02331,BR07,Other Operating Expenses,2026-09-25,781.46,Other Operating Expenses - Glow Skin Singapore
+EX02332,BR07,Rent,2026-10-25,7865.34,Rent - Glow Skin Singapore
+EX02333,BR07,Salaries,2026-10-25,17345.75,Salaries - Glow Skin Singapore
+EX02334,BR07,Utilities,2026-10-25,1666.83,Utilities - Glow Skin Singapore
+EX02335,BR07,Marketing,2026-10-25,2219.46,Marketing - Glow Skin Singapore
+EX02336,BR07,Transportation,2026-10-25,1142.41,Transportation - Glow Skin Singapore
+EX02337,BR07,Maintenance,2026-10-25,889.15,Maintenance - Glow Skin Singapore
+EX02338,BR07,Other Operating Expenses,2026-10-25,703.66,Other Operating Expenses - Glow Skin Singapore
+EX02339,BR07,Rent,2026-11-25,8133.93,Rent - Glow Skin Singapore
+EX02340,BR07,Salaries,2026-11-25,17543.38,Salaries - Glow Skin Singapore
+EX02341,BR07,Utilities,2026-11-25,1752.75,Utilities - Glow Skin Singapore
+EX02342,BR07,Marketing,2026-11-25,2313.84,Marketing - Glow Skin Singapore
+EX02343,BR07,Transportation,2026-11-25,1095.49,Transportation - Glow Skin Singapore
+EX02344,BR07,Maintenance,2026-11-25,934.6,Maintenance - Glow Skin Singapore
+EX02345,BR07,Other Operating Expenses,2026-11-25,759.07,Other Operating Expenses - Glow Skin Singapore
+EX02346,BR07,Rent,2026-12-25,8994.68,Rent - Glow Skin Singapore
+EX02347,BR07,Salaries,2026-12-25,18290.19,Salaries - Glow Skin Singapore
+EX02348,BR07,Utilities,2026-12-25,1541.76,Utilities - Glow Skin Singapore
+EX02349,BR07,Marketing,2026-12-25,2357.58,Marketing - Glow Skin Singapore
+EX02350,BR07,Transportation,2026-12-25,1127.88,Transportation - Glow Skin Singapore
+EX02351,BR07,Maintenance,2026-12-25,850.89,Maintenance - Glow Skin Singapore
+EX02352,BR07,Other Operating Expenses,2026-12-25,776.03,Other Operating Expenses - Glow Skin Singapore
